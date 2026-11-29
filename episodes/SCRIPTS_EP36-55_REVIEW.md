@@ -2,6 +2,10 @@
 
 Sources: Drive .docx "Season 5 (EP36–45)" and "Season 6 (EP46–55)", copied to `physics_nerd_scripts_ep36_to_ep45.md` / `..._ep46_to_ep55.md`. Both read in full. No rendering planned yet (inventory is full).
 
+**Status 2026-11-29: FINAL ✅. Revised docs (S5 1SxpR6PtVlvIfH1dflzCz8Dw3y-wWPZlI, S6 1RqenYFsQmrQBud-VL2CTOuYer9X8AkX7) checked: all 13 fixes present in both the beat sheets and the clean VO, plus the EP55 adiabatic-compression line; no new errors. EP36–55 locked for VO recording.**
+User footage confirmations: EP37 the chute does deploy and snags on the overpass (parachute wording kept); EP40 main clips from Civil War + Thor-block cutaway; EP46 electric grip lock is in the film; EP47 the dam face is near-vertical.
+Still to check at trim time: EP36 Leviathan flips over Hulk; EP41 ending cue; EP42 whether the carrier lists/sinks; EP45 dirt road / RV-to-plane; EP48 escalator cue; EP51 JCPenney visible; EP52 what he curves around.
+
 ✅ = holds up · ⚠️ = fix before recording · ❓ = check against the footage when it's trimmed
 
 ## Summary
