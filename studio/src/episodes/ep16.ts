@@ -25,7 +25,7 @@ export const ep16: Episode = {
     {
       kind: 'vo', from: 0, to: 4.9,
       clip: {file: C('03-slowmo'), start: 0, label: 'Slow-mo between the towers'},
-      overlays: [{type: 'meme', file: 'ep16/assets/contract.jpg', emoji: '', corner: 'inset', at: 'Claws', dur: 1.4}],
+      overlays: [{type: 'meme', file: 'ep16/assets/contract.jpg', emoji: '', corner: 'inset', at: 'clause', dur: 1.4}],
     },
     // 3. breath: Dom revs, engine audio
     {kind: 'play', dur: 1.1, clip: {file: C('02-rev'), start: 0, label: 'Dom revs (movie audio)'}},
