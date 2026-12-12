@@ -10,8 +10,26 @@ Do not merge `claude/nice-goodall-95bt35` again wholesale: it would bring those 
 
 ## 1. What the user wants (in their words)
 "I want it to feel human, I want the jokes to actually hit, I want people to relate... I want to be Scene Mechanics."
-Viewers were calling the videos AI-generated. The user can't narrate themselves: the voice stays AI (Google AI
-Studio, Fenrir). Everything else gets as human as possible.
+Viewers were calling the videos AI-generated. The user can't narrate themselves: the voice stays AI. Everything else
+gets as human as possible.
+
+## 1b. THE VOICE (decided 2026-12-12): ElevenLabs "Dar", not Fenrir
+The user funded an ElevenLabs Starter plan (40,000 credits/month) and connected it to Claude (ElevenLabs MCP).
+After two rounds of tests (`voice_test/`, 8 voices) the user picked **G_dar.mp3**: "sounds like one guy recording in
+a room". Settings that produced it:
+- voice **Dar, Southern California Male Voice**, `voice_id kElOjMT0wgigS1gvb4B1` (library voice; the user should
+  "Add to my voices" in ElevenLabs so it stays available), model **eleven_v4**, no voice_settings changes.
+- The writing matters as much as the voice: the winning take was written loose, like thinking out loud:
+  `[chuckles] Bro just used a three million dollar car as a door. Okay so... that penthouse is maybe sixty feet long.
+  And a Lykan needs like four hundred feet to hit a hundred. So in sixty feet he's doing, what, forty? [short pause] Tops.`
+  Numbers as words, "okay so...", "like", "what, forty?", at most one audio tag per line ([chuckles], [sighs],
+  [short pause]); no mood tags like [in disbelief] (round 1 used them and sounded like the old voice).
+- Generate ONE line per call (`generations_count` 1, a second take only for lines the user flags), flow
+  "Physics Nerd EP16 voice test" (`I3R0oTi3HDdCrmpmzo8Y`) or a new flow per season. Cost with the MCP launch
+  discount: ~0.5 credit per character, so one take of S3–S6 ≈ 9,000 credits. Check `account_get_usage` first.
+- Download the mp3 from the `content_url` (host `elevenlabsusercontent.com` is allowed on the environment), convert
+  to 24 kHz mono wav, name `epNN_0X.wav`, then the normal recipe (join_lines, transcribe, prep_v2_vo: volume only).
+- The AI Studio / Fenrir instructions below and in SCRIPTS_V3.md are the fallback only.
 
 ## 2. What we learned from 20 Scene Mechanics Shorts (measured, not guessed)
 | | Scene Mechanics | Our v2 pilots |
@@ -75,7 +93,7 @@ If the user edits a doc in Drive, that doc wins: copy the changes back into SCRI
    Flags on movie pillars/hard cuts are false alarms: compare with the source clip.
 
 ## 6. Still needed from the user
-- v3 voices for EP01–55 (line by line, see the top of SCRIPTS_V3.md).
+- Nothing for the voice: the agent generates it with ElevenLabs Dar (section 1b). The user listens and flags bad lines.
 - Cutaway photos for the `[PHOTO: ...]` cues (list at the bottom of this file). The ones already in
   `studio/public/epNN/assets/` and Drive `Images/` can be reused.
 - Optional: a Google AI Studio API key as a **Network secret** on the cloud environment "physics-nerd"
