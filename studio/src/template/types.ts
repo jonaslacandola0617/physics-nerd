@@ -8,13 +8,20 @@ export type ClipRef = {
   start?: number; // seconds into that clip file (for PAUSE beats: the frame to freeze on)
   label: string; // what this shot should show (used on the placeholder)
   zoom?: number; // slow push-in amount over the beat, e.g. 0.08
+  rate?: number; // playback speed, e.g. 0.5 = half-speed slow motion (stretches a short clip under narration)
 };
 
 /** Built-in synthesized SFX, or any other file name (without .wav/.mp3) that exists in public/sfx/. */
 export type SfxName = 'click' | 'resume' | 'pop' | 'whoosh' | 'boom' | 'ding' | (string & {});
 
-/** Where a meme sits in the clip box. 'center' is the legacy full card. */
-export type Corner = 'tl' | 'tr' | 'bl' | 'br' | 'center';
+/**
+ * Where a meme sits in the clip box.
+ * 'inset': a big centred card (~80% of the box width) that covers the movie, for photo/clip cutaways on a word.
+ * 'full': fills the whole box (a reaction cutaway that replaces the shot for ~1 s).
+ * 'bl' / 'br' with a keyed .webm: a reaction person standing on the bottom edge of the box.
+ * 'tl' / 'tr': small corner sticker. 'center': legacy tilted print.
+ */
+export type Corner = 'tl' | 'tr' | 'bl' | 'br' | 'center' | 'inset' | 'full';
 
 /**
  * Positions are 0–100, in % of the clip box.

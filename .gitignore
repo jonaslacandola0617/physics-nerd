@@ -6,7 +6,7 @@ videos/
 *.m2ts
 
 # Meme staging folder (copy the ones an episode uses into studio/public/epNN/memes/)
-memes/
+/memes/
 
 # Build stuff
 studio/node_modules/

@@ -35,7 +35,7 @@ set MISSING=
 REM ---- SFX: audio only, WAV ----
 call :audio pack_voximir    "https://www.youtube.com/watch?v=nQstIbfauyo"
 call :audio pack_thinkmedia "https://www.youtube.com/watch?v=a9P_j1gMXBo"
-call :audio pack_reregy     "https://www.youtube.com/watch?v=R2v8AcMg7j8"
+rem pack_reregy (R2v8AcMg7j8) was made private on YouTube; skipped.
 call :audio pack_jis        "https://www.youtube.com/watch?v=u21O25aFKzE"
 call :audio vine_boom       "https://www.youtube.com/watch?v=9rR97fbJpeA"
 call :audio metal_pipe      "https://www.youtube.com/watch?v=iDLmYZ5HqgM"

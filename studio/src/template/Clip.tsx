@@ -66,6 +66,7 @@ export const ClipView: React.FC<{clip: ClipRef; muted: boolean; durationInFrames
       startFrom={Math.round((clip.start ?? 0) * fps)}
       muted={muted || blurred || frozen}
       volume={volume ?? 1}
+      playbackRate={clip.rate ?? 1}
       style={style}
     />
   );

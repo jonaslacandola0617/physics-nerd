@@ -262,16 +262,17 @@ const Versus: React.FC<Extract<Overlay, {type: 'versus'}>> = ({left, leftSub, ri
 };
 
 /** Corner anchor, kept above the caption zone (captions sit in the bottom ~260 px of the box). */
-const cornerStyle = (corner: Exclude<Corner, 'center'>, w: number): React.CSSProperties => {
-  const side = corner.endsWith('l') ? {left: 28} : {right: 28};
-  const v = corner.startsWith('t') ? {top: 36} : {bottom: 270};
+const cornerStyle = (corner: 'tl' | 'tr' | 'bl' | 'br', w: number, standing: boolean): React.CSSProperties => {
+  const side = corner.endsWith('l') ? {left: standing ? 0 : 28} : {right: standing ? 0 : 28};
+  // a keyed person in a bottom corner stands on the bottom edge of the box (Scene Mechanics style)
+  const v = corner.startsWith('t') ? {top: 36} : {bottom: standing ? 0 : 270};
   return {position: 'absolute', width: w, ...side, ...v};
 };
 
 const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur = 1.5, corner, scale, start = 0, volume = -18}) => {
   const {visible, local, out, fps} = useEnvelope(at, dur);
   if (!visible) return null;
-  const inn = interpolate(local, [0, 3], [0, 1], {extrapolateRight: 'clamp'});
+  const inn = interpolate(local, [0, 2], [0, 1], {extrapolateRight: 'clamp'});
   const isVideo = !!file && /\.(mp4|mov|webm)$/i.test(file);
   const keyed = !!file && /\.webm$/i.test(file); // pre-keyed green screen with alpha
   const media = (fit: 'contain' | 'cover') =>
@@ -289,6 +290,20 @@ const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur 
       <Img src={staticFile(file)} style={{width: '100%', height: '100%', objectFit: fit, display: 'block'}} />
     );
 
+  // cutaways are hard cuts: on/off with no fade, like an editor dropping a clip on the timeline
+  if (corner === 'full') {
+    return <AbsoluteFill style={{background: '#000'}}>{media('cover')}</AbsoluteFill>;
+  }
+  if (corner === 'inset') {
+    const w = BOX_W * (scale ?? 0.82);
+    return (
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}>
+        <div style={{width: w, height: w * 0.78, overflow: 'hidden', transform: `scale(${1.04 - 0.04 * inn})`, boxShadow: '0 10px 30px rgba(0,0,0,0.55)'}}>
+          {media(keyed ? 'contain' : 'cover')}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   if (!corner || corner === 'center') {
     // legacy cutaway photo: a plain, slightly tilted print, no border glow
     return (
@@ -299,16 +314,18 @@ const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur 
       </AbsoluteFill>
     );
   }
-  const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.3), 0.5);
+  const standing = keyed && corner.startsWith('b');
+  const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.25), 0.62);
   return (
     <div
       style={{
-        ...cornerStyle(corner, w),
+        ...cornerStyle(corner, w, standing),
         aspectRatio: keyed || !isVideo ? undefined : '16 / 9',
-        opacity: Math.min(inn, out),
-        transform: `scale(${0.9 + 0.1 * inn})`,
-        // green-screen cutouts are often cut off at the bottom of their source frame: fade that edge out
-        ...(keyed ? {maskImage: 'linear-gradient(to bottom, #000 78%, transparent 100%)', WebkitMaskImage: 'linear-gradient(to bottom, #000 78%, transparent 100%)'} : {}),
+        opacity: standing ? 1 : Math.min(inn, out),
+        transform: standing ? undefined : `scale(${0.9 + 0.1 * inn})`,
+        transformOrigin: 'bottom',
+        // floating cutouts are often cut off at the bottom of their source frame: fade that edge out
+        ...(keyed && !standing ? {maskImage: 'linear-gradient(to bottom, #000 78%, transparent 100%)', WebkitMaskImage: 'linear-gradient(to bottom, #000 78%, transparent 100%)'} : {}),
       }}
     >
       {media('contain')}
