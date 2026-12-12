@@ -101,34 +101,21 @@ const FreezeTint: React.FC<{active: boolean; children: React.ReactNode}> = ({act
   const k = active ? interpolate(frame, [0, 5], [0, 1], {extrapolateRight: 'clamp'}) : 0;
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{filter: k ? `brightness(${1 - 0.18 * k}) saturate(${1 - 0.15 * k})` : undefined}}>{children}</AbsoluteFill>
+      {children}
+      {/* plain dark layers, no CSS filter (filters on a frozen video frame glitched in Chrome) */}
+      {k > 0 && <AbsoluteFill style={{background: `rgba(0,0,0,${0.18 * k})`}} />}
       {k > 0 && <AbsoluteFill style={{opacity: k, background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)'}} />}
     </AbsoluteFill>
   );
 };
 
 /**
- * One unified finishing pass over the whole frame: a light vignette and ~3% film grain (re-seeded every 2 frames),
- * so the graphics and the footage sit in the same image instead of looking pasted on.
+ * One finishing layer over the whole frame: a light vignette so graphics and footage sit in the same image.
+ * (In-browser film grain was removed: its SVG noise + blend mode caused one-frame compositing glitches.)
  */
-const FilmFinish: React.FC = () => {
-  const frame = useCurrentFrame();
-  const seed = Math.floor(frame / 2) % 97;
-  return (
-    <AbsoluteFill style={{pointerEvents: 'none'}}>
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.28) 100%)'}} />
-      <AbsoluteFill style={{opacity: 0.035, mixBlendMode: 'overlay'}}>
-        <svg width="100%" height="100%">
-          <filter id={`grain${seed}`}>
-            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={seed} stitchTiles="stitch" />
-            <feColorMatrix type="saturate" values="0" />
-          </filter>
-          <rect width="100%" height="100%" filter={`url(#grain${seed})`} />
-        </svg>
-      </AbsoluteFill>
-    </AbsoluteFill>
-  );
-};
+const FilmFinish: React.FC = () => (
+  <AbsoluteFill style={{pointerEvents: 'none', background: 'radial-gradient(ellipse 75% 60% at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.28) 100%)'}} />
+);
 
 const BeatView: React.FC<{beat: Beat; prev?: Beat; ep: Episode; words: Word[]; frames: number}> = ({beat, prev, ep, words, frames}) => {
   const local = beatWords(beat, words);

@@ -3,8 +3,9 @@ import words from './ep16.words.json';
 
 // EP16 — Furious 7 (2015): the Etihad Towers jumps. Script: Drive "S3 - EP16-25 [REVISED - HUD & 0s Hook v2]".
 // Voice: v2 Fenrir take (episodes/_studio_takes/ep16.wav), volume-only, leading silence trimmed (tools/prep_v2_vo.py).
-// v2 structure: the hook starts at 0.00 over moving footage (movie ducked to -18 dB), freezes only for the math,
-// one movie-audio break, ends on the last syllable so the loop is instant.
+// Opening: 2.0 s of the money shot with its own sound (glass bursts, the car flies out in flames), then a pause click
+// and the hook on that frame. The rest narrates over moving footage (movie ducked to -18 dB), freezes for the math,
+// one movie-audio break, and ends on the last syllable so the loop is instant.
 // Clips: episodes/16-furious7-skyscraper/cut_clips.py. Footage checked: the car jumps tower 1 -> 2 -> 3 with Dom in it.
 
 const C = (name: string) => `ep16/clips/${name}.mp4`;
@@ -18,11 +19,11 @@ export const ep16: Episode = {
   voBedDb: -18,
   emphasis: {yellow: ['clause', 'slow', 'laminated', 'twice'], red: ['bathroom', 'scared']},
   beats: [
-    // HOOK at 0.00: the car bursting out of tower 1, then back inside to Dom revving
-    {kind: 'vo', from: 0, to: 2.7, clip: {file: C('01-exit'), start: 0, label: 'Out the window of tower 1'}},
+    {kind: 'play', dur: 2.0, clip: {file: C('01-exit'), start: 0, label: 'Glass bursts, the car flies out of tower 1'}},
+    {kind: 'pause', from: 0, to: 5.09, clip: {file: C('01-exit'), start: 2.0, label: 'Freeze: the car mid-air', zoom: 0.06}},
     {
-      kind: 'vo', from: 2.7, to: 10.91,
-      clip: {file: C('02-rev'), start: 0, label: 'Dom revs inside the penthouse'},
+      kind: 'vo', from: 5.09, to: 10.91,
+      clip: {file: C('02-rev'), start: 0, label: 'Back inside: Dom revs in the penthouse'},
       overlays: [{type: 'pop', text: 'RUNWAY: ~60 FT', x: 50, y: 22, at: '60', dur: 2.4, color: '#FFD60A'}],
     },
     {
@@ -47,8 +48,8 @@ export const ep16: Episode = {
       kind: 'pause', from: 29.95, to: 36.75,
       clip: {file: C('06-crash'), start: 0.55, label: 'Freeze: smashing into tower 2', zoom: 0.06},
       overlays: [
-        {type: 'pop', text: '≈ 1½ FLOORS LOWER', x: 50, y: 22, at: 'half', dur: 2.4, color: '#FF3B30'},
-        // MEME (when assets land): {type: 'meme', file: 'memes/nick_young.webm', emoji: '', corner: 'br', at: 'bathroom', dur: 1.5, sfx: 'vine_boom'},
+        {type: 'pop', text: '≈ 1½ FLOORS LOWER', x: 50, y: 22, at: 'half', dur: 1.8, color: '#FF3B30'},
+        {type: 'meme', file: 'memes/nick_young.webm', emoji: '', corner: 'br', scale: 0.38, at: 'bathroom', dur: 1.6, sfx: 'vine_boom'},
       ],
     },
     {kind: 'play', dur: 1.8, clip: {file: C('06-crash'), start: 0, label: 'Into tower 2 (movie audio)'}},
@@ -64,6 +65,7 @@ export const ep16: Episode = {
         {type: 'pop', text: 'TWICE. NO BRAKES.', x: 50, y: 22, at: 'twice', dur: 2.2, color: '#FFFFFF'},
         {type: 'stamp', text: 'GRAVITY: SCARED', good: false, at: 'point', dur: 1.9},
         {type: 'sfx', name: 'boom', at: 'scared'},
+        {type: 'meme', file: 'memes/laughing_dog.webm', emoji: '', corner: 'tr', scale: 0.3, at: 'scared', dur: 0.9},
       ],
     },
   ],

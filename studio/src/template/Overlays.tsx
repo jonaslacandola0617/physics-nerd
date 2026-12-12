@@ -19,8 +19,15 @@ export const editorial = (stroke = 5): React.CSSProperties => ({
   textShadow: '0 4px 0 rgba(0,0,0,0.55), 0 2px 8px rgba(0,0,0,0.6)',
 });
 
-/** Hard shadow for vector strokes (offset, not blurred). */
-const VEC_SHADOW = 'drop-shadow(2px 3px 0 rgba(0,0,0,0.6))';
+/** Vectors draw their own hard shadow (an offset dark copy) inside the SVG. No CSS filters: stacked filters on a
+ * frozen frame made Chrome paint a broken tile of the page for one frame. */
+const SHADOW = 'rgba(0,0,0,0.55)';
+const Shadowed: React.FC<{children: (color: string | null) => React.ReactNode}> = ({children}) => (
+  <>
+    <g transform="translate(3 4)">{children(SHADOW)}</g>
+    <g>{children(null)}</g>
+  </>
+);
 
 /** Width of `text` set in the title font at `fontSize`, in px. */
 const titleWidth = (text: string, fontSize: number, letterSpacing = 0) =>
@@ -112,29 +119,38 @@ const VecLabel: React.FC<{x: number; y: number; text: string; color?: string; op
   );
 };
 
+/** Slightly bowed, drawn-on arrow, like a quick marker stroke over the footage. */
 const Arrow: React.FC<Extract<Overlay, {type: 'arrow'}>> = ({x1, y1, x2, y2, at, dur = DEFAULT_DUR, label, color}) => {
   const {visible, progress, out} = useEnvelope(at, dur);
   if (!visible) return null;
   const c = color ?? COLORS.danger;
   const [ax, ay, bx, by] = [px(x1), py(y1), px(x2), py(y2)];
-  const ex = ax + (bx - ax) * progress;
-  const ey = ay + (by - ay) * progress;
-  const ang = Math.atan2(by - ay, bx - ax);
-  const h = 26; // arrow head length, px
-  const head = `M ${ex - h * Math.cos(ang - 0.45)} ${ey - h * Math.sin(ang - 0.45)} L ${ex} ${ey} L ${ex - h * Math.cos(ang + 0.45)} ${ey - h * Math.sin(ang + 0.45)}`;
-  // label at the middle of the arrow: above a flat arrow, beside a steep one (on the side with more room)
+  const len = Math.hypot(bx - ax, by - ay);
+  // control point: 8% of the length off the straight line, always bowing the same way for a given direction
+  const qx = (ax + bx) / 2 - ((by - ay) / len) * len * 0.08;
+  const qy = (ay + by) / 2 + ((bx - ax) / len) * len * 0.08;
+  const d = `M ${ax} ${ay} Q ${qx} ${qy} ${bx} ${by}`;
+  const ang = Math.atan2(by - qy, bx - qx); // tangent at the tip
+  const h = 26;
+  const head = `M ${bx - h * Math.cos(ang - 0.45)} ${by - h * Math.sin(ang - 0.45)} L ${bx} ${by} L ${bx - h * Math.cos(ang + 0.45)} ${by - h * Math.sin(ang + 0.45)}`;
+  const headIn = interpolate(progress, [0.85, 1], [0, 1], {extrapolateLeft: 'clamp'});
   const mx = (x1 + x2) / 2;
   const my = (y1 + y2) / 2;
   const steep = Math.abs(by - ay) > Math.abs(bx - ax) * 0.8;
   const side = steep ? (mx > 50 ? 'left' : 'right') : 'above';
-  // a flat arrow's label rises above the higher end of the line so it clears the slope
   const ly = steep ? my : Math.min(y1, y2) + (Math.abs(y2 - y1) < 6 ? 0 : 2);
   return (
     <AbsoluteFill style={{opacity: out}}>
-      <svg viewBox={`0 0 ${BOX_W} ${BOX_H}`} style={{width: '100%', height: '100%', filter: VEC_SHADOW}}>
-        <line x1={ax} y1={ay} x2={ex} y2={ey} stroke={c} strokeWidth={6} strokeLinecap="round" />
-        <circle cx={ax} cy={ay} r={9} fill={COLORS.white} stroke={c} strokeWidth={4} />
-        {progress > 0.15 && <path d={head} fill="none" stroke={c} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />}
+      <svg viewBox={`0 0 ${BOX_W} ${BOX_H}`} style={{width: '100%', height: '100%'}}>
+        <Shadowed>
+          {(sh) => (
+            <>
+              <path d={d} fill="none" stroke={sh ?? c} strokeWidth={7} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - progress} />
+              <circle cx={ax} cy={ay} r={9} fill={sh ?? COLORS.white} stroke={sh ?? c} strokeWidth={4} />
+              {headIn > 0 && <path d={head} fill="none" stroke={sh ?? c} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" opacity={headIn} />}
+            </>
+          )}
+        </Shadowed>
       </svg>
       {label && <VecLabel x={mx} y={ly} side={side} text={label} opacity={interpolate(progress, [0.5, 1], [0, 1], {extrapolateLeft: 'clamp'})} />}
     </AbsoluteFill>
@@ -148,10 +164,16 @@ const Radius: React.FC<Extract<Overlay, {type: 'radius'}>> = ({cx, cy, r, at, du
   const x1 = x0 + px(r) * progress;
   return (
     <AbsoluteFill style={{opacity: out}}>
-      <svg viewBox={`0 0 ${BOX_W} ${BOX_H}`} style={{width: '100%', height: '100%', filter: VEC_SHADOW}}>
-        <line x1={x0} y1={y0} x2={x1} y2={y0} stroke={COLORS.accent} strokeWidth={5} strokeDasharray="18 12" strokeLinecap="round" />
-        <circle cx={x0} cy={y0} r={9} fill={COLORS.accent} />
-        {progress > 0.98 && <circle cx={x1} cy={y0} r={9} fill={COLORS.accent} />}
+      <svg viewBox={`0 0 ${BOX_W} ${BOX_H}`} style={{width: '100%', height: '100%'}}>
+        <Shadowed>
+          {(sh) => (
+            <>
+              <line x1={x0} y1={y0} x2={x1} y2={y0} stroke={sh ?? COLORS.accent} strokeWidth={5} strokeDasharray="18 12" strokeLinecap="round" />
+              <circle cx={x0} cy={y0} r={9} fill={sh ?? COLORS.accent} />
+              {progress > 0.98 && <circle cx={x1} cy={y0} r={9} fill={sh ?? COLORS.accent} />}
+            </>
+          )}
+        </Shadowed>
       </svg>
       <VecLabel x={cx + r / 2} y={cy} text={label} color={COLORS.accent} opacity={interpolate(progress, [0.4, 1], [0, 1], {extrapolateLeft: 'clamp'})} />
     </AbsoluteFill>
@@ -172,10 +194,10 @@ const Spin: React.FC<Extract<Overlay, {type: 'spin'}>> = ({cx, cy, r, at, dur = 
           width: `${r * 2}%`,
           aspectRatio: '1',
           transform: `translate(-50%,-50%) rotate(${rot}deg)`,
-          filter: VEC_SHADOW,
         }}
       >
-        <svg viewBox="0 0 100 100" style={{width: '100%', height: '100%'}}>
+        <svg viewBox="0 0 100 100" style={{width: '100%', height: '100%', overflow: 'visible'}}>
+          <path d="M50 4 A46 46 0 1 1 8 32" fill="none" stroke={SHADOW} strokeWidth={2.2} strokeLinecap="round" transform="translate(0.4 0.5)" />
           <path d="M50 4 A46 46 0 1 1 8 32" fill="none" stroke={COLORS.accent} strokeWidth={2.2} strokeLinecap="round" />
           <path d="M3 22 L8 32 L18 27" fill="none" stroke={COLORS.accent} strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" />
           <circle cx="50" cy="4" r="2.4" fill={COLORS.white} />
@@ -279,7 +301,16 @@ const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur 
   }
   const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.3), 0.5);
   return (
-    <div style={{...cornerStyle(corner, w), aspectRatio: keyed || !isVideo ? undefined : '16 / 9', opacity: Math.min(inn, out), transform: `scale(${0.9 + 0.1 * inn})`, filter: 'drop-shadow(3px 4px 0 rgba(0,0,0,0.45))'}}>
+    <div
+      style={{
+        ...cornerStyle(corner, w),
+        aspectRatio: keyed || !isVideo ? undefined : '16 / 9',
+        opacity: Math.min(inn, out),
+        transform: `scale(${0.9 + 0.1 * inn})`,
+        // green-screen cutouts are often cut off at the bottom of their source frame: fade that edge out
+        ...(keyed ? {maskImage: 'linear-gradient(to bottom, #000 78%, transparent 100%)', WebkitMaskImage: 'linear-gradient(to bottom, #000 78%, transparent 100%)'} : {}),
+      }}
+    >
       {media('contain')}
     </div>
   );

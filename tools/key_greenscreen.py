@@ -14,6 +14,8 @@ Compilation videos: find the meme's start time first (a contact sheet helps), th
 """
 import argparse
 import subprocess
+
+import numpy as np
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,8 +34,23 @@ def main():
 
     out = ROOT / "studio" / "public" / "memes" / f"{a.name}.webm"
     out.parent.mkdir(parents=True, exist_ok=True)
-    vf = (f"scale='min(720,iw)':-2,fps=30,chromakey={a.color}:{a.sim}:{a.blend},"
-          f"despill=type=green:mix=0.6:expand=0.1,format=yuva420p")
+    # auto-crop: union bounding box of the opaque pixels over the whole cut, plus a small margin
+    iw, ih = (int(v) for v in subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", a.src],
+        capture_output=True, text=True, check=True).stdout.strip().split(","))
+    w = min(720, iw)
+    h = int(ih * w / iw) // 2 * 2
+    key = f"scale={w}:{h},fps=30,chromakey={a.color}:{a.sim}:{a.blend}"
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{a.start}", "-t", f"{a.dur}", "-i", a.src,
+                          "-vf", key + ",format=rgba,alphaextract,fps=10", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                         capture_output=True, check=True).stdout
+    alpha = np.frombuffer(raw, np.uint8).reshape(-1, h, w).max(axis=0) > 40
+    ys, xs = np.nonzero(alpha)
+    m = 12
+    x0, x1 = max(0, xs.min() - m), min(w, xs.max() + m + 1)
+    y0, y1 = max(0, ys.min() - m), min(h, ys.max() + m + 1)
+    cw, ch = (x1 - x0) // 2 * 2, (y1 - y0) // 2 * 2
+    vf = f"{key},crop={cw}:{ch}:{x0}:{y0},despill=type=green:mix=0.6:expand=0.1,format=yuva420p"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a.start}", "-t", f"{a.dur}", "-i", a.src, "-vf", vf,
                     "-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-b:v", "0", "-crf", "30", "-row-mt", "1",
                     "-auto-alt-ref", "0", "-c:a", "libopus", "-b:a", "96k", str(out)], check=True)
@@ -42,9 +59,10 @@ def main():
     mid = int(a.dur * 15)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-c:v", "libvpx-vp9", "-i", str(out),
                     "-filter_complex", f"[0:v]select=eq(n\\,{mid}),format=rgba,setpts=0[fg];"
-                    "color=c=0xBBBBBB:s=720x720:d=1,format=rgba[bg];[bg][fg]overlay=0:0:format=auto",
+                    f"color=c=0xBBBBBB:s={cw}x{ch}:d=1,format=rgba[bg];"
+                    "[bg][fg]overlay=0:0:format=auto",
                     "-frames:v", "1", str(prev)], check=True)
-    print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB), preview {prev.name}")
+    print(f"wrote {out.relative_to(ROOT)} {cw}x{ch} ({out.stat().st_size // 1024} KB), preview {prev.name}")
 
 
 if __name__ == "__main__":
