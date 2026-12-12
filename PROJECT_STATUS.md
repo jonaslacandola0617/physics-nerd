@@ -2,6 +2,10 @@
 
 Start every new session with: **"Read PROJECT_STATUS.md and continue."**
 
+> **2026-12-12: v3 ("Scene Mechanics quality") is the current plan. Read `HANDOFF_V3.md` FIRST**: new scripts
+> (`episodes/SCRIPTS_V3.md`), new edit style, line-by-line voices. It overrides older style docs where they disagree.
+> The work is on branch `claude/nice-goodall-95bt35`; merge it into `main` first (HANDOFF_V3.md §0).
+
 Physics Nerd is the user's YouTube Shorts channel. Each episode is a short (≈50–68 s) **reaction** to an iconic movie scene with a quick physics breakdown, narrated by an AI voice. It's a reaction, not an explainer. No fake engineer/expert persona, no on-screen source citations. The user is budget-conscious: keep replies short.
 
 ## Where things stand
