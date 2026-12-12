@@ -3,9 +3,10 @@
 **Read this before anything else.** It overrides STYLE_GUIDE.md, PLAYBOOK.md and the "HUD & 0s Hook v2" Drive docs
 wherever they disagree. PROJECT_STATUS.md has the full history; this file is what to DO next.
 
-## 0. First step: get the work onto main
-All of this lives on branch `claude/nice-goodall-95bt35` (pushed). Merge it into `main` before starting:
-`git fetch origin claude/nice-goodall-95bt35 && git checkout main && git merge --no-edit FETCH_HEAD && git push origin main`
+## 0. Where the work is
+Already merged into `main` (2026-12-12): template v3, memes, tools, SCRIPTS_V3 (EP16–55), the season docx files,
+this handoff. NOT merged: the EP16/EP26 v3 test renders (the user rejected them); main keeps its older renders.
+Do not merge `claude/nice-goodall-95bt35` again wholesale: it would bring those renders in.
 
 ## 1. What the user wants (in their words)
 "I want it to feel human, I want the jokes to actually hit, I want people to relate... I want to be Scene Mechanics."
@@ -29,17 +30,24 @@ Studio, Fenrir). Everything else gets as human as possible.
   `'bl'`/`'br'` stands on the bottom edge (scale up to 0.62). Volume in dB per meme.
 - `ClipRef.rate`: slow motion, so a 1–2 s clip can carry a 3–4 s line (keep `start + dur*rate` inside the clip!).
 - EP16 and EP26 rebuilt in this style (`src/episodes/ep16.ts`, `ep26.ts`): **copy their pattern** for every episode.
-  Renders: `renders/ep16.mp4`, `renders/ep26.mp4` (still on the OLD v2 voice: they're redone once v3 voices exist).
+  The v3 test renders of EP16/EP26 were NOT accepted by the user and were kept off main (they live only on branch
+`claude/nice-goodall-95bt35`). Redo both once v3 voices exist, and aim higher: the user wants it to feel human.
 - Keyed reaction memes in `studio/public/memes/` (README there says which line each one fits).
 - Tools: `tools/join_lines.py` (joins line-by-line TTS files), `tools/transcribe_words.py` (word timestamps),
   `tools/prep_v2_vo.py` (trim + volume only), `tools/key_greenscreen.py` (green screen → alpha WebM),
   `tools/master_audio.py` (−14 LUFS).
 
 ## 4. The new scripts
-`episodes/SCRIPTS_V3.md`: EP16–EP35 rewritten by Claude with the rules at its top (same fact-checked physics as
-v2). The user records them in AI Studio **one line per generation** (`ep16_01.wav`, `ep16_02.wav`, ...) and uploads
-the folders to Drive `Audio/S3v3` and `Audio/S4v3`. For EP36–55 (S5/S6, locked v2 docs, no voices yet): rewrite them
-with the same rules BEFORE the user records anything.
+`episodes/SCRIPTS_V3.md`: EP16–EP55 (S3 to S6) rewritten by Claude with the rules at its top (same fact-checked
+physics as v2). The user records them in AI Studio **one line per generation** (`ep16_01.wav`, `ep16_02.wav`, ...)
+and uploads the folders to Drive `Audio/S3v3`, `Audio/S4v3`, `Audio/S5v3`, `Audio/S6v3`.
+
+Word versions for the user's Drive script docs are in `episodes/docs_v3/` (one per season, with a
+"Paste into AI Studio" list per episode). Regenerate after editing SCRIPTS_V3.md with
+`python3 -I tools/scripts_to_docx.py OLD_SEASON.docx 3 OUT.docx` (the old season docx supplies titles, upload
+titles and fact notes). Drive doc IDs: S3 `1u6brIcqRhm26UT3_1lXj-YzdyRDa0wK4`, S4 `1R7LOStvHJasPbkEqgG6ckHfUqg33-gZ1`,
+S5 `17764Phh8oT1YwDeTYLWQyeE-lKisILAY`, S6 `1NnCwLOoRcjXMNvVo6PWfgMIjbao5pIKL`.
+If the user edits a doc in Drive, that doc wins: copy the changes back into SCRIPTS_V3.md before building.
 
 ## 5. Per-episode recipe (v3)
 1. Download the line files from Drive (see PROJECT_STATUS "Drive access"; `embeddedfolderview` + `drive.usercontent` URLs).
@@ -64,9 +72,9 @@ with the same rules BEFORE the user records anything.
    Flags on movie pillars/hard cuts are false alarms: compare with the source clip.
 
 ## 6. Still needed from the user
-- v3 voices for EP16–35 (line by line, see the top of SCRIPTS_V3.md).
+- v3 voices for EP16–55 (line by line, see the top of SCRIPTS_V3.md).
 - Cutaway photos for the `[PHOTO: ...]` cues (list at the bottom of this file). The ones already in
-  `studio/public/epNN/assets/` and Drive `Images/S3`, `Images/S4` can be reused.
+  `studio/public/epNN/assets/` and Drive `Images/S3` to `Images/S6` can be reused.
 - Optional: a Google AI Studio API key as a **Network secret** on the cloud environment "physics-nerd"
   (host `generativelanguage.googleapis.com`, header `x-goog-api-key`). Then the agent can generate the voice lines
   itself (Fenrir, style prompt and per-line directions from SCRIPTS_V3.md). Never ask for the key in chat.
@@ -80,4 +88,7 @@ EP16 living room, toilet (have) · EP17 airport baggage scale, crushed soda can 
 Schenectady split tanker (1943, public domain photo) · EP20 Kip Thorne, crushed can · EP21 blender · EP22 limbo ·
 EP23 velcro · EP24 Earth and Moon to scale · EP25 marathon runners, golden retriever · EP26 fighter jet, crash
 barrier (have) · EP27 pizza falling apart · EP29 soda spraying · EP30 crash test dummy · EP31 bowling ball ·
-EP32 gecko foot, peeling sticker.
+EP32 gecko foot, peeling sticker · EP36 subway train · EP37 cracked egg · EP39 kite · EP40 beanbag ·
+EP41 beach ball pushed underwater · EP42 capsized boat · EP43 tank shooting off · EP45 old camper RV ·
+EP46 shoulder x-ray · EP48 jackhammer · EP49 crushed can · EP50 lobster pot · EP51 85 mph speedometer ·
+EP54 blown out door · EP55 oven tray.

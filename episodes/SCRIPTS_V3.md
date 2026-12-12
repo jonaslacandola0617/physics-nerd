@@ -1,4 +1,4 @@
-# Physics Nerd: v3 scripts, EP16 to EP35 (Scene Mechanics style)
+# Physics Nerd: v3 scripts, EP16 to EP55 (Scene Mechanics style)
 
 Written 2026-12-12 from the 20 Scene Mechanics reference Shorts (analysis: PROJECT_STATUS.md, "reference analysis").
 Same physics as the v2 docs (every number below was already fact-checked there, plus three new ones noted with ✔).
@@ -265,8 +265,216 @@ a vector. `⏸ (n s, what)` the movie break.
 ⏸ (2 s, the plane explodes)
 5. (closer) Real ending: the bad guys fly off, and McClane's standing on a runway with a wet lighter.
 
+## EP36 · The Avengers · Hulk punches the Leviathan
+⏸ OPEN (3 s): "I'm always angry." Hulk punches the Leviathan.
+1. (losing it) Bro. What is New York asphalt made of?
+2. (explaining) That thing is an armored space whale. Thousands of tons, doing about forty miles an hour. `[NUM: ~40 MPH]`
+3. (explaining) To stop it with one punch, all that momentum has to go through Hulk's feet and into the street.
+⏸ (2.5 s, the Leviathan flips over him)
+4. (simple) And Hulk can be as strong as he wants. The street isn't. `[ARROW: force through the legs into the road]`
+5. (dry) That's regular asphalt over subway tunnels. He doesn't stop the whale. He goes through the road and catches the subway. `[PHOTO: subway train]`
+⏸ (2 s, the Avengers circle up)
+6. (closer) Strongest material in the MCU? Not vibranium. New York concrete.
+
+## EP37 · The Batman · wingsuit crash
+⏸ OPEN (3 s): the chute snags, he slams into the bridge and bounces off a bus.
+1. (wincing) Okay. I love this movie. But Bruce is paralyzed.
+2. (explaining) He hits concrete at around fifty five miles an hour, then bounces off a bus. `[NUM: ~55 MPH]`
+⏸ (2.5 s, rolling down the road)
+3. (preempting the comments) And yes, I know. "He's wearing armor."
+4. (explaining) Armor stops knives and bullets. It doesn't stop your brain hitting the inside of your skull. Fifty five to zero in a tenth of a second is over twenty G's. `[NUM: 25 G]` ✔
+5. (relatable) It's an egg in a steel box. The box is fine. The egg is not. `[PHOTO: cracked egg]`
+⏸ (2 s, Batman groans and stands up)
+6. (closer) That's not a limp. That's a medevac.
+
+## EP38 · Superman (1978) · catching Lois
+⏸ OPEN (3 s): Lois falls, Superman catches her.
+1. (deadpan) Superman saved Lois from hitting the ground. By being the ground.
+2. (explaining) She falls around ten stories. That's about sixty miles an hour when he grabs her. `[NUM: ~60 MPH]`
+⏸ (2.5 s, "Easy, miss. I've got you.")
+3. (explaining) And he stops her dead in about a foot. That's over a hundred G's. Into two arms made of steel. `[NUM: 100+ G]` ✔
+4. (dry) Pavement or Superman. Same result. Better outfit.
+5. (explaining) To actually save her, he dives down, matches her speed, and curves up slowly. `[ARROW: the gentle catch curve]`
+⏸ (2 s, "You've got me? Who's got you?")
+6. (closer) She asks who's got him. Wrong question. Who's got her spine?
+
+## EP39 · The Martian · the dust storm
+⏸ OPEN (3 s): the storm hits, the antenna takes Watney out.
+1. (respect, then the twist) The Martian gets almost everything right. Except the first five minutes.
+2. (explaining) Mars has air, but barely. Less than one percent of Earth's.
+⏸ (2.5 s, the storm)
+3. (explaining) So a hundred mile an hour storm on Mars pushes like a gentle breeze here. Under ten miles an hour. `[NUM: 100 MPH on Mars ≈ <10 MPH here]` ✔
+4. (laughing) You can't tip a rocket with that. You can barely fly a kite. `[PHOTO: kite]`
+5. (fun fact voice) And the author knows. Andy Weir said he made the storm up on purpose, just to strand Watney.
+⏸ (2 s, Watney alone)
+6. (closer, real life) Stranded on Mars by a light breeze. Honestly, same thing happens to my flights.
+
+## EP40 · Captain America · the bouncing shield
+⏸ OPEN (3 s, Civil War): the shield ricochets off the walls.
+1. (suspicious) How is this shield bouncing?
+2. (explaining) In the first movie, Howard Stark says vibranium is completely vibration absorbent. That's why Cap can take Thor's hammer and not fly into orbit.
+⏸ (2.5 s, the hammer block from The Avengers, framed)
+3. (explaining) But a bounce needs the energy to come back out. If the shield soaks up all of it, nothing comes back.
+4. (dry) It hits the wall and drops. Like a wet beanbag. `[PHOTO: beanbag]`
+⏸ (2 s, Peter: "That thing does not obey the laws of physics at all.")
+5. (closer) Even Spider-Man said it. And the kid's right.
+
+## EP41 · Pirates of the Caribbean · walking under the boat
+⏸ OPEN (3 s): Jack and Will walk the sea floor under the boat.
+1. (amused) Jack Sparrow's escape plan: walk across the ocean floor. Under a boat.
+2. (explaining) That boat is trapping about a thousand liters of air. That pushes up with more than a ton. Literally a ton. `[NUM: 2,000+ LB UP]`
+⏸ (2.5 s, the walk)
+3. (explaining) Two guys weigh maybe three fifty together. Underwater, even less.
+4. (laughing) They're not walking that boat down. That boat is taking them up. Fast. `[PHOTO: beach ball pushed underwater]`
+⏸ (2 s, they come up on the beach)
+5. (closer) Jack Sparrow didn't need a boat. He needed an anchor.
+
+## EP42 · Godzilla vs. Kong · the aircraft carrier
+⏸ OPEN (3 s): Godzilla climbs onto the carrier.
+1. (shocked) Who let Godzilla on the boat? `[REACT: kid_shocked]`
+2. (explaining) A Nimitz carrier weighs about a hundred thousand tons. Fully loaded. `[NUM: ~100,000 TONS]`
+3. (explaining) Godzilla alone is officially around ninety nine thousand tons. Kong adds tens of thousands more.
+⏸ (2.5 s, the fight on the deck)
+4. (simple) So that's two monsters, heavier than the whole ship, standing on top of it.
+5. (dry) Boats float by pushing water aside. This one runs out of water to push. It rolls over, and they're both swimming. `[PHOTO: capsized boat]`
+⏸ (2 s, a punch lands)
+6. (closer) The Navy spent billions on that ship. Godzilla used it as a boogie board.
+
+## EP43 · Jaws · the scuba tank
+⏸ OPEN (3 s): start RIGHT AFTER Brody's line (no swearing in the opening), the rifle aims.
+1. (excited) One of the most famous shots in movie history. And it's wrong.
+2. (explaining) A scuba tank is full of air. Normal air. It's not fuel. There's nothing in there to explode.
+⏸ (2.5 s, the shot and the boom)
+3. (fun fact voice) MythBusters actually tested this. They shot a scuba tank. No fireball.
+4. (laughing) The air rushes out and the tank turns into a rocket. `[PHOTO: tank shooting off]`
+⏸ (2 s, the shark sinks)
+5. (closer) Brody doesn't blow up the shark. He gives it a jetpack.
+
+## EP44 · Star Wars (1977) · space dogfights
+⏸ OPEN (3 s): X-wings and TIE fighters scream past.
+1. (smiling) Space battles sound amazing. Space would like a word.
+2. (explaining) There's no air in space, so nothing carries the sound. Every blast, every explosion, every TIE fighter scream. Silent.
+⏸ (2.5 s, a loud TIE fighter flyby)
+3. (explaining) And the banking. Planes tilt their wings because the air pushes on them. No air, no push. Tilting an X-wing does nothing.
+4. (cool) A real space fighter just spins around and flies backward while shooting.
+⏸ (2 s, the trench run)
+5. (closer, honest) Honestly though? A silent Death Star run would be terrifying. Lucas made the right call.
+
+## EP45 · 2012 · outrunning the volcano
+⏸ OPEN (3 s): Yellowstone erupts, the RV floors it.
+1. (disbelief) John Cusack is outrunning a volcano. In an RV.
+2. (explaining) That cloud is a pyroclastic flow. Gas, ash and rock moving at a hundred to over four hundred miles an hour. Faster than a Formula One car. `[NUM: 100 to 450 MPH]`
+⏸ (2.5 s, the cloud behind them)
+3. (explaining) And it's over a thousand degrees inside.
+4. (dry) That RV does sixty. Downhill. With the wind. It's gone in seconds. `[PHOTO: old camper RV]`
+⏸ (2 s, flaming rocks falling)
+5. (closer) That's not an escape. That's how Pompeii happened.
+
+## EP46 · Iron Man 3 · barrel of monkeys
+⏸ OPEN (3 s): the passengers fall, the human chain forms.
+1. (impressed) Barrel of monkeys. Great name. Terrible physics.
+2. (explaining) Thirteen people in one chain. The person at the top is holding twelve people. That's over two thousand pounds. `[NUM: 2,000+ LB]`
+⏸ (2.5 s, the chain falling)
+3. (explaining) Then Tony pulls up before the water. That pull up adds two or three G's. Now it's four to six thousand pounds. On one arm.
+4. (wincing) Tony zapping their hands so they can't let go doesn't help. The grip holds. The shoulder doesn't. `[PHOTO: shoulder x-ray]`
+⏸ (2 s, everyone drops into the water)
+5. (closer, dark) Everyone survived. The guy at the top just has really long arms now.
+
+## EP47 · Fast X · driving down the dam
+⏸ OPEN (3 s): the Charger goes over the dam wall.
+1. (losing it) Dom is driving down a dam. Like, down. `[REACT: kid_shocked]`
+2. (explaining) Tires grip because the car pushes into the road. On a wall, gravity pulls along the wall, not into it.
+⏸ (2.5 s, the drive down)
+3. (simple) No push, no grip. No grip, no steering, no gas, no brakes.
+4. (dry) That's not driving anymore. That's falling with the radio on.
+5. (explaining) An F1 car at serious speed makes enough downforce to stick. A Charger doesn't.
+⏸ (2 s, the fireball)
+6. (closer) Fast X: the first car chase that's technically skydiving.
+
+## EP48 · John Wick: Chapter 2 · the silent subway fight
+⏸ OPEN (3 s): suppressed shots across the station.
+1. (confused) Why is nobody reacting to this?
+2. (explaining) Silencers aren't silent. A suppressed nine millimeter is still around a hundred thirty decibels. `[NUM: ~130 dB]`
+⏸ (2.5 s, the shots)
+3. (relatable) That's louder than a jackhammer. Louder than a chainsaw. Inside a tiled tunnel, it echoes. `[PHOTO: jackhammer]`
+4. (dry) And the commuters just... keep walking.
+⏸ (2 s, Wick and Cassian on the stairs)
+5. (closer) Actually, that's the most realistic part. New Yorkers would ignore it.
+
+## EP49 · The Core · stepping outside
+⏸ OPEN (3 s): the crew steps out into the giant geode.
+1. (deadpan) They're deep in the Earth's mantle. And they just... stepped outside.
+2. (explaining) Down there it's thousands of degrees. Hotter than surface lava.
+⏸ (2.5 s, the crystal cave)
+3. (explaining) And the pressure is hundreds of thousands of atmospheres. Solid rock flows like warm plastic.
+4. (dry) A hollow crystal cave doesn't last down there. It gets squeezed shut. With them inside. `[PHOTO: crushed can]`
+⏸ (2 s, the shiny suits)
+5. (closer) The suits look great though. Ten out of ten for style.
+
+## EP50 · Batman Begins · the microwave emitter
+⏸ OPEN (3 s): the emitter flashes the water mains to steam.
+1. (confused) So this machine boils water inside pipes. Through concrete.
+2. (dry) Cool. You're sixty percent water. `[NUM: 60% WATER]`
+⏸ (2.5 s, steam bursting from the street)
+3. (explaining) Anything strong enough to boil water through steel pipes boils every person standing next to it. Ra's al Ghul included.
+4. (flat) Gotham doesn't panic. Gotham steams. `[PHOTO: lobster pot]`
+⏸ (2 s, the train with the emitter)
+5. (closer) Best plan Ra's ever had: microwave Gotham. Worst plan: stand next to the microwave.
+
+## EP51 · Back to the Future · 88 in a parking lot
+⏸ OPEN (3 s): the DeLorean launches across the Twin Pines lot.
+1. (nostalgic) Great Scott. That's a short parking lot.
+2. (explaining) The real DeLorean had a hundred thirty horsepower. Zero to sixty took about ten seconds. `[NUM: 0–60 in ~10 s]`
+⏸ (2.5 s, the run)
+3. (explaining) After a full quarter mile, it was doing about eighty. Eighty eight needs even more road than that. `[NUM: ¼ MILE → ~80 MPH]`
+4. (fun fact voice) And the real speedometer only went to eighty five. The movie had to build a fake one. `[PHOTO: 85 mph speedometer]`
+⏸ (2 s, the fire trails)
+5. (closer) Marty didn't need plutonium. He needed a longer parking lot.
+
+## EP52 · Wanted · curving the bullet
+⏸ OPEN (3 s): Wesley flicks his arm and the bullet curves.
+1. (deadpan) Bro is throwing a curveball. With a gun.
+2. (explaining) Once a bullet leaves the barrel, it goes straight. A tiny drop, a little wind. That's it.
+⏸ (2.5 s, the curve)
+3. (explaining) Swinging your arm adds maybe thirty miles an hour sideways. The bullet's doing eight hundred forward. It doesn't bend. It just goes straight, slightly to the side. `[NUM: 30 vs 800 MPH]`
+4. (fun fact voice) MythBusters built a machine that whips a gun way faster than any human. The bullet still flew dead straight. `[REACT: facepalm_walkaway]`
+⏸ (2 s, the bullet hits)
+5. (closer) Curving bullets? Fake. Curving free kicks? That's just Beckham.
+
+## EP53 · Return of the King · Mount Doom
+⏸ OPEN (3 s): Frodo and Gollum fight over the lava.
+1. (worried) Everyone's worried about the ring. I'm worried about the heat.
+2. (explaining) Lava is around two thousand degrees. They're standing right over a lake of it. Inside a mountain. `[NUM: ~2,000°F]`
+⏸ (2.5 s, the fight)
+3. (explaining) Heat radiation climbs insanely fast with temperature. That close, their cloaks are smoking and their skin is blistering.
+4. (dry) And the air in there is volcanic gas. Breathing it burns.
+⏸ (2 s, Gollum falls)
+5. (closer) Gollum fell in. Honestly, everyone in that room was already cooking.
+
+## EP54 · Independence Day · the tunnel door
+⏸ OPEN (3 s): the fireball rushes the tunnel, Boomer jumps.
+1. (smiling) Everyone remembers the dog. Let's talk about the door.
+2. (explaining) That blast moves faster than sound, with enough pressure to flatten buildings.
+⏸ (2.5 s, the fire rushing through)
+3. (explaining) And a tunnel doesn't protect you. It funnels the blast. It makes it worse.
+4. (dry) That little maintenance door is coming off its hinges. And the fire eats the oxygen on its way past. `[PHOTO: blown out door]`
+⏸ (2 s, Boomer makes it in)
+5. (closer) Boomer survived anyway. Because in movies, the dog always survives.
+
+## EP55 · The Day After Tomorrow · running from the cold
+⏸ OPEN (3 s): the frost races down the hallway.
+1. (deadpan) Jake Gyllenhaal is running from... the cold.
+2. (explaining) That freezing air comes from way up high. But air that comes down gets squeezed, and squeezed air warms up. ✔
+⏸ (2.5 s, the freeze wave)
+3. (fun fact voice) That's the number one thing weather scientists hate about this movie.
+4. (relatable) And even super cold air can't freeze stone in half a second. Air is bad at moving heat. It's why you can put your hand in a hot oven for a second, but you can't touch the tray. `[PHOTO: oven tray]`
+⏸ (2 s, the door slams shut)
+5. (closer) He survived by burning tax law books. Finally, a use for them.
+
 ---
 ✔ New facts not in the v2 docs (checked 2026-12-12): Lykan 0–60 in ~2.8 s ⇒ ~42 mph after 60 ft at constant
 acceleration; SS Schenectady, a T2 tanker that split in two at its fitting dock in Portland, Oregon, January 1943;
 fighter pilots tolerate ~9 G with a G-suit; a car windshield is ~1.2 m², so 14.7 psi on it ≈ 27,000 lb ≈ 13 tons;
-Inception's van in free fall gives 0 G inside (the v2 doc's own point).
+Inception's van in free fall gives 0 G inside (the v2 doc's own point); EP37 24.6 m/s stopped in 0.1 s ≈ 25 G;
+EP38 27 m/s stopped over 0.3 m ≈ 120 G; EP39 Mars air ≈ 0.6% of Earth's, so equal force needs √0.006 ≈ 0.08 of the
+speed (100 mph ≈ 8 mph); EP55 sinking air warms by adiabatic compression (~10 °C per km).
