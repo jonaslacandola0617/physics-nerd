@@ -38,14 +38,17 @@ Studio, Fenrir). Everything else gets as human as possible.
   `tools/master_audio.py` (−14 LUFS).
 
 ## 4. The new scripts
-`episodes/SCRIPTS_V3.md`: EP16–EP55 (S3 to S6) rewritten by Claude with the rules at its top (same fact-checked
+`episodes/SCRIPTS_V3.md`: EP01–EP55 (S1 to S6) rewritten by Claude with the rules at its top (same fact-checked
 physics as v2). The user records them in AI Studio **one line per generation** (`ep16_01.wav`, `ep16_02.wav`, ...)
-and uploads the folders to Drive `Audio/S3v3`, `Audio/S4v3`, `Audio/S5v3`, `Audio/S6v3`.
+and uploads the folders to Drive `Audio/S1v3` to `Audio/S6v3` (S1 = EP01–05, S2 = EP06–15, then 10 per season).
+EP01–15 were already rendered and some are uploaded: the user is redoing the ones not yet uploaded with these
+scripts, so ask which before rebuilding. Their clips are already cut in `studio/public/ep01..ep15/clips/`; the
+v3 lines were written to fit those clips. EP01–15 blocks carry their own `Upload:` and `Facts:` lines.
 
 Word versions for the user's Drive script docs are in `episodes/docs_v3/` (one per season, with a
 "Paste into AI Studio" list per episode). Regenerate after editing SCRIPTS_V3.md with
 `python3 -I tools/scripts_to_docx.py OLD_SEASON.docx 3 OUT.docx` (the old season docx supplies titles, upload
-titles and fact notes). Drive doc IDs: S3 `1u6brIcqRhm26UT3_1lXj-YzdyRDa0wK4`, S4 `1R7LOStvHJasPbkEqgG6ckHfUqg33-gZ1`,
+titles and fact notes; for S1/S2 pass `-` instead of a docx). Drive doc IDs: S3 `1u6brIcqRhm26UT3_1lXj-YzdyRDa0wK4`, S4 `1R7LOStvHJasPbkEqgG6ckHfUqg33-gZ1`,
 S5 `17764Phh8oT1YwDeTYLWQyeE-lKisILAY`, S6 `1NnCwLOoRcjXMNvVo6PWfgMIjbao5pIKL`.
 If the user edits a doc in Drive, that doc wins: copy the changes back into SCRIPTS_V3.md before building.
 
@@ -72,9 +75,9 @@ If the user edits a doc in Drive, that doc wins: copy the changes back into SCRI
    Flags on movie pillars/hard cuts are false alarms: compare with the source clip.
 
 ## 6. Still needed from the user
-- v3 voices for EP16–55 (line by line, see the top of SCRIPTS_V3.md).
+- v3 voices for EP01–55 (line by line, see the top of SCRIPTS_V3.md).
 - Cutaway photos for the `[PHOTO: ...]` cues (list at the bottom of this file). The ones already in
-  `studio/public/epNN/assets/` and Drive `Images/S3` to `Images/S6` can be reused.
+  `studio/public/epNN/assets/` and Drive `Images/` can be reused.
 - Optional: a Google AI Studio API key as a **Network secret** on the cloud environment "physics-nerd"
   (host `generativelanguage.googleapis.com`, header `x-goog-api-key`). Then the agent can generate the voice lines
   itself (Fenrir, style prompt and per-line directions from SCRIPTS_V3.md). Never ask for the key in chat.
@@ -84,6 +87,11 @@ Volume-only edits on voices; never download from pirate sites; never commit full
 every number; commit clips, timelines and renders; keep replies to the user short, English only, no hyphens in prose.
 
 ## Photo shopping list (from SCRIPTS_V3.md)
+EP01 fighter pilot in a G-suit · EP02 deadlift world record, crumbling brick wall · EP03 keychain, rooftop railing ·
+EP04 car spinning its tires in snow · EP05 chicken drumstick, guy on a bicycle · EP06 crumpled race car, egg in a tin
+can · EP07 rifle bullet, SR-71 · EP08 street light base bolts, nitrogen piston · EP09 Kevlar suit lining, baseball
+bat · EP10 grain of rice · EP11 car, hood ornament · EP12 balloon flying off · EP13 stunt harness, hurricane,
+paintball · EP14 city from above, spaghetti · EP15 aircraft carrier, coffee shop, giraffe ·
 EP16 living room, toilet (have) · EP17 airport baggage scale, crushed soda can · EP18 belly flop · EP19 SS
 Schenectady split tanker (1943, public domain photo) · EP20 Kip Thorne, crushed can · EP21 blender · EP22 limbo ·
 EP23 velcro · EP24 Earth and Moon to scale · EP25 marathon runners, golden retriever · EP26 fighter jet, crash
