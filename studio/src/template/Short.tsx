@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {Captions} from './Captions';
 import {ClipView} from './Clip';
-import {BODY_FONT, COLORS, LAYOUT, TITLE_FONT} from './fonts';
+import {COLORS, LAYOUT, TITLE_FONT} from './fonts';
 import {OverlayView} from './Overlays';
 import {At, Beat, Episode, Overlay, SfxName, Word} from './types';
 
@@ -64,7 +64,9 @@ const AUTO_SFX: Partial<Record<Overlay['type'], SfxName>> = {
   radius: 'whoosh',
   spin: 'whoosh',
 };
-const SFX_VOLUME: Record<SfxName, number> = {click: 0.9, resume: 0.8, pop: 0.45, whoosh: 0.4, boom: 0.8, ding: 0.4};
+/** Kept low so the voice stays on top; meme SFX (anything not listed) default to 0.35. */
+const SFX_VOLUME: Record<string, number> = {click: 0.8, resume: 0.7, pop: 0.3, whoosh: 0.25, boom: 0.6, ding: 0.3};
+const sfxFile = (name: string) => `sfx/${/\.(wav|mp3)$/.test(name) ? name : `${name}.wav`}`;
 
 const TitleBar: React.FC<{lines: [string, string]}> = ({lines}) => (
   <div
@@ -80,9 +82,9 @@ const TitleBar: React.FC<{lines: [string, string]}> = ({lines}) => (
       color: COLORS.white,
       textTransform: 'uppercase',
       letterSpacing: 1,
-      WebkitTextStroke: '9px #000',
+      WebkitTextStroke: '6px rgba(0,0,0,0.92)',
       paintOrder: 'stroke fill',
-      textShadow: '0 6px 20px rgba(0,0,0,0.7)',
+      textShadow: '0 4px 0 rgba(0,0,0,0.55), 0 2px 10px rgba(0,0,0,0.6)',
     }}
   >
     <div>{lines[0]}</div>
@@ -90,43 +92,40 @@ const TitleBar: React.FC<{lines: [string, string]}> = ({lines}) => (
   </div>
 );
 
-/** On a PAUSE beat the frozen frame eases to slightly desaturated and darker, so "paused" reads at a glance. */
+/**
+ * On a PAUSE beat the frozen frame eases darker (brightness 0.82) with a soft edge vignette, so the white/yellow
+ * type and vectors read without needing boxes behind them.
+ */
 const FreezeTint: React.FC<{active: boolean; children: React.ReactNode}> = ({active, children}) => {
   const frame = useCurrentFrame();
   const k = active ? interpolate(frame, [0, 5], [0, 1], {extrapolateRight: 'clamp'}) : 0;
   return (
-    <AbsoluteFill style={{filter: k ? `saturate(${1 - 0.35 * k}) brightness(${1 - 0.08 * k}) contrast(${1 + 0.05 * k})` : undefined}}>
-      {children}
+    <AbsoluteFill>
+      <AbsoluteFill style={{filter: k ? `brightness(${1 - 0.18 * k}) saturate(${1 - 0.15 * k})` : undefined}}>{children}</AbsoluteFill>
+      {k > 0 && <AbsoluteFill style={{opacity: k, background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)'}} />}
     </AbsoluteFill>
   );
 };
 
-/** Little player glyph (❚❚ / ▶) that flashes when the video is paused or resumed, like a real viewer. */
-const PlayerGlyph: React.FC<{paused: boolean}> = ({paused}) => {
+/**
+ * One unified finishing pass over the whole frame: a light vignette and ~3% film grain (re-seeded every 2 frames),
+ * so the graphics and the footage sit in the same image instead of looking pasted on.
+ */
+const FilmFinish: React.FC = () => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, 3, 14, 20], [0, 0.9, 0.9, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const s = interpolate(frame, [0, 4], [0.7, 1], {extrapolateRight: 'clamp'});
-  if (o <= 0) return null;
+  const seed = Math.floor(frame / 2) % 97;
   return (
-    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', opacity: o}}>
-      <div
-        style={{
-          width: 150,
-          height: 150,
-          borderRadius: 75,
-          background: 'rgba(0,0,0,0.55)',
-          color: '#fff',
-          fontFamily: BODY_FONT,
-          fontWeight: 900,
-          fontSize: 70,
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          transform: `scale(${s})`,
-        }}
-      >
-        {paused ? '❚❚' : '▶'}
-      </div>
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 60% at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.28) 100%)'}} />
+      <AbsoluteFill style={{opacity: 0.035, mixBlendMode: 'overlay'}}>
+        <svg width="100%" height="100%">
+          <filter id={`grain${seed}`}>
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={seed} stitchTiles="stitch" />
+            <feColorMatrix type="saturate" values="0" />
+          </filter>
+          <rect width="100%" height="100%" filter={`url(#grain${seed})`} />
+        </svg>
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
@@ -143,10 +142,14 @@ const BeatView: React.FC<{beat: Beat; prev?: Beat; ep: Episode; words: Word[]; f
   if (resumed) sfx.push({name: 'resume', at: 0});
   for (const o of overlays) {
     if (o.type === 'sfx') sfx.push({name: o.name, at: o.at, volume: o.volume});
+    else if (o.type === 'meme' && o.sfx) sfx.push({name: o.sfx, at: o.at});
     else if (AUTO_SFX[o.type]) sfx.push({name: AUTO_SFX[o.type]!, at: o.at});
   }
 
   const bed = Math.pow(10, (ep.bedDb ?? 0) / 20);
+  // movie audio: full on PLAY beats, ducked under narration on VO beats when the episode sets voBedDb (v2: -18 dB)
+  const underVo = beat.kind === 'vo' && ep.voBedDb !== undefined;
+  const movieVol = underVo ? bed * Math.pow(10, ep.voBedDb! / 20) : bed;
   return (
     <AbsoluteFill>
       {/* blurred full-frame background */}
@@ -154,13 +157,12 @@ const BeatView: React.FC<{beat: Beat; prev?: Beat; ep: Episode; words: Word[]; f
       {/* sharp clip box */}
       <div style={{position: 'absolute', top: LAYOUT.boxTop, left: 0, width: 1080, height: LAYOUT.boxHeight, overflow: 'hidden'}}>
         <FreezeTint active={frozen}>
-          <ClipView clip={beat.clip} muted={!playsMovieAudio} frozen={frozen} durationInFrames={frames} volume={bed} />
+          <ClipView clip={beat.clip} muted={!(playsMovieAudio || underVo)} frozen={frozen} durationInFrames={frames} volume={movieVol} />
         </FreezeTint>
-        {(frozen || resumed) && <PlayerGlyph paused={frozen} />}
         {overlays.map((o, i) => (
           <OverlayView key={i} o={o} />
         ))}
-        <Captions words={local} bottom={70} />
+        <Captions words={local} bottom={70} emphasis={ep.emphasis} />
       </div>
       {isVoBeat(beat) && (
         <Sequence from={Math.round(lead(beat) * FPS)} layout="none">
@@ -169,7 +171,7 @@ const BeatView: React.FC<{beat: Beat; prev?: Beat; ep: Episode; words: Word[]; f
       )}
       {sfx.map((s, i) => (
         <Sequence key={`sfx${i}`} from={Math.max(0, Math.round(s.at * FPS))} layout="none">
-          <Audio src={staticFile(`sfx/${s.name}.wav`)} volume={(s.volume ?? SFX_VOLUME[s.name]) * bed} />
+          <Audio src={staticFile(sfxFile(s.name))} volume={(s.volume ?? SFX_VOLUME[s.name] ?? 0.35) * bed} />
         </Sequence>
       ))}
     </AbsoluteFill>
@@ -192,6 +194,7 @@ export const Short: React.FC<{ep: Episode}> = ({ep}) => {
         );
       })}
       <TitleBar lines={ep.title} />
+      <FilmFinish />
     </AbsoluteFill>
   );
 };

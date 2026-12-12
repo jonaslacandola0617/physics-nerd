@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import {BODY_FONT, COLORS} from './fonts';
 import {Word} from './types';
 
@@ -28,7 +28,14 @@ export const chunkWords = (words: Word[]): Chunk[] => {
   return chunks;
 };
 
-export const Captions: React.FC<{words: Word[]; bottom: number}> = ({words, bottom}) => {
+const normWord = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+/**
+ * Editor-style captions: white ExtraBold caps with a thin outline and hard shadow. No per-word karaoke colour and
+ * no rubbery bounce: each phrase snaps in over 2 frames. Only punch words light up: numbers (yellow), plus the
+ * episode's `emphasis` words, at most 2 per phrase.
+ */
+export const Captions: React.FC<{words: Word[]; bottom: number; emphasis?: {yellow?: string[]; red?: string[]}}> = ({words, bottom, emphasis}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -36,34 +43,48 @@ export const Captions: React.FC<{words: Word[]; bottom: number}> = ({words, bott
   const chunk = chunks.find((c) => t >= c.s && t < c.e);
   if (!chunk) return null;
 
-  const pop = spring({frame: Math.round((t - chunk.s) * fps), fps, config: {damping: 12, stiffness: 220}});
+  const since = (t - chunk.s) * fps;
+  const snap = Math.min(1, since / 2);
+  const yellow = new Set((emphasis?.yellow ?? []).map(normWord));
+  const red = new Set((emphasis?.red ?? []).map(normWord));
+  let budget = 2;
+  const colorOf = (w: string) => {
+    const n = normWord(w);
+    let c: string | undefined;
+    if (red.has(n)) c = COLORS.danger;
+    else if (yellow.has(n) || /\d/.test(w)) c = COLORS.accent;
+    if (c && budget > 0) {
+      budget--;
+      return c;
+    }
+    return COLORS.white;
+  };
 
   return (
     <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: bottom}}>
       <div
         style={{
           fontFamily: BODY_FONT,
-          fontWeight: 900,
-          fontSize: 76,
-          lineHeight: 1.05,
+          fontWeight: 800,
+          fontSize: 68,
+          lineHeight: 1.08,
+          letterSpacing: 0.5,
           textAlign: 'center',
           textTransform: 'uppercase',
-          maxWidth: 940,
-          transform: `scale(${0.7 + 0.3 * pop})`,
-          WebkitTextStroke: '10px #000',
+          maxWidth: 900,
+          opacity: 0.4 + 0.6 * snap,
+          transform: `scale(${0.96 + 0.04 * snap})`,
+          WebkitTextStroke: '6px rgba(0,0,0,0.95)',
           paintOrder: 'stroke fill',
-          textShadow: '0 6px 18px rgba(0,0,0,0.6)',
+          textShadow: '0 4px 0 rgba(0,0,0,0.6), 0 2px 10px rgba(0,0,0,0.55)',
         }}
       >
-        {chunk.words.map((w, i) => {
-          const active = t >= w.s && t < (chunk.words[i + 1]?.s ?? chunk.e);
-          return (
-            <span key={i} style={{color: active ? COLORS.accent : COLORS.white}}>
-              {w.w.replace(/[,.]$/, '')}
-              {i < chunk.words.length - 1 ? ' ' : ''}
-            </span>
-          );
-        })}
+        {chunk.words.map((w, i) => (
+          <span key={i} style={{color: colorOf(w.w)}}>
+            {w.w.replace(/[,.]$/, '')}
+            {i < chunk.words.length - 1 ? ' ' : ''}
+          </span>
+        ))}
       </div>
     </AbsoluteFill>
   );

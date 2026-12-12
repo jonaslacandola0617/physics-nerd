@@ -25,3 +25,4 @@ failed/**/*.mp4
 failed/**/*.mp3
 episodes/**/assets-src/
 package/
+studio/public/memes/*.preview.png

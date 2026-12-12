@@ -10,7 +10,11 @@ export type ClipRef = {
   zoom?: number; // slow push-in amount over the beat, e.g. 0.08
 };
 
-export type SfxName = 'click' | 'resume' | 'pop' | 'whoosh' | 'boom' | 'ding';
+/** Built-in synthesized SFX, or any other file name (without .wav/.mp3) that exists in public/sfx/. */
+export type SfxName = 'click' | 'resume' | 'pop' | 'whoosh' | 'boom' | 'ding' | (string & {});
+
+/** Where a meme sits in the clip box. 'center' is the legacy full card. */
+export type Corner = 'tl' | 'tr' | 'bl' | 'br' | 'center';
 
 /**
  * Positions are 0–100, in % of the clip box.
@@ -25,7 +29,12 @@ export type Overlay =
   | {type: 'spin'; cx: number; cy: number; r: number; at: At; dur?: number; label?: string}
   | {type: 'stamp'; text: string; good: boolean; at: At; dur?: number}
   | {type: 'versus'; left: string; leftSub: string; right: string; rightSub: string; leftImg?: string; rightImg?: string; at: At; dur?: number}
-  | {type: 'meme'; file?: string; emoji: string; at: At; dur?: number}
+  /**
+   * Meme cut-in. `file` = a transparent PNG/WebP sticker, a pre-keyed green-screen .webm (tools/key_greenscreen.py),
+   * or a legacy photo. Corner memes are scale 0.35–0.45 of the box width. `start` = seconds into a video file.
+   * `volume` = dB for the meme's own audio (default -18, i.e. ducked under the voice). `sfx` = sound on pop-in.
+   */
+  | {type: 'meme'; file?: string; emoji: string; at: At; dur?: number; corner?: Corner; scale?: number; start?: number; volume?: number; sfx?: SfxName}
   | {type: 'sfx'; name: SfxName; at: At; volume?: number};
 
 export type Beat =
@@ -47,5 +56,9 @@ export type Episode = {
   /** dB applied to the movie audio and sound effects (not the voice). Negative = quieter. Used to keep the
    *  voice-to-bed balance when a voiceover take is quieter than the usual ~-16.5 LUFS. */
   bedDb?: number;
+  /** dB of the movie's own audio under 'vo' beats (narration over moving footage). Unset = muted (v1 behaviour). v2 uses -18. */
+  voBedDb?: number;
+  /** Caption punch words (lower case, no punctuation). Numbers are always highlighted yellow; max 2 highlights per phrase. */
+  emphasis?: {yellow?: string[]; red?: string[]};
   beats: Beat[];
 };
