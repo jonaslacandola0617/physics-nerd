@@ -1,4 +1,4 @@
-# Physics Nerd: v3 scripts, EP16 to EP55 (Scene Mechanics style)
+# Physics Nerd: v3 scripts, EP01 to EP55 (Scene Mechanics style)
 
 Written 2026-12-12 from the 20 Scene Mechanics reference Shorts (analysis: PROJECT_STATUS.md, "reference analysis").
 Same physics as the v2 docs (every number below was already fact-checked there, plus three new ones noted with ✔).
@@ -39,6 +39,227 @@ What changed is **how it sounds**: a person reacting to a movie with a friend, n
 a vector. `⏸ (n s, what)` the movie break.
 
 ---
+
+## EP01 · Interstellar · docking the spinning ship
+Upload: Why Interstellar's Docking Scene Should've Shredded The Ship 💀 | Banner: PHYSICS NERD REACTS TO INTERSTELLAR
+Facts: CASE calls out 67, 68 RPM. ω = 7.12 rad/s, ring radius ~30 m, so ω²r ≈ 150+ G at the ring. Fighter pilots handle ~9 G with a G-suit. About 1 m off the axis it's ~5 G: enough to black out, survivable. 68 RPM is more than one full turn per second.
+⏸ OPEN (3 s): the Endurance spinning, "It's not possible." "No. It's necessary."
+1. (can't believe it) His plan is to park inside a spinning ceiling fan.
+2. (explaining) CASE says sixty-eight RPM. That's more than one full spin every second. `[NUM: 68 RPM]` ✔
+3. (counting it out) Out at the edge of that ring, that's over a hundred and fifty G. `[NUM: 150+ G]`
+4. (relatable) Fighter pilots start blacking out around nine. `[PHOTO: fighter pilot in a G-suit]`
+⏸ (2.5 s, the modules spinning past)
+5. (dry) Those outer modules aren't a space station anymore. They're coming off. All of them.
+6. (fair) But Cooper and Brand? They dock right in the middle. `[ARROW: center axis ≈ 5 G]`
+7. (explaining, casual) In the middle, it's only a few G. Enough to make Brand pass out. Not enough to kill anybody.
+⏸ (2 s, Brand blacks out)
+8. (closer, dry) So the crew checks out. The ship is held together by Hans Zimmer's organ. `[REACT: laughing_duo]`
+
+## EP02 · Spider-Man 2 · stopping the train
+Upload: How Did Spider-Man Not Get Ripped In Half Here? 💀 | Banner: PHYSICS NERD REACTS TO SPIDER-MAN 2
+Facts: 200 t at 70 mph (31.3 m/s) stopped in ~30 s: a ≈ 1.04 m/s², F ≈ 208 kN ≈ 21 tonnes force, ~10 t per arm. Deadlift world record ≈ 0.5 t (501 kg). Spider silk ~1 to 1.5 GPa: ~1 cm² carries ~10 t. Masonry anchors fail far below 10 t.
+⏸ OPEN (3 s): Peter braking with his feet, sparks flying.
+1. (can't believe it) Bro tried to stop a train with his shoes.
+2. (deadpan) Okay. Webs. Much better.
+3. (explaining) A packed subway train is about two hundred tons. `[NUM: 200 TONS]`
+4. (counting it out) Stopping that takes around twenty tons of pull. That's ten tons on each arm. `[NUM: 10 TONS / ARM]`
+5. (relatable) The deadlift world record is half a ton. With both arms. `[PHOTO: deadlift world record]`
+⏸ (2.5 s, Peter screaming, arms stretched out) `[REACT: kid_shocked]`
+6. (fair) And the webs? Real spider silk that thick could actually hold it.
+7. (pointing it out) It's his shoulders. And those brick walls. Those go first. `[PHOTO: crumbling brick wall]`
+⏸ (2 s, he passes out)
+8. (closer) Passing out after is the most realistic thing he does all movie.
+
+## EP03 · Captain America: Civil War · holding the helicopter
+Upload: Captain America's Helicopter Scene Is Wrong For The WRONG Reason 💀 | Banner: PHYSICS NERD REACTS TO CIVIL WAR
+Facts: The rotor carries the aircraft's own weight, so Cap only fights the excess lift: "over a thousand pounds" is conservative. Steve ~240 lb, so without an anchor he gets lifted. Building codes (IBC / OSHA) require a guardrail to resist 200 lb concentrated load. Check the footage: the line must match what his free hand grabs.
+⏸ OPEN (3 s): Cap grabs the helicopter with one hand.
+1. (impressed, joking) Bro's doing a bicep curl on a helicopter.
+2. (explaining) The rotors already hold the helicopter up. Cap's only fighting the extra pull.
+3. (dry) That's still over a thousand pounds. `[NUM: 1,000+ LB]`
+4. (counting) And Steve weighs maybe two forty. `[NUM: 240 LB]`
+5. (deadpan) So the helicopter doesn't stop. Cap just comes with it. Very muscular keychain. `[PHOTO: keychain]`
+⏸ (2.5 s, the helicopter pulls, Cap strains)
+6. (pointing it out) Oh, but he grabs the railing.
+7. (relatable) Building code says a railing like that has to hold two hundred pounds. That's for you tripping. Not a helicopter. `[PHOTO: rooftop railing]`
+⏸ (2 s, the helicopter crashes onto the roof)
+8. (closer) The strongest Avenger in this scene is whoever welded that railing. `[REACT: facepalm_walkaway]`
+
+## EP04 · Fast Five · dragging the vault
+Upload: Why Fast Five's Vault Chase Makes Zero Sense 💀 | Banner: PHYSICS NERD REACTS TO FAST FIVE
+Facts: 10 t vault, steel on asphalt μ ≈ 0.5, so ~5 t of pull. Charger ~1.9 t with ~48% on the rear wheels, μ ≈ 0.95: ~0.87 t of grip per car, ~1.7 t for both. 10 t at highway speed ≈ 4 MJ: it flattens the cop cars.
+⏸ OPEN (3 s): the wall rips open, the vault slides out behind the Chargers.
+1. (can't believe it) They didn't crack the safe. They stole the whole room.
+2. (explaining) A steel vault that size is about ten tons. And it's not on wheels. `[NUM: ~10 TONS]`
+3. (explaining) Dragging that on asphalt takes about five tons of pull. `[NUM: 5 TONS]`
+4. (dry) Each Charger's tires give up before one ton. `[ARROW: 2 × <1 TON vs 5 TONS]`
+5. (relatable) You've seen a car stuck in snow. Same thing. Just louder. `[PHOTO: car spinning its tires in snow]`
+⏸ (2 s, the Chargers pull, engines screaming)
+6. (deadpan) Real life? Two burnouts, a lot of smoke, and the cops just walking up.
+7. (fair) Now, if you did get ten tons swinging at highway speed? Yeah. That flattens every cop car in Rio.
+⏸ (2.5 s, the vault smashes the cop car) `[REACT: laughing_woman]`
+8. (closer, dry) Friction: zero. Family: undefeated.
+
+## EP05 · Jurassic Park · T. rex vs. the Jeep
+Upload: Could A T. Rex Actually Catch That Jeep? 💀 | Banner: PHYSICS NERD REACTS TO JURASSIC PARK
+Facts: Hutchinson & Garcia (Nature, 2002): a ~6 t T. rex would need ~86% of its body mass as leg muscle to run ~45 mph. Newer estimates (2007 to 2017) put top speed around 12 to 17 mph (≈ 20 to 28 km/h), above that the leg bones risk breaking. A Jeep Wrangler does well over 80 mph. Side mirrors on US cars are convex ("objects in mirror are closer than they appear").
+⏸ OPEN (3 s): "Must go faster."
+1. (confused) Why is the Jeep losing to a lizard?
+2. (fun fact voice) Scientists actually checked. For a T. rex to run as fast as a car, its body would need to be eighty-six percent leg muscle. `[NUM: 86% LEGS]`
+3. (deadpan) That's not a dinosaur. That's a drumstick with teeth. `[PHOTO: chicken drumstick]`
+4. (explaining) Newer studies say its real top speed is under twenty miles an hour. Any faster and its own bones could snap. `[NUM: < 20 MPH]`
+5. (relatable) That's a guy on a bike. `[PHOTO: guy on a bicycle]`
+⏸ (2.5 s, the T. rex roars, the Jeep pulls ahead)
+6. (fair) Credit where it's due. That mirror's convex. Objects really are closer than they appear.
+⏸ (2 s, the mirror shot)
+7. (closer, dry) It wasn't chasing them. It was escorting them. `[REACT: laughing_dog]`
+
+## EP06 · Iron Man · tank shot and crash landing
+Upload: Why Iron Man's Suit Would Actually KILL Tony Stark 💀 | Banner: PHYSICS NERD REACTS TO IRON MAN
+Facts: ~100 mph (45 m/s) stopped in ~3 ft (1 m) ≈ 103 G. Race drivers (Kenny Bräck, ~214 G peak, 2003) survive 100+ G because the car crumples and restraints spread the load. A rigid shell doesn't: the brain still decelerates against the skull.
+⏸ OPEN (3 s): the tank fires, Tony gets hit and slams into the desert.
+1. (can't believe it) He just got shot out of the sky by a tank. And he stands up.
+2. (explaining) The tank shell isn't even what kills him. It's the landing.
+3. (counting it out) A hundred miles an hour, stopped in three feet of dirt. That's over a hundred G. `[NUM: 100+ G]`
+4. (explaining) Race drivers survive hits like that. Because the car crumples around them. `[PHOTO: crumpled race car]`
+⏸ (2 s, Tony lying in the crater)
+5. (deadpan) A titanium suit doesn't crumple. Tony's an egg in a soup can. `[PHOTO: egg in a tin can]`
+6. (fair) The suit surviving? Sure. Sci-fi metal. I'll buy it.
+7. (wincing) But his brain still hits the inside of his skull at a hundred miles an hour.
+⏸ (2.5 s, he walks away, the tank explodes behind him) `[REACT: kid_shocked]`
+8. (closer, dry) That suit didn't save Tony. It just kept the mess tidy.
+
+## EP07 · Top Gun: Maverick · the Mach 10 breakup
+Upload: How Did Maverick Survive Breaking Up at Mach 10?! 💀 | Banner: PHYSICS NERD REACTS TO TOP GUN
+Facts: Speed of sound at altitude ≈ 660 mph, so Mach 10 ≈ 6,600 mph. A rifle bullet ≈ 1,400 to 2,000 mph, so ~3×. Bill Weaver survived the 1966 SR-71 breakup at Mach 3.18, 78,800 ft; his crewmate Jim Zwayer did not. Dynamic pressure scales with v²: (10/3)² ≈ 11× at the same altitude. Thin air and a pressure suit are the only things on his side.
+⏸ OPEN (3 s): Darkstar breaks apart at Mach 10.
+1. (can't believe it) The jet exploded at Mach ten. And he walked into a diner.
+2. (explaining) Mach ten up there is over six thousand miles an hour. `[NUM: 6,600 MPH]`
+3. (relatable) That's about three times faster than a rifle bullet. `[PHOTO: rifle bullet]` ✔
+⏸ (2.5 s, the fireball streaking across the sky)
+4. (fun fact voice) The fastest breakup anyone ever survived was an S R seventy-one, in nineteen sixty-six. Mach three. `[PHOTO: SR-71 Blackbird]`
+5. (serious) The pilot lived. His crewmate didn't.
+6. (explaining) And wind blast grows with speed squared. So Mach ten hits about ten times harder than Mach three.
+7. (fair) Okay, the air up there is thin, and he's in a pressure suit. That's the only reason the movie even tries.
+⏸ (2 s, he stumbles into the diner, suit covered in dust)
+8. (closer, dry) Grounded? NASA should be studying him. `[REACT: nick_young]`
+
+## EP08 · The Dark Knight · flipping the truck
+Upload: The Dark Knight's Truck Flip Is Real... Except For ONE Thing 💀 | Banner: PHYSICS NERD REACTS TO THE DARK KNIGHT
+Facts: An empty semi tractor and trailer is ~15+ tons. Downtown streetlights are held by a few anchor bolts sized for wind load, not shock loads of tens of thousands of pounds. The flip was practical: a real truck on LaSalle Street, Chicago, launched by a nitrogen powered piston hidden in the trailer, no CGI.
+⏸ OPEN (3 s): the truck flips end over end.
+1. (can't believe it) Batman just front flipped an eighteen wheeler with a rope.
+2. (explaining) Even empty, that truck is over fifteen tons. `[NUM: 15+ TONS]`
+3. (pointing it out) And his anchor is... two street lights.
+4. (explaining) A street light is bolted down to survive wind. Not a truck. `[PHOTO: street light base bolts]`
+5. (dry) Those bolts snap, the poles come with him, and the truck keeps driving.
+⏸ (2.5 s, the flip in slow motion) `[REACT: kid_shocked]`
+6. (genuinely impressed) Now the flip? Real. Nolan flipped a real truck on a real Chicago street. No CGI.
+7. (explaining) They hid a giant piston inside the trailer to launch it. `[PHOTO: nitrogen piston]`
+⏸ (2 s, the Joker climbs out)
+8. (closer, dry) Gotham bolts its street lights down better than its banks.
+
+## EP09 · John Wick: Chapter 4 · the bulletproof suit
+Upload: Could John Wick's Bulletproof Suit Actually Save Him? 💀 | Banner: PHYSICS NERD REACTS TO JOHN WICK 4
+Facts: Kevlar lined "bulletproof suits" are sold by real tailors and can stop handgun rounds. Soft armor still transfers the impact (back face deformation): one stopped round feels like a hard baseball bat hit. Many hits through thin fabric means cracked ribs and trouble breathing, even with no penetration.
+⏸ OPEN (3 s): Wick holds up his jacket, bullets slam into it.
+1. (disbelief) He's using a blazer as a riot shield.
+2. (fair) And honestly? Bulletproof suits are real. Tailors line them with Kevlar. `[PHOTO: Kevlar suit lining]`
+3. (explaining) But stopping a bullet doesn't make it disappear. The hit still lands. The fabric dents right into your chest.
+4. (relatable) Each one feels like taking a baseball bat to the chest. `[PHOTO: baseball bat]`
+⏸ (2.5 s, the shots slamming into the jacket)
+5. (counting it out) He takes like fifteen. That's fifteen bats. `[NUM: 15 BATS]`
+6. (wincing) No blood, sure. But cracked ribs. No air. Good luck doing judo.
+⏸ (2 s, Wick gets back up, calm) `[REACT: nick_young]`
+7. (closer) The suit passes. The guy inside it doesn't.
+
+## EP10 · Ant-Man · riding the flying ant
+Upload: Ant-Man Broke Its OWN Physics Rule In The Same Movie 💀 | Banner: PHYSICS NERD REACTS TO ANT-MAN
+Facts: In the film, Pym particles shrink the distance between atoms: same atoms, same mass. Scott plus suit ≈ 200 lb (~90 kg). A large winged carpenter ant ≈ 20 to 30 mg (a grain of rice ≈ 25 mg). 90 kg ÷ ~30 mg ≈ 3 million. "50 times" is the movie's own line.
+⏸ OPEN (3 s): tiny Scott riding the ant through the sky.
+1. (can't believe it) He's riding an ant. Like a motorcycle.
+2. (explaining) The movie gives us the rule. Shrinking squeezes the atoms closer. Same atoms, same weight.
+3. (dry) So tiny Scott still weighs about two hundred pounds. `[NUM: 200 LB]`
+⏸ (2.5 s, Hank explaining the suit)
+4. (explaining) A flying ant weighs about as much as a grain of rice. `[PHOTO: grain of rice]`
+5. (counting) So that ant isn't lifting fifty times its weight. It's lifting three million. `[NUM: ×3,000,000]`
+6. (fair) And the movie uses the rule when it wants to. That's why tiny Scott punches like a full sized guy.
+⏸ (2 s, the tiny punch sends a guy flying) `[REACT: laughing_dog]`
+7. (closer) Scott's not the hero. Put that ant on the Avengers.
+
+## EP11 · The Avengers · Iron Man and the nuke
+Upload: Nothing In This Iron Man Scene Obeys Physics 💀 | Banner: PHYSICS NERD REACTS TO THE AVENGERS
+Facts: A subsonic cruise missile (Tomahawk class) ≈ 3,000 lb (about a car) at ~550 mph (about airliner cruise). Being caught over ~1 m gives the same deceleration as hitting the ground over ~1 m.
+⏸ OPEN (3 s): Tony grabs the nuke midair.
+1. (can't believe it) He grabbed a nuke like a runaway shopping cart.
+2. (explaining) A cruise missile is about three thousand pounds. `[NUM: ~3,000 LB]`
+3. (relatable) That's a whole car. Doing airliner speed. `[PHOTO: car]` ✔
+4. (deadpan) You don't steer that. You become its hood ornament. `[PHOTO: hood ornament]`
+⏸ (2.5 s, he turns it straight up)
+5. (pointing it out) Also, his hands are inches from the rocket exhaust. Cool.
+6. (explaining) Then the suit dies. He falls. Hulk catches him.
+7. (wincing) Getting caught that fast hits you as hard as the ground. Just greener.
+⏸ (2 s, Hulk roars, Tony wakes up) `[REACT: nick_young]`
+8. (closer) He woke up because Hulk yelled at him. Doctors hate this one trick.
+
+## EP12 · The Martian · the glove thruster
+Upload: Would Stabbing Your Spacesuit Actually Work In Space? 💀 | Banner: PHYSICS NERD REACTS TO THE MARTIAN
+Facts: NASA EMU suits run at ~4.3 psi of oxygen. Gas venting from a hole does make real thrust (a few newtons). From the hand, it's off the center of mass, so it makes torque (τ = r × F): tumbling, which the film shows.
+⏸ OPEN (3 s): Watney stabs his glove.
+1. (impressed, joking) His plan is to stab a hole in his own spacesuit. Respect.
+2. (surprised) And honestly? That part works.
+3. (explaining) A spacesuit holds about four psi. In a vacuum, that leak really pushes you like a tiny rocket. `[NUM: 4.3 PSI]`
+4. (but) It's where the hole is. His hand. Not his middle.
+5. (explaining) Push from the side and you don't fly straight. You spin. `[ARROW: thrust off center → spin]`
+⏸ (2.5 s, he tumbles)
+6. (relatable) Like letting go of a balloon before you tie it. `[PHOTO: balloon flying off]`
+7. (fair) And the movie actually shows him spinning. So NASA gives partial credit.
+⏸ (2 s, Lewis catches him)
+8. (closer, dry) Venting your own oxygen to go faster. Most Mark Watney plan ever.
+
+## EP13 · Mission: Impossible Rogue Nation · hanging off the plane
+Upload: What Happens If You Actually Hang Onto A Plane Taking Off 💀 | Banner: PHYSICS NERD REACTS TO MISSION: IMPOSSIBLE
+Facts: Tom Cruise really did the stunt 8 times, in a harness routed through the door, with scleral contact lenses against wind and debris. The A400M takes off at ~130 to 160 knots (~150 to 185 mph): Category 4 to 5 hurricane wind.
+⏸ OPEN (3 s): the plane takes off with Ethan on the door.
+1. (can't believe it) Tom Cruise actually did this. For real. Eight times.
+2. (explaining) But real Tom had a harness bolted through the door. And special contact lenses. `[PHOTO: stunt harness]`
+3. (dry) Ethan Hunt has a suit. And his fingertips.
+⏸ (2.5 s, the plane climbing, Ethan hanging on)
+4. (explaining) That plane takes off around a hundred and fifty miles an hour. `[NUM: ~150 MPH]`
+5. (relatable) That's hurricane wind. In your face. While you hold on to painted metal. `[PHOTO: hurricane]`
+6. (wincing) One pebble off the runway at that speed hits like a paintball to the forehead. `[PHOTO: paintball]`
+⏸ (2 s, the door finally opens) `[REACT: laughing_duo]`
+7. (closer) And his hair still looks good. Give that stylist a raise.
+
+## EP14 · Avengers: Infinity War · Thor and the neutron star
+Upload: Why Thor's Star Scene Should've Turned Him Into Spaghetti 💀 | Banner: PHYSICS NERD REACTS TO INFINITY WAR
+Facts: Eitri calls it a neutron star. A neutron star is ~1.4 to 2 solar masses in a ball ~20 km (12 miles) across. Surface gravity ≈ 100 to 200 billion times Earth's. The gravity gradient (tides) stretches anything nearby; astronomers really call it spaghettification.
+⏸ OPEN (3 s): Thor holds the iris open, the beam hits him.
+1. (deadpan) That is not how neutron stars work.
+2. (explaining) Everyone asks if Thor can take the heat. The heat's the easy part.
+3. (explaining) A neutron star is more mass than the sun, crushed into a ball the size of a city. `[PHOTO: city from above]`
+4. (counting) At the surface, its gravity is about a hundred billion times Earth's. `[NUM: ~100,000,000,000 G]`
+5. (dry) Rocket's little pod doesn't park next to that. It gets eaten.
+⏸ (2.5 s, the beam hits Thor)
+6. (explaining) And gravity that strong doesn't just crush you. It stretches you. The side closer to the star gets pulled harder.
+7. (fun fact voice) Scientists literally call it spaghettification. `[PHOTO: spaghetti]` ✔
+⏸ (2 s, the axe takes shape)
+8. (closer) Thor's fine. Whoever built a garage door next to a neutron star is the real god here.
+
+## EP15 · Godzilla (2014) · walking through San Francisco
+Upload: Why Godzilla Wouldn't Survive Two Steps In San Francisco 💀 | Banner: PHYSICS NERD REACTS TO GODZILLA
+Facts: MonsterVerse Godzilla (2014): 355 ft, 90,000 tons (a Nimitz carrier is ~100,000 tons). Square cube law: double the size, weight ×8, bone cross section ×4. Streets are thin pavement over sewers and tunnels. A giraffe needs about twice a human's blood pressure to lift blood ~2 m; Godzilla's head sits ~15 stories above his heart.
+⏸ OPEN (3 s): Godzilla steps through San Francisco.
+1. (dry) San Francisco's road budget just died.
+2. (explaining) This Godzilla weighs ninety thousand tons. That's an aircraft carrier. On two legs. `[PHOTO: aircraft carrier]` `[NUM: 90,000 TONS]`
+3. (explaining) Make an animal twice as big, it gets eight times heavier. But its bones only get four times stronger. ✔
+4. (dry) At his size, real bones snap just standing up.
+⏸ (2.5 s, he roars)
+5. (pointing it out) And city streets aren't solid rock. It's thin asphalt over sewers and subway tunnels.
+6. (deadpan) One step and he's in the basement of a Starbucks. `[PHOTO: coffee shop]`
+7. (fun fact voice) A giraffe needs double our blood pressure just to get blood up its neck. Godzilla's neck is fifteen stories. `[PHOTO: giraffe]` ✔
+⏸ (2 s, close on his head)
+8. (closer) The military didn't need missiles. Just let him walk two blocks.
 
 ## EP16 · Furious 7 · skyscraper jump
 ⏸ OPEN (3 s): glass bursts, the car flies out of tower 1.
@@ -478,3 +699,7 @@ fighter pilots tolerate ~9 G with a G-suit; a car windshield is ~1.2 m², so 14.
 Inception's van in free fall gives 0 G inside (the v2 doc's own point); EP37 24.6 m/s stopped in 0.1 s ≈ 25 G;
 EP38 27 m/s stopped over 0.3 m ≈ 120 G; EP39 Mars air ≈ 0.6% of Earth's, so equal force needs √0.006 ≈ 0.08 of the
 speed (100 mph ≈ 8 mph); EP55 sinking air warms by adiabatic compression (~10 °C per km).
+EP01–15 (added 2026-12-12, same facts as their v2 scripts; `Upload:` and `Facts:` lines carry each episode's title and
+notes): 68 RPM ≈ 1.13 turns per second; Mach 10 at altitude (~6,600 mph) ≈ 3× a rifle bullet (~1,400 to 2,000 mph);
+a ~3,000 lb cruise missile ≈ a car, ~550 mph ≈ airliner cruise; "spaghettification" is the real astronomy term;
+square cube law (2× size ⇒ 8× weight, 4× bone area); a giraffe's blood pressure is ~2× a human's.
