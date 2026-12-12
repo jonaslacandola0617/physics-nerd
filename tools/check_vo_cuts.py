@@ -4,7 +4,7 @@ Whisper's word end times are early: the tail of a word ("movie", "fifty") is sti
 sounding after its `e`. A beat whose `to:` sits on that timestamp hard-cuts the tail,
 and the next thing heard is a pause click, a gap, or movie audio.
 
-This script measures the real audio of studio/public/<ep>/vo.mp3 at every hard cut
+This script measures the real audio of studio/public/<ep>/vo.(mp3|wav) at every hard cut
 (any vo/pause edge that is not a seamless vo->vo continuation) and checks that the
 voice is silent there. With --fix it moves each bad cut to the nearest silence that
 stays between the same two words, and rewrites the numbers in src/episodes/<ep>.ts.

@@ -1,8 +1,12 @@
-import {loadFont as loadAnton} from '@remotion/google-fonts/Anton';
-import {loadFont as loadMontserrat} from '@remotion/google-fonts/Montserrat';
+import {loadFont} from '@remotion/fonts';
+import {staticFile} from 'remotion';
 
-export const {fontFamily: TITLE_FONT} = loadAnton('normal', {weights: ['400'], subsets: ['latin']});
-export const {fontFamily: BODY_FONT} = loadMontserrat('normal', {weights: ['800', '900'], subsets: ['latin']});
+// Fonts are bundled in public/fonts (from @fontsource), so rendering never needs Google Fonts over the network.
+export const TITLE_FONT = 'Anton';
+export const BODY_FONT = 'Montserrat';
+loadFont({family: TITLE_FONT, url: staticFile('fonts/anton-latin-400-normal.woff2'), weight: '400'});
+loadFont({family: BODY_FONT, url: staticFile('fonts/montserrat-latin-800-normal.woff2'), weight: '800'});
+loadFont({family: BODY_FONT, url: staticFile('fonts/montserrat-latin-900-normal.woff2'), weight: '900'});
 
 export const COLORS = {
   accent: '#FFD60A', // active caption word / highlights
