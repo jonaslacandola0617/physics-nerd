@@ -27,7 +27,7 @@ a room". Settings that produced it:
 - Generate ONE take per EPISODE (all its lines in one prompt, one line per row, `generations_count` 1). It
   sounds more natural than line by line and costs the same. Write the loosened lines first to
   `episodes/vo_dar/S<season>_lines.md` (a `## EPNN` heading, then one line per row, exactly the text sent).
-  One flow per season (S3: "Physics Nerd S3 voice (Dar)", `Jg6WA7Ga3xuTt1qCuksq`). Max ~5 generations run at
+  One flow per season (S3: "Physics Nerd S3 voice (Dar)", `Jg6WA7Ga3xuTt1qCuksq`; S4: `jIQMO1h0hDonEJkBUmzC`). Max ~5 generations run at
   once; extras queue by themselves. Never re-call a generation to "retry"; poll `creative_get_flow_run_status`.
 - Download the mp3 (`url` field; host `elevenlabsusercontent.com` is allowed on the environment) to
   `episodes/vo_dar/sN_raw/epNN.mp3`, then split it into lines:
@@ -37,7 +37,7 @@ a room". Settings that produced it:
   recipe (transcribe_words, prep_v2_vo: volume only). A flagged line: regenerate just that line, save it over
   `epNN_0X.wav`, join again.
 - Review copies for the user: `episodes/vo_dar/review/S3_EPNN.mp3` (the raw take, -16 LUFS).
-- Cost (MCP launch discount): S3 took ~2,700 credits for 10 episodes, so all of S3–S6 ≈ 11,000.
+- Cost (MCP launch discount): S3 took ~2,700 credits, S4 ~2,500 (both done and approved/voiced 2026-12-12), so all of S3–S6 ≈ 11,000.
 - The AI Studio / Fenrir instructions below and in SCRIPTS_V3.md are the fallback only.
 
 ## 2. What we learned from 20 Scene Mechanics Shorts (measured, not guessed)
