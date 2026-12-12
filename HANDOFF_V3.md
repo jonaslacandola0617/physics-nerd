@@ -24,11 +24,20 @@ a room". Settings that produced it:
   And a Lykan needs like four hundred feet to hit a hundred. So in sixty feet he's doing, what, forty? [short pause] Tops.`
   Numbers as words, "okay so...", "like", "what, forty?", at most one audio tag per line ([chuckles], [sighs],
   [short pause]); no mood tags like [in disbelief] (round 1 used them and sounded like the old voice).
-- Generate ONE line per call (`generations_count` 1, a second take only for lines the user flags), flow
-  "Physics Nerd EP16 voice test" (`I3R0oTi3HDdCrmpmzo8Y`) or a new flow per season. Cost with the MCP launch
-  discount: ~0.5 credit per character, so one take of S3–S6 ≈ 9,000 credits. Check `account_get_usage` first.
-- Download the mp3 from the `content_url` (host `elevenlabsusercontent.com` is allowed on the environment), convert
-  to 24 kHz mono wav, name `epNN_0X.wav`, then the normal recipe (join_lines, transcribe, prep_v2_vo: volume only).
+- Generate ONE take per EPISODE (all its lines in one prompt, one line per row, `generations_count` 1). It
+  sounds more natural than line by line and costs the same. Write the loosened lines first to
+  `episodes/vo_dar/S<season>_lines.md` (a `## EPNN` heading, then one line per row, exactly the text sent).
+  One flow per season (S3: "Physics Nerd S3 voice (Dar)", `Jg6WA7Ga3xuTt1qCuksq`). Max ~5 generations run at
+  once; extras queue by themselves. Never re-call a generation to "retry"; poll `creative_get_flow_run_status`.
+- Download the mp3 (`url` field; host `elevenlabsusercontent.com` is allowed on the environment) to
+  `episodes/vo_dar/sN_raw/epNN.mp3`, then split it into lines:
+  `HF_HUB_DISABLE_XET=1 python3 -I tools/split_take.py episodes/vo_dar/S3_lines.md epNN episodes/vo_dar/s3_raw/epNN.mp3 episodes/vo_dar/s3_lines`
+  (cuts in the middle of the longest real silence between lines; prints how many script words Whisper matched).
+  Then `python3 -I tools/join_lines.py epNN episodes/vo_dar/s3_lines` -> `episodes/vo_dar/epNN.wav`, and the normal
+  recipe (transcribe_words, prep_v2_vo: volume only). A flagged line: regenerate just that line, save it over
+  `epNN_0X.wav`, join again.
+- Review copies for the user: `episodes/vo_dar/review/S3_EPNN.mp3` (the raw take, -16 LUFS).
+- Cost (MCP launch discount): S3 took ~2,700 credits for 10 episodes, so all of S3–S6 ≈ 11,000.
 - The AI Studio / Fenrir instructions below and in SCRIPTS_V3.md are the fallback only.
 
 ## 2. What we learned from 20 Scene Mechanics Shorts (measured, not guessed)
