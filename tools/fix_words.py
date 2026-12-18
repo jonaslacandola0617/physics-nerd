@@ -14,13 +14,13 @@ core = lambda t: re.sub(r'^[^\w$]+|[^\w%]+$', '', t)
 for r in rules:
     src, dst = r.split('=', 1)
     parts = src.split('+') if '+' in src else src.split(' ')
-    n = 0
-    for i in range(len(words) - len(parts) + 1):
+    n, i = 0, 0
+    while i <= len(words) - len(parts):
         seg = words[i:i + len(parts)]
         if [core(w['w']).lower() for w in seg] == [core(p).lower() for p in parts]:
             tail = re.search(r'[^\w%]*$', seg[-1]['w']).group(0)
             words[i:i + len(parts)] = [{**seg[0], 'w': dst + tail, 'e': seg[-1]['e']}]
             n += 1
-            break
-    print(f'{r}: {"ok" if n else "NOT FOUND"}')
+        i += 1
+    print(f'{r}: {n} fixed' if n else f'{r}: NOT FOUND')
 json.dump(words, open(path, 'w'), indent=0)
