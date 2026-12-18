@@ -76,10 +76,10 @@ export const ep16: Episode = {
     },
     {
       kind: 'vo', from: 32.1, to: 34.08,
-      clip: {file: C('06-crash'), start: 0, rate: 0.8, label: 'Smashing into tower 2'},
+      clip: {file: C('06-crash'), start: 0, rate: 0.73, label: 'Smashing into tower 2'},
       overlays: [{type: 'meme', file: 'ep16/assets/toilet.jpg', emoji: '', corner: 'inset', at: 'bathroom', dur: 1.1, sfx: 'vine_boom'}],
     },
-    {kind: 'play', dur: 1.2, clip: {file: C('06-crash'), start: 1.0, label: 'Into tower 2 (movie audio)'}},
+    {kind: 'play', dur: 0.8, clip: {file: C('06-crash'), start: 1.47, label: 'Into tower 2 (movie audio)'}},
     {
       kind: 'vo', from: 34.08, to: 37.83,
       clip: {file: C('07-gallery'), start: 0, label: 'Plowing through the tower 3 gallery'},
