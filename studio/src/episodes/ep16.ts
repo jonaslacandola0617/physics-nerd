@@ -27,14 +27,14 @@ export const ep16: Episode = {
       clip: {file: C('03-slowmo'), start: 0, label: 'Slow-mo between the towers'},
       overlays: [
         {type: 'pop', text: '$3,400,000', x: 50, y: 22, at: 'million', dur: 1.4, color: '#30D158'},
-        {type: 'meme', file: M('guy_hands_on_head.webm'), emoji: '', corner: 'br', scale: 0.5, at: 'door', dur: 1.6, volume: -40},
+        {type: 'meme', file: M('guy_hands_on_head.webm'), emoji: '', corner: 'br', scale: 0.8, at: 'door', dur: 1.6, volume: -40},
       ],
     },
     {
       kind: 'vo', from: 3.8, to: 8.15,
       clip: {file: C('02-rev'), start: 1.0, label: 'Back inside: the penthouse'},
       overlays: [
-        {type: 'meme', file: M('rock_eyebrow.webm'), emoji: '', corner: 'bl', scale: 0.48, at: 'penthouse', dur: 2.0, volume: -40},
+        {type: 'meme', file: M('rock_eyebrow.webm'), emoji: '', corner: 'bl', scale: 0.62, at: 'penthouse', dur: 2.0, volume: -40},
         {type: 'pop', text: '60 FT', x: 50, y: 22, at: '60', dur: 1.4, color: '#FFD60A'},
       ],
     },
@@ -44,8 +44,8 @@ export const ep16: Episode = {
       clip: {file: C('02-rev'), start: 5.4, rate: 0.8, label: 'The Lykan in the living room'},
       overlays: [
         {type: 'pop', text: '0–100 MPH = 400 FT', x: 50, y: 22, at: '400', dur: 1.8, color: '#FF3B30'},
-        {type: 'meme', file: M('speed_shocked.webm'), emoji: '', corner: 'bl', scale: 0.52, at: 'so', dur: 4.2, volume: -40},
-        {type: 'pop', text: '~40 MPH', x: 50, y: 22, at: '40', dur: 1.4, color: '#FFD60A'},
+        {type: 'meme', file: M('speed_shocked.webm'), emoji: '', corner: 'bl', scale: 0.8, at: 'so', dur: 4.2, volume: -40},
+        {type: 'pop', text: '~40 MPH', x: 50, y: 22, at: '40#2', dur: 1.4, color: '#FFD60A'},
       ],
     },
     {
@@ -56,7 +56,7 @@ export const ep16: Episode = {
     {
       kind: 'vo', from: 18.2, to: 22.4,
       clip: {file: C('01-exit'), start: 0.6, rate: 0.5, label: 'Out of the window, half speed'},
-      overlays: [{type: 'meme', file: M('roll_safe_think.webm'), emoji: '', corner: 'br', scale: 0.5, at: 'gravity', dur: 2.2, volume: -40}],
+      overlays: [{type: 'meme', file: M('roll_safe_think.webm'), emoji: '', corner: 'br', scale: 0.75, at: 'gravity', dur: 2.2, volume: -40}],
     },
     {
       kind: 'pause', from: 22.4, to: 29.3,
@@ -71,7 +71,7 @@ export const ep16: Episode = {
     {
       kind: 'vo', from: 29.3, to: 31.9,
       clip: {file: C('05-land'), start: 0, rate: 0.55, label: 'Landing in tower 2'},
-      overlays: [{type: 'meme', file: M('speed_laughing.webm'), emoji: '', corner: 'bl', scale: 0.5, at: 0, dur: 2.6, volume: -40}],
+      overlays: [{type: 'meme', file: M('speed_laughing.webm'), emoji: '', corner: 'bl', scale: 0.62, at: 0, dur: 2.6, volume: -40}],
     },
     {
       kind: 'vo', from: 31.9, to: 33.75,
@@ -83,7 +83,7 @@ export const ep16: Episode = {
       kind: 'vo', from: 33.75, to: 37.45,
       clip: {file: C('07-gallery'), start: 0, label: 'Plowing through the tower 3 gallery'},
       overlays: [
-        {type: 'meme', file: M('hart_what.webm'), emoji: '', corner: 'br', scale: 0.5, at: 'again', dur: 2.2, volume: -40},
+        {type: 'meme', file: M('hart_what.webm'), emoji: '', corner: 'br', scale: 0.95, at: 'again', dur: 2.2, volume: -40},
         {type: 'pop', text: 'TWICE.', x: 50, y: 22, at: 'twice', dur: 1.0, color: '#FFFFFF'},
         {type: 'pop', text: 'NO BRAKES.', x: 50, y: 22, at: 'brakes', dur: 0.9, color: '#FF3B30'},
       ],
@@ -101,7 +101,7 @@ export const ep16: Episode = {
     // punchline: the car tips out of tower 3 to the coffin dance
     {
       kind: 'play', dur: 2.4, clip: {file: C('09-fall'), start: 0, label: 'The car tips out of tower 3'},
-      overlays: [{type: 'meme', file: M('coffin_dance.webm'), emoji: '', corner: 'bl', scale: 0.55, at: 0.2, dur: 2.2, volume: -8}],
+      overlays: [{type: 'meme', file: M('coffin_dance.webm'), emoji: '', corner: 'bl', scale: 0.85, at: 0.2, dur: 2.2, volume: -8}],
     },
   ],
 };

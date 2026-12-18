@@ -315,7 +315,7 @@ const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur 
     );
   }
   const standing = keyed && corner.startsWith('b');
-  const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.25), 0.62);
+  const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.25), 0.95);
   return (
     <div
       style={{
