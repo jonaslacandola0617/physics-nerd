@@ -117,69 +117,137 @@ const FilmFinish: React.FC = () => (
   <AbsoluteFill style={{pointerEvents: 'none', background: 'radial-gradient(ellipse 75% 60% at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.28) 100%)'}} />
 );
 
-const BeatView: React.FC<{beat: Beat; prev?: Beat; ep: Episode; words: Word[]; frames: number}> = ({beat, prev, ep, words, frames}) => {
-  const local = beatWords(beat, words);
-  const overlays = (beat.overlays ?? []).map((o) => ({...o, at: resolveAt(o.at, local)}) as Overlay & {at: number});
+/** Each beat's place on the timeline, in frames. */
+type Placed = {beat: Beat; prev?: Beat; from: number; frames: number};
+const place = (ep: Episode): Placed[] => {
+  let cursor = 0;
+  return ep.beats.map((beat, i) => {
+    const frames = Math.round(beatSeconds(beat) * FPS);
+    const p = {beat, prev: ep.beats[i - 1], from: cursor, frames};
+    cursor += frames;
+    return p;
+  });
+};
+
+/** The footage of one beat (blurred background + sharp clip box) and the movie audio under it. */
+const BeatMedia: React.FC<{beat: Beat; ep: Episode; frames: number}> = ({beat, ep, frames}) => {
   const playsMovieAudio = beat.kind === 'movie' || beat.kind === 'play';
   const frozen = beat.kind === 'pause';
-  const resumed = (beat.kind === 'play' || beat.kind === 'vo') && prev?.kind === 'pause';
-
-  const sfx: {name: SfxName; at: number; volume?: number}[] = [];
-  if (frozen) sfx.push({name: 'click', at: 0});
-  if (resumed) sfx.push({name: 'resume', at: 0});
-  for (const o of overlays) {
-    if (o.type === 'sfx') sfx.push({name: o.name, at: o.at, volume: o.volume});
-    else if (o.type === 'meme' && o.sfx) sfx.push({name: o.sfx, at: o.at});
-    else if (AUTO_SFX[o.type]) sfx.push({name: AUTO_SFX[o.type]!, at: o.at});
-  }
-
   const bed = Math.pow(10, (ep.bedDb ?? 0) / 20);
   // movie audio: full on PLAY beats, ducked under narration on VO beats when the episode sets voBedDb (v2: -18 dB)
   const underVo = beat.kind === 'vo' && ep.voBedDb !== undefined;
   const movieVol = underVo ? bed * Math.pow(10, ep.voBedDb! / 20) : bed;
   return (
     <AbsoluteFill>
-      {/* blurred full-frame background */}
       <ClipView clip={beat.clip} muted blurred frozen={frozen} durationInFrames={frames} />
-      {/* sharp clip box */}
       <div style={{position: 'absolute', top: LAYOUT.boxTop, left: 0, width: 1080, height: LAYOUT.boxHeight, overflow: 'hidden'}}>
         <FreezeTint active={frozen}>
           <ClipView clip={beat.clip} muted={!(playsMovieAudio || underVo)} frozen={frozen} durationInFrames={frames} volume={movieVol} />
         </FreezeTint>
-        {overlays.map((o, i) => (
-          <OverlayView key={i} o={o} />
-        ))}
-        <Captions words={local} bottom={70} emphasis={ep.emphasis} />
       </div>
-      {isVoBeat(beat) && (
-        <Sequence from={Math.round(lead(beat) * FPS)} layout="none">
-          <Audio src={staticFile(ep.voiceover)} startFrom={Math.round(beat.from * FPS)} endAt={Math.round(beat.to * FPS)} />
-        </Sequence>
-      )}
+    </AbsoluteFill>
+  );
+};
+
+/** Overlays and SFX of every beat, placed on the global timeline so a meme can run across a cut and is never
+ * chopped at the end of its beat. Each overlay gets its own Sequence, so a meme clip plays from its own start. */
+const OverlayLayer: React.FC<{placed: Placed[]; words: Word[]; ep: Episode}> = ({placed, words, ep}) => {
+  const total = placed.reduce((n, p) => n + p.frames, 0);
+  const bed = Math.pow(10, (ep.bedDb ?? 0) / 20);
+  const items: React.ReactNode[] = [];
+  const sfx: {name: SfxName; frame: number; volume?: number}[] = [];
+  placed.forEach(({beat, prev, from}, bi) => {
+    const local = beatWords(beat, words);
+    if (beat.kind === 'pause') sfx.push({name: 'click', frame: from});
+    if ((beat.kind === 'play' || beat.kind === 'vo') && prev?.kind === 'pause') sfx.push({name: 'resume', frame: from});
+    (beat.overlays ?? []).forEach((o, oi) => {
+      const at = from + Math.round(resolveAt(o.at, local) * FPS);
+      if (o.type === 'sfx') return sfx.push({name: o.name, frame: at, volume: o.volume});
+      if (o.type === 'meme' && o.sfx) sfx.push({name: o.sfx, frame: at});
+      else if (AUTO_SFX[o.type]) sfx.push({name: AUTO_SFX[o.type]!, frame: at});
+      const dur = Math.min(Math.round((o.dur ?? (o.type === 'meme' ? 1.5 : 2.5)) * FPS), total - at);
+      items.push(
+        <Sequence key={`${bi}-${oi}`} from={at} durationInFrames={dur} layout="none">
+          <OverlayView o={{...o, at: 0, dur: dur / FPS} as Overlay} />
+        </Sequence>,
+      );
+    });
+  });
+  return (
+    <>
+      <div style={{position: 'absolute', top: LAYOUT.boxTop, left: 0, width: 1080, height: LAYOUT.boxHeight, overflow: 'hidden'}}>{items}</div>
       {sfx.map((s, i) => (
-        <Sequence key={`sfx${i}`} from={Math.max(0, Math.round(s.at * FPS))} layout="none">
+        <Sequence key={`sfx${i}`} from={Math.max(0, s.frame)} layout="none">
           <Audio src={staticFile(sfxFile(s.name))} volume={(s.volume ?? SFX_VOLUME[s.name] ?? 0.35) * bed} />
         </Sequence>
       ))}
-    </AbsoluteFill>
+    </>
+  );
+};
+
+/** Voice fades at every split, so a split never clicks. */
+const VO_FADE = 2;
+
+/**
+ * The narration as one track: back-to-back VO beats (one beat's `to` = the next one's `from`) play as ONE
+ * continuous audio piece, so a picture cut inside a sentence never touches the voice. The voice only splits where
+ * a PLAY or PAUSE beat is inserted, and those splits should sit in a pause of the voiceover (tools/check_timeline.py).
+ */
+const VoiceLayer: React.FC<{placed: Placed[]; ep: Episode}> = ({placed, ep}) => {
+  const runs: {from: number; to: number; frame: number}[] = [];
+  let last: Placed | undefined;
+  for (const p of placed) {
+    const b = p.beat;
+    if (!isVoBeat(b)) {
+      last = undefined;
+      continue;
+    }
+    const run = runs[runs.length - 1];
+    const joins = last && last.beat.kind === 'vo' && b.kind === 'vo' && Math.abs((last.beat as {to: number}).to - b.from) < 0.001;
+    if (joins && run) run.to = b.to;
+    else runs.push({from: b.from, to: b.to, frame: p.from + Math.round(lead(b) * FPS)});
+    last = p;
+  }
+  return (
+    <>
+      {runs.map((r, i) => {
+        const len = Math.round((r.to - r.from) * FPS);
+        return (
+          <Sequence key={`vo${i}`} from={r.frame} durationInFrames={len} layout="none">
+            <Audio
+              src={staticFile(ep.voiceover)}
+              startFrom={Math.round(r.from * FPS)}
+              endAt={Math.round(r.to * FPS)}
+              volume={(f) => interpolate(f, [0, VO_FADE, len - VO_FADE, len], [r.from < 0.05 ? 1 : 0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
+            />
+          </Sequence>
+        );
+      })}
+    </>
   );
 };
 
 export const Short: React.FC<{ep: Episode}> = ({ep}) => {
   const words = React.useMemo(() => cleanWords(ep.words, ep.captionFixes), [ep]);
-  let cursor = 0;
+  const placed = place(ep);
   return (
     <AbsoluteFill style={{background: COLORS.ink}}>
-      {ep.beats.map((b, i) => {
-        const frames = Math.round(beatSeconds(b) * FPS);
-        const from = cursor;
-        cursor += frames;
-        return (
-          <Sequence key={i} from={from} durationInFrames={frames} name={`${i + 1}. ${b.kind} — ${b.clip.label}`}>
-            <BeatView beat={b} prev={ep.beats[i - 1]} ep={ep} words={words} frames={frames} />
+      {placed.map(({beat, from, frames}, i) => (
+        <Sequence key={i} from={from} durationInFrames={frames} name={`${i + 1}. ${beat.kind} — ${beat.clip.label}`}>
+          <BeatMedia beat={beat} ep={ep} frames={frames} />
+        </Sequence>
+      ))}
+      <OverlayLayer placed={placed} words={words} ep={ep} />
+      {placed.map(({beat, from, frames}, i) =>
+        isVoBeat(beat) ? (
+          <Sequence key={`cap${i}`} from={from} durationInFrames={frames} layout="none">
+            <div style={{position: 'absolute', top: LAYOUT.boxTop, left: 0, width: 1080, height: LAYOUT.boxHeight, overflow: 'hidden'}}>
+              <Captions words={beatWords(beat, words)} bottom={70} emphasis={ep.emphasis} />
+            </div>
           </Sequence>
-        );
-      })}
+        ) : null,
+      )}
+      <VoiceLayer placed={placed} ep={ep} />
       <TitleBar lines={ep.title} />
       <FilmFinish />
     </AbsoluteFill>

@@ -283,7 +283,7 @@ const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur 
         src={staticFile(file)}
         transparent={keyed}
         startFrom={Math.round(start * fps)}
-        volume={Math.pow(10, volume / 20)}
+        volume={(f) => Math.pow(10, volume / 20) * interpolate(f, [0, 2, dur * fps - 6, dur * fps], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
         style={{width: '100%', height: '100%', objectFit: fit, display: 'block'}}
       />
     ) : (
@@ -315,7 +315,7 @@ const Meme: React.FC<Extract<Overlay, {type: 'meme'}>> = ({file, emoji, at, dur 
     );
   }
   const standing = keyed && corner.startsWith('b');
-  const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.25), 0.62);
+  const w = BOX_W * Math.min(Math.max(scale ?? 0.4, 0.25), 0.95);
   return (
     <div
       style={{

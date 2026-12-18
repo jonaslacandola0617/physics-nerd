@@ -1,11 +1,23 @@
 import React from 'react';
-import {AbsoluteFill, Freeze, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {BODY_FONT} from './fonts';
 import {ClipRef} from './types';
 
+/** The still a PAUSE beat shows: public/<ep>/freeze/<clip>@<start>.jpg, written by tools/check_timeline.py. */
+export const freezeStill = (clip: ClipRef) => {
+  const file = clip.file!;
+  const name = file.split('/').pop()!.replace(/\.[^.]+$/, '');
+  const epDir = file.split('/').slice(0, -2).join('/');
+  return `${epDir}/freeze/${name}@${Number((clip.start ?? 0).toFixed(3))}.jpg`;
+};
+
+/** Movie audio fades in and out over this many frames at each cut, so a cut never clicks or chops a sound. */
+const AUDIO_FADE = 4;
+
 /**
  * Plays a movie clip (or a labelled placeholder until the footage exists).
- * `frozen`: show only the frame at clip.start (a PAUSE beat); the slow zoom still moves.
+ * `frozen`: show the still of the frame at clip.start (a PAUSE beat); the slow zoom still moves. A real image, not a
+ * paused video: pausing an OffthreadVideo made Chrome paint a tiled frame now and then.
  */
 export const ClipView: React.FC<{clip: ClipRef; muted: boolean; durationInFrames: number; blurred?: boolean; frozen?: boolean; volume?: number}> = ({
   clip,
@@ -60,19 +72,24 @@ export const ClipView: React.FC<{clip: ClipRef; muted: boolean; durationInFrames
     );
   }
 
-  const video = (
-    <OffthreadVideo
-      src={staticFile(clip.file)}
-      startFrom={Math.round((clip.start ?? 0) * fps)}
-      muted={muted || blurred || frozen}
-      volume={volume ?? 1}
-      playbackRate={clip.rate ?? 1}
-      style={style}
-    />
-  );
+  if (frozen) {
+    return (
+      <AbsoluteFill style={{overflow: 'hidden'}}>
+        <Img src={staticFile(freezeStill(clip))} style={style} />
+      </AbsoluteFill>
+    );
+  }
+  const v = volume ?? 1;
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      {frozen ? <Freeze frame={0}>{video}</Freeze> : video}
+      <OffthreadVideo
+        src={staticFile(clip.file)}
+        startFrom={Math.round((clip.start ?? 0) * fps)}
+        muted={muted || blurred}
+        volume={(f) => v * interpolate(f, [0, AUDIO_FADE, durationInFrames - AUDIO_FADE, durationInFrames], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
+        playbackRate={clip.rate ?? 1}
+        style={style}
+      />
     </AbsoluteFill>
   );
 };
