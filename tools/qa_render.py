@@ -121,7 +121,7 @@ def main(ep_id, render):
     if db.max() < -40:
         problems.append('AUDIO the render is silent')
     for kind, t, a, z in audio_events(db):
-        if near(t, 0.07):
+        if near(t, 0.12):
             continue
         b, src, st, s, e = source_at(t)
         if b is not None and b['kind'] != 'pause':
