@@ -1,7 +1,7 @@
 @echo off
 REM Shared settings for the render kit. You normally never need to change these.
 set REPO_URL=https://github.com/jonaslacandola0617/physics-nerd.git
-set BRANCH=claude/nice-goodall-95bt35
+set BRANCH=main
 set "REPO_DIR=%~dp0physics-nerd"
 set "OUT_DIR=%~dp0output"
 REM Episodes that 2_RENDER_ALL.bat renders, in order:
