@@ -1,4 +1,16 @@
-# Physics Nerd: cloud render instructions
+# Physics Nerd: render instructions
+
+## On your own Windows PC (one or two clicks)
+Download `tools/windows/render_kit` (or the zip Claude sends), unzip it to a short path like `C:\PhysicsNerd\`, then:
+1. Double-click `1_SETUP.bat` once (installs Git, Node.js, FFmpeg; downloads only `studio/` and `tools/`; installs the renderer; renders a test frame).
+2. Double-click `2_RENDER_ALL.bat`. Finished, audio-mastered videos land in `output\epNN.mp4`. It resumes where it stopped.
+`3_RENDER_ONE.bat` re-renders one episode. The kit renders `main` (set in `_settings.bat`).
+
+Before handing episodes over, the cloud session runs `python3 -I tools/audit_episode.py all` (timeline, media, overlap and
+voice-coverage checks) and `python3 -I tools/qa_render.py epNN <render>` on a render (glitches and audio breaks that the
+edit did not intend). `python3 -I tools/vo_clicks.py epNN` finds clicks between words in a voiceover.
+
+## Cloud render (older flow)
 
 This repo holds everything needed to render an episode except the full movies. The laptop finds the scenes and cuts them into short clips (`studio/public/epNN/clips/*.mp4`, H.264, a few MB each), pushes them, and the cloud renders.
 

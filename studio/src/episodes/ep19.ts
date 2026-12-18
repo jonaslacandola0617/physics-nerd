@@ -1,58 +1,79 @@
 import {Episode} from '../template/types';
 import words from './ep19.words.json';
 
-// EP19 — Pacific Rim (2013): Gipsy Danger swings a cargo ship. Script: episodes/physics_nerd_scripts_ep16_to_ep25.md.
-// Voice: Google Vids take, breath-trimmed + roomified. from/to = seconds in that take.
-// Clips: episodes/19-pacificrim-ship/cut_clips.py (Hong Kong fight: the ship swings over the street into the Kaiju).
+// EP19 — Pacific Rim (2013): Gipsy Danger swings a cargo ship at a kaiju. Script: episodes/vo_dar/S3_lines.md.
+// Voice: Dar (ElevenLabs), volume-only; words snapped (tools/snap_words.py). Built like the approved EP16 v2.
+// Clips: episodes/19-pacificrim-ship/cut_clips.py.
 
 const C = (name: string) => `ep19/clips/${name}.mp4`;
+const M = (name: string) => `memes/${name}`;
+const A = (name: string) => `ep19/assets/${name}`;
 
 export const ep19: Episode = {
   id: 'ep19',
   title: ['Physics Nerd reacts to', 'Pacific Rim'],
   voiceover: 'ep19/vo.wav',
   words,
-  captionFixes: {holes: 'hulls', hole: 'hull', vibranium: 'Vibranium', 'vibranium,': 'Vibranium,'},
+  voBedDb: -18,
+  emphasis: {yellow: ['hollow', 'middle', 'dock'], red: ['snaps', 'breadstick', 'two']},
   beats: [
-    {kind: 'play', dur: 2.4, clip: {file: C('01-swing'), start: 0, label: 'Ship meets Kaiju'}},
+    {kind: 'play', dur: 2.4, clip: {file: C('01-swing'), start: 0, label: 'Gipsy swings the ship'}},
     {
-      kind: 'pause', from: 0.0, to: 7.51,
-      clip: {file: C('02-held'), start: 0.7, label: 'Freeze: Gipsy holding the ship like a bat', zoom: 0.06},
-      overlays: [{type: 'meme', file: 'ep19/assets/baseball-bat.jpg', emoji: '', at: 'baseball', dur: 1.3}],
+      kind: 'vo', from: 0, to: 3.86,
+      clip: {file: C('03-ship'), start: 9.0, label: 'The swing'},
+      overlays: [{type: 'meme', file: A('baseball-bat.jpg'), emoji: '', corner: 'inset', at: 'baseball', dur: 1.0, sfx: 'pop'}],
     },
     {
-      kind: 'vo', from: 7.51, to: 21.86,
-      clip: {file: C('03-ship'), start: 0, label: 'The swing'},
+      kind: 'vo', from: 3.86, to: 8.6,
+      clip: {file: C('03-ship'), start: 0, label: 'Dragging the ship through the street'},
       overlays: [
-        {type: 'meme', file: 'ep19/assets/clapperboard.jpg', emoji: '', at: 'coolest', dur: 1.2},
-        {type: 'pop', text: 'HOLLOW STEEL SHELL · THOUSANDS OF TONS', x: 50, y: 22, at: 'hollow', dur: 3.0, color: '#FFD60A', size: 75},
+        {type: 'meme', file: M('owen_wow.webm'), emoji: '', corner: 'br', scale: 0.62, at: 'coolest', dur: 1.6, volume: -40},
+        {type: 'pop', text: 'NOT SOLID STEEL', x: 50, y: 22, at: 'solid', dur: 1.6, color: '#FF3B30'},
       ],
     },
     {
-      kind: 'pause', from: 21.86, to: 29.57,
-      clip: {file: C('02-held'), start: 0.7, label: 'Freeze: held by one end', zoom: 0.04},
+      kind: 'vo', from: 8.6, to: 13.44,
+      clip: {file: C('02-held'), start: 0, rate: 0.41, label: 'The ship held up by one end'},
       overlays: [
-        {type: 'radius', cx: 26, cy: 50, r: 9, at: 'end', dur: 4.0, label: 'SNAP POINT'},
-        {type: 'pop', text: '300 FT · HELD BY ONE END', x: 50, y: 82, at: '300', dur: 2.6, color: '#FF3B30', size: 90},
+        {type: 'pop', text: 'HOLLOW BOX', x: 50, y: 22, at: 'hollow', dur: 1.6, color: '#FFD60A'},
+        {type: 'meme', file: M('roll_safe_think.webm'), emoji: '', corner: 'br', scale: 0.75, at: 'water', dur: 2.2, volume: -40},
       ],
     },
     {
-      kind: 'pause', from: 29.57, to: 38.56,
-      clip: {file: C('04-hull'), start: 0.6, label: 'Freeze: the hull overhead', zoom: 0.06},
+      kind: 'pause', from: 13.44, to: 18.17,
+      clip: {file: C('02-held'), start: 1.0, label: 'Freeze: 300 ft of ship hanging from one end', zoom: 0.05},
       overlays: [
-        {type: 'pop', text: 'BENDING FORCE → SNAP', x: 50, y: 24, at: 'bending', dur: 2.4, color: '#FF3B30', size: 100},
-        {type: 'meme', file: 'ep19/assets/breadstick.jpg', emoji: '', at: 'bear', dur: 1.4},
+        {type: 'arrow', x1: 57, y1: 88, x2: 57, y2: 10, at: '300', dur: 2.4, label: '300 FT', color: '#FFFFFF'},
+        {type: 'pop', text: 'ALL THE WEIGHT → THE MIDDLE', x: 50, y: 50, at: 'weight', dur: 2.0, color: '#FF3B30', size: 80},
       ],
     },
-    {kind: 'play', dur: 2.0, clip: {file: C('01-swing'), start: 0.3, label: 'Clean across the jaw'}},
     {
-      kind: 'pause', from: 38.56, to: 47.91,
-      clip: {file: C('01-swing'), start: 1.6, label: 'Freeze: the ship, somehow in one piece', zoom: 0.06},
+      kind: 'vo', from: 18.17, to: 21.2,
+      clip: {file: C('03-ship'), start: 11.5, label: 'The ship smashes into the kaiju'},
+      overlays: [{type: 'stamp', text: 'SNAPS', good: false, at: 'snaps', dur: 1.3}],
+    },
+    {
+      kind: 'vo', from: 21.2, to: 23.99,
+      clip: {file: C('04-hull'), start: 0, rate: 0.39, label: 'The hull, slow-mo'},
       overlays: [
-        {type: 'stamp', text: 'SHIPYARD WARRANTY: VOID', good: false, at: 'Vibranium', dur: 1.8},
-        {type: 'pop', text: 'REAL FREIGHTERS SNAP IN HEAVY SEAS', x: 50, y: 80, at: 'real', dur: 2.6, color: '#FFD60A', size: 75},
-        {type: 'sfx', name: 'boom', at: 'chin'},
+        {type: 'pop', text: 'REAL SHIPS BREAK IN HALF', x: 50, y: 22, at: 'broken', dur: 1.8, color: '#FFD60A', size: 85},
+        {type: 'meme', file: M('speed_shocked.webm'), emoji: '', corner: 'bl', scale: 0.8, at: 'half', dur: 1.8, volume: -40},
       ],
+    },
+    {
+      kind: 'vo', from: 23.99, to: 26.78,
+      clip: {file: C('01-swing'), start: 0, rate: 0.87, label: 'The swing again'},
+      overlays: [{type: 'meme', file: A('breadstick.jpg'), emoji: '', corner: 'inset', at: 'breadstick', dur: 1.2, sfx: 'vine_boom'}],
+    },
+    {
+      kind: 'vo', from: 26.78, to: 29.98,
+      clip: {file: C('03-ship'), start: 12.0, rate: 0.78, label: 'The hit, close'},
+      overlays: [{type: 'stamp', text: 'TWO SHIPS', good: false, at: 'two', dur: 1.0}],
+    },
+    // punchline
+    {
+      kind: 'play', dur: 2.0, clip: {file: C('02-held'), start: 0, label: 'The ship, held up (movie audio)'},
+      overlays: [{type: 'meme', file: M('laughing_duo.webm'), emoji: '', corner: 'bl', scale: 0.85, at: 0, dur: 2.0, volume: -6}],
     },
   ],
 };

@@ -1,61 +1,81 @@
 import {Episode} from '../template/types';
 import words from './ep13.words.json';
 
-// EP13 — Mission: Impossible – Rogue Nation: hanging off the A400M. Script: episodes/physics_nerd_scripts_ep11_to_ep15.md.
-// Voice: Google Vids take, breath-trimmed + roomified. from/to = seconds in that take.
-// Clips: episodes/13-mi-plane-hang/cut_clips.py. Footage check: business suit, gripping the door frame, through
-// takeoff and climb-out; close-up of his face and hair in the wind.
+// EP13 — Mission: Impossible – Rogue Nation (2015): hanging off the A400M. Script: episodes/vo_dar/S2_lines.md.
+// Voice: Dar (ElevenLabs), volume-only; words snapped (tools/snap_words.py). Built like the approved EP16 v2.
+// Clips: episodes/13-mi-plane-hang/cut_clips.py. Footage: business suit, gripping the door down the runway, takeoff, hanging above the fields, tumbling inside.
 
 const C = (name: string) => `ep13/clips/${name}.mp4`;
+const M = (name: string) => `memes/${name}`;
+const A = (name: string) => `ep13/assets/${name}`;
 
 export const ep13: Episode = {
   id: 'ep13',
   title: ['Physics Nerd reacts to', 'Mission: Impossible'],
-  voiceover: 'ep13/vo.mp3',
+  voiceover: 'ep13/vo.wav',
   words,
-  captionFixes: {},
+  voBedDb: -18,
+  emphasis: {yellow: ['real', '150', 'harness'], red: ['hurricane', 'paintball']},
   beats: [
-    {kind: 'play', dur: 2.8, clip: {file: C('01-takeoff'), start: 0, label: 'Hanging on the door at takeoff'}},
+    {kind: 'play', dur: 2.5, clip: {file: C('01-takeoff'), start: 0, label: 'Hanging on the door at takeoff'}},
     {
-      kind: 'pause', from: 0, to: 7.53,
-      clip: {file: C('05-airborne'), start: 6.0, label: 'Freeze: hanging above the fields', zoom: 0.07},
-      overlays: [{type: 'meme', file: 'ep13/assets/stressed-agent.jpg', emoji: '', at: 'insurance', dur: 1.4}],
-    },
-    {
-      kind: 'vo', from: 7.53, to: 15.57,
+      kind: 'vo', from: 0, to: 4.62,
       clip: {file: C('02-hang'), start: 0, label: 'On the door down the runway'},
       overlays: [
-        {type: 'stamp', text: 'REAL LIFE: HARNESS', good: true, at: 'harness', dur: 1.4},
-        {type: 'pop', text: 'SPECIAL CONTACT LENSES', x: 50, y: 26, at: 'contact', dur: 2.0, color: '#34C759', size: 95},
+        {type: 'meme', file: M('owen_wow.webm'), emoji: '', corner: 'br', scale: 0.62, at: 'actually', dur: 1.8, volume: -40},
+        {type: 'stamp', text: 'REAL. 8 TIMES.', good: true, at: 'eight', dur: 1.0},
       ],
     },
     {
-      kind: 'vo', from: 15.57, to: 26.15,
+      kind: 'vo', from: 4.62, to: 9.28,
       clip: {file: C('03-run'), start: 0, label: 'Sprint, wing, takeoff'},
       overlays: [
-        {type: 'stamp', text: 'MOVIE: NO HARNESS', good: false, at: 'zero', dur: 1.4},
-        {type: 'pop', text: 'TAKEOFF ≈ 150 MPH', x: 50, y: 26, at: '150', dur: 2.2, color: '#FF3B30', size: 120},
+        {type: 'pop', text: 'BOLTED HARNESS', x: 50, y: 22, at: 'harness', dur: 1.4, color: '#30D158'},
+        {type: 'pop', text: 'SPECIAL LENSES', x: 50, y: 22, at: 'contact', dur: 1.2, color: '#30D158'},
       ],
     },
     {
-      kind: 'pause', from: 26.15, to: 34.17,
-      clip: {file: C('05-airborne'), start: 8.4, label: 'Freeze: face in the wind', zoom: 0.07},
-      overlays: [{type: 'pop', text: 'CATEGORY 4 HURRICANE', x: 50, y: 26, at: 'category', dur: 2.4, color: '#FF3B30', size: 105}],
-    },
-    {kind: 'play', dur: 2.6, clip: {file: C('05-airborne'), start: 0, label: 'A400M climbing'}},
-    {
-      kind: 'vo', from: 34.17, to: 39.84,
-      clip: {file: C('05-airborne'), start: 2.0, label: 'Hanging high above'},
-      overlays: [{type: 'meme', file: 'ep13/assets/paintball.jpg', emoji: '', at: 'paintball', dur: 1.4}],
-    },
-    {
-      kind: 'pause', from: 39.84, to: 43.5,
-      clip: {file: C('05-airborne'), start: 8.4, label: 'Freeze: the hair', zoom: 0.09},
+      kind: 'vo', from: 9.28, to: 12.98,
+      clip: {file: C('05-airborne'), start: 0, label: 'A400M climbing'},
       overlays: [
-        {type: 'pop', text: 'HAIR GEL: AEROSPACE GRADE', x: 50, y: 24, at: 'styled', dur: 2.2, color: '#FFD60A', size: 90},
-        {type: 'sfx', name: 'boom', at: 'raise'},
+        {type: 'meme', file: A('stressed-agent.jpg'), emoji: '', corner: 'inset', at: 'Ethan', dur: 1.2, sfx: 'pop'},
+        {type: 'pop', text: 'SUIT + FINGERTIPS', x: 50, y: 22, at: 'fingertips', dur: 1.0, color: '#FF3B30', size: 80},
       ],
     },
-    {kind: 'play', dur: 2.4, clip: {file: C('06-inside'), start: 0.5, label: 'Tumbles inside'}},
+    {
+      kind: 'vo', from: 12.98, to: 16.28,
+      clip: {file: C('03-run'), start: 6.0, label: 'Takeoff run'},
+      overlays: [{type: 'pop', text: '150 MPH', x: 50, y: 22, at: '150', dur: 1.6, color: '#FFD60A'}],
+    },
+    {
+      kind: 'pause', from: 16.28, to: 21.27,
+      clip: {file: C('05-airborne'), start: 8.4, label: 'Freeze: face in the wind'},
+      overlays: [
+        {type: 'arrow', x1: 90, y1: 16, x2: 64, y2: 52, at: 'hold', dur: 2.0, label: 'FINGERTIPS', color: '#FF3B30'},
+        {type: 'pop', text: 'HURRICANE WIND', x: 50, y: 22, at: 'hurricane', dur: 1.4, color: '#FF3B30'},
+        {type: 'pop', text: 'PAINTED METAL', x: 50, y: 70, at: 'painted', dur: 1.0, color: '#FF3B30'},
+      ],
+    },
+    {
+      kind: 'vo', from: 21.27, to: 25.7,
+      clip: {file: C('02-hang'), start: 3.9, label: 'Hanging high above'},
+      overlays: [
+        {type: 'pop', text: 'ONE PEBBLE', x: 50, y: 22, at: 'pebble', dur: 1.2, color: '#FFD60A'},
+        {type: 'meme', file: A('paintball.jpg'), emoji: '', corner: 'inset', at: 'paintball', dur: 1.2, sfx: 'vine_boom'},
+      ],
+    },
+    {
+      kind: 'vo', from: 25.7, to: 29.36,
+      clip: {file: C('05-airborne'), start: 2.0, label: 'Hanging on'},
+      overlays: [
+        {type: 'pop', text: 'HAIR: PERFECT', x: 50, y: 22, at: 'hair', dur: 1.2, color: '#30D158'},
+        {type: 'stamp', text: 'STYLIST MVP', good: true, at: 'stylist', dur: 1.0},
+      ],
+    },
+    // punchline
+    {
+      kind: 'play', dur: 2.0, clip: {file: C('06-inside'), start: 0.5, label: 'Tumbles inside (movie audio)'},
+      overlays: [{type: 'meme', file: M('laughing_duo.webm'), emoji: '', corner: 'bl', scale: 0.85, at: 0, dur: 2.0, volume: -6}],
+    },
   ],
 };

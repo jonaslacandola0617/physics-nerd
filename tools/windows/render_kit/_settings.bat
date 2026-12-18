@@ -1,0 +1,9 @@
+@echo off
+REM Shared settings for the render kit. You normally never need to change these.
+set REPO_URL=https://github.com/jonaslacandola0617/physics-nerd.git
+set BRANCH=main
+set "REPO_DIR=%~dp0physics-nerd"
+set "OUT_DIR=%~dp0output"
+REM Episodes that 2_RENDER_ALL.bat renders, in order:
+set ALL_EPISODES=ep01 ep02 ep03 ep04 ep05 ep06 ep07 ep08 ep09 ep10 ep11 ep12 ep13 ep14 ep15 ep16 ep17 ep18 ep19 ep20 ep21 ep22 ep23 ep24 ep25 ep26 ep27 ep28 ep29 ep30 ep31 ep32 ep33 ep34 ep35
+set "PATH=%PATH%;%ProgramFiles%\Git\cmd;%ProgramFiles%\nodejs;%LOCALAPPDATA%\Microsoft\WinGet\Links"
