@@ -6,9 +6,22 @@ transparent stickers as PNG/WebP; cutaway photos go in `public/epNN/assets/`. On
 Keyed reactions: `nick_young`, `laughing_dog`, `loading_lag`, `laughing_woman`, `kid_shocked`, `facepalm_walkaway`,
 `laughing_duo`, `mourinho_no_comment` ("I prefer really not to speak").
 
-How Scene Mechanics uses memes (see PROJECT_STATUS, reference analysis), and our rules:
-- **Literal on the word**: a photo/clip of exactly what the narrator just said, `corner: 'inset'`, 1.0–1.4 s, hard cut.
-- **Reaction person**: keyed `.webm` in `bl`/`br` (stands on the bottom edge), `scale` 0.4–0.62, 1.5–2.5 s, best on a
-  `play` beat (movie audio, no narration) with the meme's own audio at about -2 to -10 dB.
-- **Full-window reaction** (`corner: 'full'`) for ~1 s right after the first wow, at most once.
-- One meme or cutaway every ~5–8 s; never on top of an `arrow`.
+How Scene Mechanics places memes (rescanned 2026-12-18 from 20 of their videos, 1 fps frame sheets + transcripts).
+The old rules here (one meme every 5 to 8 s, reactions only on silent beats, small corner reactions) were too sparse:
+the user rejected EP16/EP26 partly for that. Our EP16 had 4 memes in 56 s; theirs average 10 to 15 per minute.
+- **Density:** a new meme or cutaway every 3 to 5 s, the first one by 3 to 5 s in. Memes run UNDER the narration
+  (it never stops for them); they are not saved for silent beats.
+- **Literal cutaway on the word (about half of all memes):** the exact thing just said, cut in hard on that word for
+  1 to 2 s. Either the whole window (Professor X on "professor", Newton on "Newton's", Kevin Hart on "Hart",
+  John Cena on "John", Thanos on "Thanos") or a big card covering 60 to 80% of the window over the movie
+  (battery, wiring, bowling ball, hockey puck, burning hands on "palms"). Several cards can stack in a grid while
+  a list is read (AoT: tanks, reels, blades, cables).
+- **Keyed streamer reaction:** a cut out streamer (Speed, Kai Cenat style) standing on the bottom edge, bottom left or
+  centre, BIG (40 to 55% of the window width), staying 3 to 12 s while the clips keep cutting behind them and
+  other overlays (numbers, speedometer, Tom and Jerry) appear on top. Muted or very low under narration.
+  Swapping to a different reaction pose on the punch word is common.
+- **Full window meme clip:** replaces the footage for 1 to 3 s (Squid Game crowd, Michael Scott "please no", Tom and
+  Jerry pancake, "FAMILY" Vin Diesel). Plays its own audio only when it lands in a narration gap.
+- **Stickers and text gags:** "REJECTED" stamp, "log out", fake newspaper, a number in big type over the meme.
+- **Ending:** the last line gets a punchline meme (chiropractor "appointment", Drake format, Baymax nurse).
+- Hard cuts in and out, no fades, no borders, no tilt. Never cover an arrow or a maths graphic with a card.
