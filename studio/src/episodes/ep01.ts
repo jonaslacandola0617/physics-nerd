@@ -1,100 +1,92 @@
 import {Episode} from '../template/types';
 import words from './ep01.words.json';
 
-// EP01 v3 — Interstellar docking (Gemini script, fact-checked). Script: episodes/01-interstellar-docking/script.md
-// Voice: breath-trimmed + roomified take (tools/tighten_vo.py, tools/roomify.py). from/to = seconds in that take.
-// play = movie with its own audio · vo = narration over moving (muted) footage · pause = click + freeze + narration.
+// EP01 — Interstellar (2014): docking with the spinning Endurance. Script: episodes/vo_dar/S1_lines.md.
+// Voice: Dar (ElevenLabs), volume-only; words snapped (tools/snap_words.py). Built like the approved EP16 v2.
+// Clips: episodes/01-interstellar-docking/cut_clips.py. Footage: the Endurance spinning, the Ranger matching spin, Cooper and Brand straining, the clamps locking.
 
 const C = (name: string) => `ep01/clips/${name}.mp4`;
+const M = (name: string) => `memes/${name}`;
+const A = (name: string) => `ep01/assets/${name}`;
 
 export const ep01: Episode = {
   id: 'ep01',
   title: ['Physics Nerd reacts to', 'Interstellar'],
-  voiceover: 'ep01/vo.mp3',
+  voiceover: 'ep01/vo.wav',
   words,
-  captionFixes: {Case: 'CASE', "Bran's": "Brand's", Bran: 'Brand', 'just�': 'just...', Gs: "G's", 'Gs.': "G's.", Organ: 'organ', Pure: 'pure', Plot: 'plot', 'Armor.': 'armor.'},
+  voBedDb: -18,
+  emphasis: {yellow: ['68', '150', 'few'], red: ['coming', 'kill']},
   beats: [
-    // 1. movie open
-    {kind: 'play', dur: 1.0, clip: {file: C('01-spin-topdown'), start: 0, label: 'Endurance spinning'}},
-    {kind: 'play', dur: 3.9, clip: {file: C('02-not-possible'), start: 0, label: '"It\'s not possible." / "No. It\'s necessary."'}},
-    // 2. hook on a freeze
+    {kind: 'play', dur: 2.5, clip: {file: C('01-spin-topdown'), start: 0, label: 'Endurance spinning'}},
     {
-      kind: 'pause', from: 0, to: 7.42,
-      clip: {file: C('01-spin-topdown'), start: 3.45, label: 'Freeze: station spinning', zoom: 0.06},
-      overlays: [{type: 'spin', cx: 50, cy: 45, r: 26, at: 'spinning', dur: 2.4}],
-    },
-    // 3. explanation over moving footage
-    {
-      kind: 'vo', from: 7.42, to: 10.42,
+      kind: 'vo', from: 0, to: 4.02,
       clip: {file: C('04-from-ranger'), start: 0, label: 'Ranger closing in'},
-      overlays: [{type: 'pop', text: '68 RPM', x: 50, y: 28, at: '68', dur: 1.8, color: '#FFD60A', size: 170}],
+      overlays: [{type: 'pop', text: 'SPINNING CEILING FAN', x: 50, y: 22, at: 'ceiling', dur: 1.4, color: '#FFD60A'}],
     },
     {
-      kind: 'vo', from: 10.42, to: 14.62,
+      kind: 'vo', from: 4.02, to: 9.7,
       clip: {file: C('08-spin-far'), start: 0, label: 'Endurance spinning, side view'},
-      overlays: [{type: 'radius', cx: 50, cy: 50, r: 32, at: 'wide', dur: 1.6, label: '~32 m'}],
-    },
-    // 4. the 150 G point
-    {
-      kind: 'vo', from: 14.62, to: 19.47,
-      clip: {file: C('01-spin-topdown'), start: 0, label: 'Wide top-down: the whole ring spinning'},
       overlays: [
-        {type: 'arrow', x1: 50, y1: 48, x2: 90, y2: 14, at: 'outer', dur: 3.4},
-        {type: 'arrow', x1: 50, y1: 48, x2: 10, y2: 14, at: 'outer', dur: 3.4},
-        {type: 'arrow', x1: 50, y1: 48, x2: 90, y2: 84, at: 'outer', dur: 3.4},
-        {type: 'arrow', x1: 50, y1: 48, x2: 10, y2: 84, at: 'outer', dur: 3.4},
-        {type: 'pop', text: '~150 G', x: 50, y: 45, at: '150', dur: 2.2, color: '#FF3B30', size: 220},
+        {type: 'pop', text: '68 RPM', x: 50, y: 22, at: '68', dur: 1.6, color: '#FFD60A'},
+        {type: 'meme', file: M('owen_wow.webm'), emoji: '', corner: 'br', scale: 0.62, at: 'second', dur: 1.6, volume: -40},
       ],
     },
     {
-      kind: 'vo', from: 19.47, to: 23.92,
-      clip: {file: C('05-modules-zoom'), start: 0, label: 'Modules spinning, hub centred'},
-      overlays: [{type: 'meme', file: 'ep01/assets/fighter-jet-9g.jpg', emoji: '', at: 'fighter', dur: 2.2}],
-    },
-    {
-      kind: 'vo', from: 23.92, to: 27.79,
-      clip: {file: C('03-modules-close'), start: 0, label: 'Spinning modules'},
-      overlays: [{type: 'versus', left: '9 G', leftSub: 'fighter jet design', leftImg: 'ep01/assets/fighter-jet-9g.jpg', right: '150 G', rightSub: 'Endurance ring', at: 'nowhere', dur: 2.2}],
-    },
-    // 5. punchline on a freeze
-    {
-      kind: 'pause', from: 27.79, to: 34.04,
-      clip: {file: C('13-ring-close'), start: 3.0, label: 'Freeze: damaged outer module', zoom: 0.08},
+      kind: 'pause', from: 9.7, to: 13.3,
+      clip: {file: C('01-spin-topdown'), start: 3.45, label: 'Freeze: the whole ring'},
       overlays: [
-        {type: 'meme', file: 'ep01/assets/station-shrapnel.jpg', emoji: '', at: 'shrapnel', dur: 2.2},
-        {type: 'sfx', name: 'boom', at: 'shrapnel'},
+        {type: 'arrow', x1: 85, y1: 12, x2: 63, y2: 44, at: 'edge', dur: 2.4, label: 'THE EDGE', color: '#FFD60A'},
+        {type: 'pop', text: '150 G', x: 50, y: 70, at: '150', dur: 1.6, color: '#FF3B30'},
       ],
     },
-    // 6. movie burst
-    {kind: 'play', dur: 2.0, clip: {file: C('10-blackout'), start: 0, label: 'Brand blacking out'}},
-    // 7. "to be fair" over moving footage
     {
-      kind: 'vo', from: 34.04, to: 37.57,
-      clip: {file: C('06-cooper-brand'), start: 0, label: 'Cooper straining'},
-      overlays: [{type: 'stamp', text: 'ACCURATE', good: true, at: 'nailed', dur: 1.8}],
+      kind: 'vo', from: 13.3, to: 15.76,
+      clip: {file: C('10-blackout'), start: 0, label: 'Brand blacking out'},
+      overlays: [
+        {type: 'meme', file: A('fighter-jet-9g.jpg'), emoji: '', corner: 'inset', at: 'Fighter', dur: 1.3, sfx: 'pop'},
+        {type: 'pop', text: 'PILOTS BLACK OUT: 9 G', x: 50, y: 22, at: '9', dur: 1.0, color: '#FF3B30', size: 72},
+      ],
     },
     {
-      kind: 'vo', from: 37.57, to: 43.03,
+      kind: 'vo', from: 15.76, to: 20.89,
+      clip: {file: C('07-modules-boom'), start: 0, label: 'Spinning modules'},
+      overlays: [
+        {type: 'meme', file: A('station-shrapnel.jpg'), emoji: '', corner: 'inset', at: 'coming', dur: 1.0, sfx: 'vine_boom'},
+        {type: 'meme', file: M('kid_shocked.webm'), emoji: '', corner: 'bl', scale: 0.62, at: 'All', dur: 1.4, volume: -40},
+      ],
+    },
+    {
+      kind: 'vo', from: 20.89, to: 23.74,
       clip: {file: C('09-thrusters-axis'), start: 0, label: 'Ranger on the hub, spin axis'},
-      overlays: [
-        {type: 'arrow', x1: 8, y1: 50, x2: 92, y2: 50, at: 'center', dur: 2.4, label: 'spin axis', color: '#FFD60A'},
-        {type: 'pop', text: '≈ 4–5 G', x: 50, y: 28, at: 'few', dur: 2.0, color: '#34C759', size: 170},
-      ],
+      overlays: [{type: 'pop', text: 'DEAD CENTER', x: 50, y: 22, at: 'middle', dur: 1.2, color: '#30D158'}],
     },
-    {kind: 'vo', from: 43.03, to: 44.56, clip: {file: C('06-cooper-brand'), start: 3.0, label: 'Brand straining'}},
-    // 8. closer on a freeze
     {
-      kind: 'pause', from: 44.56, to: 51.48,
-      clip: {file: C('11-clamps-lock'), start: 3.4, label: 'Freeze: Ranger clamped in', zoom: 0.07},
+      kind: 'vo', from: 23.74, to: 26.2,
+      clip: {file: C('05-modules-zoom'), start: 0, label: 'Modules spinning, hub centred'},
+      overlays: [{type: 'pop', text: 'ONLY A FEW G', x: 50, y: 22, at: 'few', dur: 1.3, color: '#30D158'}],
+    },
+    {
+      kind: 'vo', from: 26.2, to: 29.33,
+      clip: {file: C('06-cooper-brand'), start: 2.0, label: 'Brand straining'},
       overlays: [
-        {type: 'stamp', text: 'COOPER', good: true, at: 'cooper', dur: 1.6},
-        {type: 'stamp', text: 'SHIP', good: false, at: 'ship', dur: 1.4},
-        {type: 'meme', file: 'ep01/assets/space-pipe-organ.jpg', emoji: '', at: 'organ', dur: 1.2},
-        {type: 'pop', text: 'PLOT ARMOR', x: 50, y: 30, at: 'plot', dur: 1.6, color: '#FFD60A', size: 150},
-        {type: 'sfx', name: 'boom', at: 'armor'},
+        {type: 'pop', text: 'PASS OUT: YES', x: 50, y: 18, at: 'pass', dur: 1.2, color: '#FFD60A', size: 72},
+        {type: 'pop', text: 'DIE: NO', x: 50, y: 32, at: 'kill', dur: 1.2, color: '#30D158', size: 72},
       ],
     },
-    // 9. end on the movie
-    {kind: 'play', dur: 2.0, clip: {file: C('12-survivable'), start: 2.05, label: 'The shredded ring'}},
+    {
+      kind: 'vo', from: 29.33, to: 30.86,
+      clip: {file: C('11-clamps-lock'), start: 0, label: 'Ranger clamped in'},
+      overlays: [{type: 'stamp', text: 'CREW CHECKS OUT', good: true, at: 'checks', dur: 1.0}],
+    },
+    {
+      kind: 'vo', from: 30.86, to: 33.48,
+      clip: {file: C('12-survivable'), start: 2.05, label: 'The ring holding together'},
+      overlays: [{type: 'meme', file: A('space-pipe-organ.jpg'), emoji: '', corner: 'inset', at: 'Hans', dur: 1.4, sfx: 'vine_boom'}],
+    },
+    // punchline
+    {
+      kind: 'play', dur: 2.0, clip: {file: C('01-spin-topdown'), start: 4.0, label: 'Endurance spinning (movie audio)'},
+      overlays: [{type: 'meme', file: M('speed_laugh_chair.webm'), emoji: '', corner: 'bl', scale: 0.85, at: 0, dur: 2.0, volume: -6}],
+    },
   ],
 };

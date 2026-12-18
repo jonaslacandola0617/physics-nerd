@@ -74,7 +74,7 @@ export const ep26: Episode = {
       clip: {file: C('01-jump'), start: 0, label: 'Up to the edge'},
       overlays: [
         {type: 'pop', text: 'HIDDEN RAMP', x: 50, y: 22, at: 'hidden', dur: 1.5, color: '#FFD60A'},
-        {type: 'pop', text: 'GAP ADDED IN POST', x: 50, y: 22, at: 'gap', dur: 1.6, color: '#FFD60A'},
+        {type: 'pop', text: 'GAP ADDED IN POST', x: 50, y: 34, at: 'gap', dur: 1.6, color: '#FFD60A'},
       ],
     },
     {

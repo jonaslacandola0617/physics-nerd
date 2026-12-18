@@ -64,7 +64,7 @@ export const ep22: Episode = {
     {
       kind: 'vo', from: 24.31, to: 27.59,
       clip: {file: C('05-fall'), start: 3.0, label: 'Flat on the roof'},
-      overlays: [{type: 'meme', file: M('speed_laughing.webm'), emoji: '', corner: 'bl', scale: 0.62, at: 'chiropractor', dur: 1.8, volume: -40}],
+      overlays: [{type: 'meme', file: M('speed_laughing.webm'), emoji: '', corner: 'br', scale: 0.62, at: 'chiropractor', dur: 1.8, volume: -40}],
     },
     // punchline
     {

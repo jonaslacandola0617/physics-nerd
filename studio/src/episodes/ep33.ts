@@ -32,7 +32,7 @@ export const ep33: Episode = {
       clip: {file: C('01-panel'), start: 1.0, label: 'Freeze: the door'},
       overlays: [
         {type: 'arrow', x1: 30, y1: 30, x2: 50, y2: 58, at: 'two', dur: 3.5, label: 'ROOM FOR TWO?', color: '#FFD60A'},
-        {type: 'pop', text: 'FLOATING ≠ HOLDING UP', x: 50, y: 82, at: 'floating', dur: 1.0, color: '#FF3B30', size: 72},
+        {type: 'pop', text: 'FLOATING ≠ HOLDING UP', x: 50, y: 70, at: 'floating', dur: 1.0, color: '#FF3B30', size: 72},
       ],
     },
     {
