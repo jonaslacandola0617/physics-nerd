@@ -54,10 +54,7 @@ call :video laughing_dog    "https://www.youtube.com/watch?v=JiNh-go3YCs"
 REM ---- Scene Mechanics style reactions (added 2026-12-18). Found by YouTube search, so no URLs needed.
 REM      Each takes the top result under 2 minutes. If one is wrong, tell Claude and it will change the search words.
 call :search speed_shocked      "ishowspeed shocked green screen"
-call :search speed_screaming    "ishowspeed screaming green screen"
-call :search speed_thinking     "ishowspeed thinking hand on chin green screen"
 call :search speed_laughing     "ishowspeed laughing green screen"
-call :search speed_what         "ishowspeed what green screen"
 call :search kai_shocked        "kai cenat shocked green screen"
 call :search kai_laughing       "kai cenat laughing green screen"
 call :search streamer_covermouth "streamer covers mouth shocked green screen"
@@ -68,7 +65,6 @@ call :search scott_please_no    "michael scott no god please no green screen"
 call :search tom_pancake        "tom and jerry flattened pancake meme"
 call :search hart_who           "kevin hart who meme green screen"
 call :search rock_eyebrow       "the rock eyebrow raise green screen"
-call :search shaq_explain       "shaq explain meme green screen"
 call :search mrbean_stare       "mr bean staring meme green screen"
 call :search cena_cant_see      "john cena you can't see me green screen"
 call :search family_vin         "vin diesel family meme"
@@ -77,6 +73,14 @@ call :search speed_funeral      "coffin dance meme green screen"
 call :search bruh_reaction      "bruh sound effect green screen reaction"
 call :search hmm_think          "black guy thinking meme green screen"
 call :search wow_owen           "owen wilson wow green screen"
+REM Second round (2026-12-18): the first searches for these found the wrong clip or a duplicate.
+call :search kai_cenat_shocked2  "kai cenat shocked face green screen template"
+call :search kai_cenat_laugh2    "kai cenat laughing hard green screen template"
+call :search speed_scream2       "ishowspeed screaming loud green screen template"
+call :search speed_bark2         "ishowspeed barking green screen"
+call :search shaq_shimmy2        "shaq shimmy meme green screen"
+call :search drake_hotline2      "drake hotline bling yes no meme template video"
+call :search speed_wait_what2    "ishowspeed wait what reaction green screen"
 
 echo.
 if defined MISSING (
