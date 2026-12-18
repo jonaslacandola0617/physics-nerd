@@ -1,64 +1,96 @@
 import {Episode} from '../template/types';
 import words from './ep18.words.json';
 
-// EP18 — Inception (2010): the van falling off the bridge. Script: episodes/physics_nerd_scripts_ep16_to_ep25.md.
-// Voice: Google Vids take, breath-trimmed + roomified. from/to = seconds in that take.
-// Clips: episodes/18-inception-van/cut_clips.py (all from the 2:03-2:17 trim: the slow-motion fall is intercut there with
-// the weightless dreamers, the splash, and the crew waking underwater).
+// EP18 — Inception (2010): the van falling off the bridge. Script: episodes/vo_dar/S3_lines.md.
+// Voice: Dar (ElevenLabs), volume-only; words snapped (tools/snap_words.py). Built like the approved EP16 v2.
+// Clips: episodes/18-inception-van/cut_clips.py (the slow-motion fall intercut with the weightless dreamers,
+// the splash, and the crew waking underwater).
 
 const C = (name: string) => `ep18/clips/${name}.mp4`;
+const M = (name: string) => `memes/${name}`;
+const A = (name: string) => `ep18/assets/${name}`;
 
 export const ep18: Episode = {
   id: 'ep18',
   title: ['Physics Nerd reacts to', 'Inception'],
   voiceover: 'ep18/vo.wav',
   words,
-  captionFixes: {freefall: 'free fall', 'freefall,': 'free fall,'},
+  voBedDb: -18,
+  emphasis: {yellow: ['weightlessness', 'asleep', 'belly'], red: ['crash', 'ambulance']},
   beats: [
     {kind: 'play', dur: 2.5, clip: {file: C('01-hang'), start: 0, label: 'The van drops past the bridge'}},
     {
-      kind: 'pause', from: 0.0, to: 7.59,
-      clip: {file: C('01-hang'), start: 0.1, label: 'Freeze: van over the river', zoom: 0.1},
+      kind: 'vo', from: 0, to: 3.83,
+      clip: {file: C('02-zerog'), start: 0, label: 'The dreamers asleep in the van'},
+      overlays: [{type: 'meme', file: M('okay_guy.webm'), emoji: '', corner: 'br', scale: 0.62, at: 'Nolan', dur: 2.0, volume: -40}],
+    },
+    {
+      kind: 'vo', from: 3.83, to: 7.3,
+      clip: {file: C('01-hang'), start: 0, rate: 0.7, label: 'The van falls, slow-mo'},
+      overlays: [{type: 'pop', text: 'FREE FALL', x: 50, y: 22, at: 'falls', dur: 1.8, color: '#FFD60A'}],
+    },
+    {
+      kind: 'vo', from: 7.3, to: 11.91,
+      clip: {file: C('02-zerog'), start: 4.0, label: 'Ariadne floats'},
       overlays: [
-        {type: 'stamp', text: 'ZERO-G: CORRECT', good: true, at: 'gravity', dur: 1.4},
-        {type: 'meme', file: 'ep18/assets/nap.jpg', emoji: '', at: 'feels', dur: 1.2},
+        {type: 'pop', text: '0 G', x: 50, y: 22, at: 'weightlessness', dur: 1.4, color: '#FFD60A'},
+        {type: 'meme', file: M('flight_woah.webm'), emoji: '', corner: 'br', scale: 0.7, at: 'hotel', dur: 1.8, volume: -40},
+        {type: 'stamp', text: '10/10', good: true, at: '10', dur: 1.2},
       ],
     },
     {
-      kind: 'vo', from: 7.59, to: 18.23,
-      clip: {file: C('02-zerog'), start: 0, label: 'The dreamers go weightless'},
-      overlays: [{type: 'pop', text: 'FREE FALL = WEIGHTLESS', x: 50, y: 24, at: 'free', dur: 2.6, color: '#34C759', size: 95}],
+      kind: 'vo', from: 11.91, to: 14.94,
+      clip: {file: C('04-fall'), start: 0, label: 'Inside the van, then the splash'},
+      overlays: [{type: 'meme', file: M('kid_shocked.webm'), emoji: '', corner: 'bl', scale: 0.62, at: 'hits', dur: 1.4, volume: -40}],
     },
+    {kind: 'play', dur: 2.2, clip: {file: C('03-impact'), start: 0.6, label: 'Splash (movie audio)'}},
     {
-      kind: 'vo', from: 18.23, to: 24.67,
-      clip: {file: C('04-fall'), start: 0, label: 'Tumbling down inside the van'},
-    },
-    {
-      kind: 'pause', from: 24.67, to: 30.51,
-      clip: {file: C('03-impact'), start: 0.6, label: 'Freeze: just before the river', zoom: 0.07},
+      kind: 'vo', from: 14.94, to: 19.0,
+      clip: {file: C('03-impact'), start: 1.2, label: 'The van hits the river'},
       overlays: [
-        {type: 'pop', text: '~55 FT DROP → ~40 MPH IMPACT', x: 50, y: 24, at: 'speed', dur: 2.8, color: '#FF3B30', size: 85},
-        {type: 'pop', text: '= A 40 MPH CAR CRASH', x: 50, y: 78, at: 'hits', dur: 2.2, color: '#FFD60A', size: 95},
+        {type: 'pop', text: '55 FT DROP', x: 50, y: 22, at: '55', dur: 1.6, color: '#FFD60A'},
+        {type: 'pop', text: '40 MPH', x: 50, y: 22, at: '40', dur: 1.4, color: '#FF3B30'},
       ],
     },
     {
-      kind: 'pause', from: 30.51, to: 37.26,
-      clip: {file: C('03-impact'), start: 2.6, label: 'Freeze: the splash', zoom: 0.06},
+      kind: 'vo', from: 19.0, to: 23.36,
+      clip: {file: C('04-fall'), start: 3.0, label: 'Water bursts through the windows'},
       overlays: [
-        {type: 'meme', file: 'ep18/assets/belly-flop.jpg', emoji: '', at: 'belly', dur: 1.4},
-        {type: 'pop', text: '3-TON METAL BOX · NO AIRBAGS', x: 50, y: 24, at: 'metal', dur: 2.6, color: '#FF3B30', size: 85},
+        {type: 'pop', text: 'WATER = CONCRETE', x: 50, y: 22, at: 'water', dur: 1.8, color: '#FF3B30'},
+        {type: 'meme', file: M('guy_hands_on_head.webm'), emoji: '', corner: 'br', scale: 0.8, at: 'crash', dur: 1.6, volume: -40},
       ],
     },
-    {kind: 'play', dur: 2.4, clip: {file: C('03-impact'), start: 1.0, label: 'Splash'}},
     {
-      kind: 'pause', from: 37.26, to: 46.61,
-      clip: {file: C('05-wake'), start: 2.8, label: 'Freeze: Cobb unbuckling underwater', zoom: 0.07},
+      kind: 'vo', from: 23.36, to: 28.0,
+      clip: {file: C('05-wake'), start: 0, label: 'Underwater, still asleep'},
       overlays: [
-        {type: 'pop', text: 'UNCONSCIOUS = ZERO BRACING', x: 50, y: 24, at: 'unconscious', dur: 2.6, color: '#FFD60A', size: 90},
-        {type: 'meme', file: 'ep18/assets/ambulance.jpg', emoji: '', at: 'squad', dur: 1.3},
-        {type: 'sfx', name: 'boom', at: 'ambulance'},
+        {type: 'meme', file: A('nap.jpg'), emoji: '', corner: 'inset', at: 'asleep', dur: 1.0},
+        {type: 'pop', text: 'NO BRACING', x: 50, y: 22, at: 'bracing', dur: 1.0, color: '#FF3B30'},
+        {type: 'pop', text: 'NO AIRBAGS', x: 50, y: 22, at: 'airbags', dur: 1.2, color: '#FF3B30'},
       ],
     },
-    {kind: 'play', dur: 2.2, clip: {file: C('05-wake'), start: 0, label: 'Waking up underwater'}},
+    {
+      kind: 'vo', from: 28.0, to: 32.11,
+      clip: {file: C('04-fall'), start: 3.5, rate: 0.95, label: 'The splash again'},
+      overlays: [
+        {type: 'meme', file: A('belly-flop.jpg'), emoji: '', corner: 'inset', at: 'belly', dur: 1.3, sfx: 'vine_boom'},
+        {type: 'pop', text: '3-TON METAL BOX', x: 50, y: 22, at: 'three', dur: 1.5, color: '#FFD60A'},
+      ],
+    },
+    {
+      kind: 'vo', from: 32.11, to: 33.91,
+      clip: {file: C('05-wake'), start: 1.6, label: 'Arthur reaches over'},
+      overlays: [{type: 'meme', file: M('cena_are_you_sure.webm'), emoji: '', corner: 'br', scale: 0.8, at: 'kick', dur: 1.8, volume: -40}],
+    },
+    {
+      kind: 'vo', from: 33.91, to: 35.81,
+      clip: {file: C('03-impact'), start: 3.5, label: 'Spray over the river'},
+      overlays: [{type: 'meme', file: A('ambulance.jpg'), emoji: '', corner: 'inset', at: 'ambulance', dur: 0.9, sfx: 'pop'}],
+    },
+    // punchline
+    {
+      kind: 'play', dur: 2.0, clip: {file: C('05-wake'), start: 2.6, label: 'Cobb still asleep'},
+      overlays: [{type: 'meme', file: M('speed_cover_mouth.mp4'), emoji: '', corner: 'full', at: 0, dur: 2.0, start: 0.5, volume: -8}],
+    },
   ],
 };

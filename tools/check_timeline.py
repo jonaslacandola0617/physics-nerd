@@ -9,7 +9,7 @@
 - Freezes: writes public/<ep>/freeze/<clip>@<start>.jpg for every pause beat. The template shows that still
   instead of pausing a live video, which is what made Chrome paint the tiled glitch frame.
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -78,7 +78,18 @@ def main(ep_id):
                 if need > have + 0.02:
                     problems += 1
                     print(f'CLIP   beat {i} ({c["label"]}) needs {need:.2f}s of {os.path.basename(path)} but it is {have:.2f}s')
+        bw = [w for w in ep['words'] if b['kind'] in ('vo', 'pause') and b['from'] - 0.05 <= w['s'] < b['to']]
+        norm = lambda t: re.sub(r"[^a-z0-9']", '', t.lower())
         for o in b.get('overlays', []):
+            if o.get('file') and not os.path.exists(os.path.join(PUB, o['file'])):
+                problems += 1
+                print(f'FILE   beat {i}: {o["file"]} does not exist')
+            if isinstance(o.get('at'), str):
+                word, _, nth = o['at'].partition('#')
+                hits = [w for w in bw if norm(w['w']).startswith(norm(word))]
+                if len(hits) < (int(nth) if nth else 1):
+                    problems += 1
+                    print(f'WORD   beat {i} ({c["label"]}): "{o["at"]}" is not spoken in this beat')
             if o['type'] == 'meme' and o.get('file', '').endswith(('.mp4', '.webm')):
                 have = dur(os.path.join(PUB, o['file'])) - o.get('start', 0)
                 if o.get('dur', 1.5) > have + 0.02:
