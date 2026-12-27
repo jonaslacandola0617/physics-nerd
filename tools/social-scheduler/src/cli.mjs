@@ -38,6 +38,7 @@ function problems(schedule) {
     const tag = `Episode ${e.ep}`;
     for (const p of ['facebook', 'instagram']) {
       const x = e[p];
+      if (!x && p === 'instagram') continue; // Facebook-only episode
       if (!x.caption) out.push(`${tag}: no ${p} caption.`);
       else if (x.caption.length > 2200) out.push(`${tag}: ${p} caption over 2,200 characters (${x.caption.length}).`);
       if ((x.caption.match(/#/g) || []).length > 30) out.push(`${tag}: ${p} caption has more than 30 hashtags.`);
@@ -83,7 +84,7 @@ function plan() {
     const ymd = day.toISOString().slice(0, 10);
     const at = `${ymd}T${time}:00${schedule.defaults.utcOffset}`;
     e.facebook.publishAt = at;
-    e.instagram.publishAt = at;
+    if (e.instagram) e.instagram.publishAt = at;
     console.log(`${ymd} ${names[day.getUTCDay()]}  ${time}  Episode ${String(n).padStart(2)}  ${e.film}`);
     day = new Date(day.getTime() + DAY);
   }
@@ -181,11 +182,11 @@ async function instagram() {
   const today = todayPH();
   let todo;
   if (flags.ep) {
-    todo = sched.episodes.filter((e) => String(e.ep) === String(flags.ep));
+    todo = sched.episodes.filter((e) => e.instagram && String(e.ep) === String(flags.ep));
   } else {
     // Due = its date (Philippine time) is today or earlier, and it hasn't been posted.
     todo = sched.episodes
-      .filter((e) => e.instagram.publishAt && phDate(e.instagram.publishAt) <= today)
+      .filter((e) => e.instagram?.publishAt && phDate(e.instagram.publishAt) <= today)
       .filter((e) => !['posted', 'check'].includes(state[e.ep]?.instagram?.status))
       .sort((a, b) => Date.parse(a.instagram.publishAt) - Date.parse(b.instagram.publishAt));
     // One Reel per run unless told otherwise, so a missed day doesn't dump several at once.
@@ -222,16 +223,15 @@ async function instagram() {
 try {
   if (cmd === 'login') {
     const { openChrome, PROFILE_DIR } = await import('./chrome.mjs');
-    await openChrome(['https://business.facebook.com/latest/home', 'https://www.instagram.com/']);
+    await openChrome(['https://business.facebook.com/latest/home']);
     console.log(`Chrome is open with the Physics Nerd profile (${PROFILE_DIR}).`);
-    console.log('Tab 1: sign in to Facebook with the account that manages the Physics Nerd Page, and open the Page in Business Suite.');
-    console.log('Tab 2: sign in to the Physics Nerd Instagram account. Tick "Save login info" if asked.');
-    console.log('Set both to English (the tool reads the English labels). Then close Chrome. You only need to do this once.');
+    console.log('Sign in to Facebook with the account that manages the Physics Nerd Page, and open the Page in Business Suite.');
+    console.log('Set Facebook to English (the tool reads the English labels). Then close Chrome. You only need to do this once.');
   } else if (cmd === 'plan') plan();
   else if (cmd === 'download') {
     const s = loadSchedule();
     const st = loadState();
-    await download(flags.all ? s.episodes : s.episodes.filter((e) => !['posted', 'check'].includes(st[e.ep]?.instagram?.status) || st[e.ep]?.facebook?.status !== 'scheduled'));
+    await download(flags.all ? s.episodes : s.episodes.filter((e) => (e.instagram && !['posted', 'check'].includes(st[e.ep]?.instagram?.status)) || st[e.ep]?.facebook?.status !== 'scheduled'));
   }
   else if (cmd === 'check') {
     const { out, warn } = problems(loadSchedule());

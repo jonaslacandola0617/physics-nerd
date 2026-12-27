@@ -26,6 +26,7 @@ context.on('console', (m) => {
 });
 
 const ep = structuredClone(loadSchedule().episodes[0]);
+ep.instagram ??= { caption: ep.facebook.caption };
 ep.facebook.publishAt = '2026-11-25T19:00:00+08:00';
 const flat = (x) => String(x).replace(/\s+/g, '');
 

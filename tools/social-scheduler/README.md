@@ -15,7 +15,7 @@ You don't need to copy the videos: the tool **downloads them by itself** (about 
 
 ## First time
 
-1. Double-click **`0-SETUP.bat`**. It installs the tool, downloads the 20 videos (about 700 MB in total, so give it a few minutes) and checks the schedule. If the download is interrupted, run it again: it carries on where it stopped.
+1. Double-click **`0-SETUP.bat`**. It installs the tool, downloads the 22 videos (about 750 MB in total, so give it a few minutes) and checks the schedule. If the download is interrupted, run it again: it carries on where it stopped.
 2. Double-click **`1-LOGIN.bat`**. Chrome opens with two tabs:
    - **Tab 1 (Business Suite):** sign in to Facebook with the account that manages the Physics Nerd Page. If you manage more than one Page, switch to Physics Nerd at the top left.
    - **Tab 2 (Instagram):** sign in to the Physics Nerd Instagram account and tick "Save login info".
@@ -23,7 +23,7 @@ You don't need to copy the videos: the tool **downloads them by itself** (about 
 
 ## The schedule
 
-One Reel at **6:00 am Philippine time** every **Monday, Wednesday and Friday**: EP16 to EP35 in number order, from **Wednesday 30 December 2026** to **Friday 12 February 2027**. It's the same day on Facebook and Instagram. EP01–15 are finished and were taken out, so a fresh copy of this tool can't post them again (their old schedule is in `schedule_ep01-15_done.json`, which the tool doesn't read). You can edit any caption in `schedule.json` with Notepad.
+One Reel on Facebook at **6:00 am Philippine time** every **Monday, Wednesday and Friday**, from **Wednesday 30 December 2026** to **Wednesday 17 February 2027**: EP14 and EP05 first (they were missed on Facebook), then EP16 to EP35. The other EP01–15 are finished and were taken out, so they can't be posted again. **Instagram is off** (no longer used); the Instagram parts below only matter if you turn it back on. You can edit any caption in `schedule.json` with Notepad.
 
 To change it, open a Command Prompt in this folder and run, for example:
 
