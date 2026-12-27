@@ -15,7 +15,7 @@ You don't need to copy the videos: the tool **downloads them by itself** (about 
 
 ## First time
 
-1. Double-click **`0-SETUP.bat`**. It installs the tool, downloads the 35 videos (about 1.3 GB in total, so give it a few minutes) and checks the schedule. If the download is interrupted, run it again: it carries on where it stopped.
+1. Double-click **`0-SETUP.bat`**. It installs the tool, downloads the 20 videos (about 700 MB in total, so give it a few minutes) and checks the schedule. If the download is interrupted, run it again: it carries on where it stopped.
 2. Double-click **`1-LOGIN.bat`**. Chrome opens with two tabs:
    - **Tab 1 (Business Suite):** sign in to Facebook with the account that manages the Physics Nerd Page. If you manage more than one Page, switch to Physics Nerd at the top left.
    - **Tab 2 (Instagram):** sign in to the Physics Nerd Instagram account and tick "Save login info".
@@ -23,7 +23,7 @@ You don't need to copy the videos: the tool **downloads them by itself** (about 
 
 ## The schedule
 
-One Reel at **6:00 am Philippine time** every **Monday, Wednesday and Friday**, in the order from the Google Doc (EP01, 06, 02, 03, 11, 10, 07, 04, 09, 13, 08, 12, 14, 05, 15), from **Wednesday 25 November** to **Monday 28 December 2026**. It's the same day on Facebook and Instagram. EP16–35 follow in number order, from **Wednesday 30 December 2026** to **Friday 12 February 2027**. The EP01–15 captions are the Facebook posts from the Google Doc "Physics Nerd – Posts EP01–EP15"; the EP16–35 ones match `brand/posts_ep16-35.html`. The Instagram ones have extra tags like `#reels`. You can edit any caption in `schedule.json` with Notepad.
+One Reel at **6:00 am Philippine time** every **Monday, Wednesday and Friday**: EP16 to EP35 in number order, from **Wednesday 30 December 2026** to **Friday 12 February 2027**. It's the same day on Facebook and Instagram. EP01–15 are finished and were taken out, so a fresh copy of this tool can't post them again (their old schedule is in `schedule_ep01-15_done.json`, which the tool doesn't read). You can edit any caption in `schedule.json` with Notepad.
 
 To change it, open a Command Prompt in this folder and run, for example:
 

@@ -25,7 +25,7 @@ context.on('console', (m) => {
   else if (x.startsWith('IG:')) ig = JSON.parse(x.slice(3));
 });
 
-const ep = structuredClone(loadSchedule().episodes.find((e) => e.ep === 1));
+const ep = structuredClone(loadSchedule().episodes[0]);
 ep.facebook.publishAt = '2026-11-25T19:00:00+08:00';
 const flat = (x) => String(x).replace(/\s+/g, '');
 
