@@ -8,6 +8,14 @@ Start every new session with: **"Read PROJECT_STATUS.md and continue."**
 
 Physics Nerd is the user's YouTube Shorts channel. Each episode is a short (≈50–68 s) **reaction** to an iconic movie scene with a quick physics breakdown, narrated by an AI voice. It's a reaction, not an explainer. No fake engineer/expert persona, no on-screen source citations. The user is budget-conscious: keep replies short.
 
+## 2026-12-27: POST THE ORIGINAL VIDEOS (user decision, read before replacing any render)
+The user wants to keep and post the November videos, **not** the Dar rebuilds. The full original set of EP01-35 is at commit
+`f1cc1f1fb06f524a4117e50916c460703b9fff33` under `renders/` (EP01-15 Google Vids voice, EP16-35 AI Studio Fenrir). On `main`,
+`renders/ep16.mp4` is the later Dar version; the other 34 are still the originals. The social tool downloads from that commit, so
+never rewrite history past it. EP16-35 post copy: `brand/posts_ep16-35.html`; schedule: 30 Dec 2026 to 12 Feb 2027, Mon/Wed/Fri 6:00 am PHT.
+The Dar timelines, voices and Windows render kit stay in the repo; `2_RENDER_ALL.bat` makes the Dar versions, so don't post its output.
+Known cosmetic flaw in the originals: a label touches a two-line caption for a moment in EP19 (~0:50) and EP29 (~0:22).
+
 ## Where things stand
 - **EP01–EP15: all rendered** (`renders/epNN.mp4`), mastered to −14 LUFS, on `main`. Delivered to the user as two zips (EP01–08, EP09–15). Posts for YT/TikTok/FB are in `brand/posts_ep01-15.html` and in the Google Doc "Physics Nerd – Posts EP01–EP15" (in the user's Physics Nerd Drive folder).
 - **EP16–EP25 (Season 3 doc): scripts ✅ passed final review** → `episodes/physics_nerd_scripts_ep16_to_ep25.md` (source Google Doc link at the top). Review notes and **footage trim windows** in `episodes/SCRIPTS_S4_REVIEW.md`. **Next:** the user records the 10 voices in Google Vids and trims the 10 movies (send them a .bat like `tools/windows/trim_movies_clean.bat` once they give the exact movie file names).
