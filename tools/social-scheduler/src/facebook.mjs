@@ -83,7 +83,19 @@ async function setDate(page, t) {
   throw new Error(`the date field shows "${await el.inputValue()}"`);
 }
 
-async function setTime(page, t) {
+/**
+ * What an hour / minute / AM-PM box shows. Facebook keeps it in different places
+ * (text, value, or the accessibility attributes), so look in all of them.
+ * Empty = can't be read. An hour of "0" means the same: a 12-hour clock has no 0.
+ */
+async function readSpin(el, what) {
+  const all = await el.evaluate((n) => [
+    n.getAttribute('aria-valuetext'), n.value, n.innerText, n.getAttribute('aria-valuenow'),
+  ].map((v) => String(v ?? '').trim())).catch(() => []);
+  return all.filter((v) => (what === 'AM/PM' ? /^[ap]\.?m/i.test(v) : /^\d{1,2}$/.test(v) && !(what === 'hour' && Number(v) === 0)));
+}
+
+export async function setTime(page, t) {
   const h12 = String(((t.date.getHours() + 11) % 12) + 1);
   const ampm = t.date.getHours() < 12 ? 'AM' : 'PM';
   // Style 1: separate hour / minute / AM-PM boxes.
@@ -91,13 +103,33 @@ async function setTime(page, t) {
   if (await hour.count()) {
     const minute = page.getByRole('spinbutton', { name: /minute/i }).filter({ visible: true }).first();
     const mer = page.getByRole('spinbutton', { name: /meridiem|am\/pm|am|pm/i }).filter({ visible: true }).first();
-    await hour.click(); await page.keyboard.type(h12.padStart(2, '0'));
-    await minute.click(); await page.keyboard.type(t.mm);
-    if (await mer.count()) { await mer.click(); await page.keyboard.type(ampm[0]); }
-    await page.waitForTimeout(400);
-    const got = `${Number(await hour.textContent().catch(() => '') || await hour.inputValue().catch(() => ''))}`;
-    if (got && got !== h12) throw new Error(`the hour shows ${got}`);
-    return;
+    const want = [
+      [hour, h12.padStart(2, '0'), (v) => [Number(h12), t.date.getHours()].includes(Number(v)), 'hour'],
+      [minute, t.mm, (v) => Number(v) === Number(t.mm), 'minutes'],
+      [mer, ampm[0], (v) => v.toUpperCase().startsWith(ampm[0]), 'AM/PM'],
+    ];
+    for (let attempt = 1; ; attempt++) {
+      for (const [el, keys] of want) {
+        if (!(await el.count())) continue;
+        await el.click();
+        await page.keyboard.type(keys, { delay: 60 });
+        await page.waitForTimeout(200);
+      }
+      await page.waitForTimeout(800);
+      let wrong = '';
+      let unread = false;
+      for (const [el, , ok, what] of want) {
+        if (!(await el.count())) continue;
+        const shown = await readSpin(el, what);
+        if (!shown.length) unread = true;
+        else if (!shown.some(ok)) wrong = `the ${what} shows ${shown[0]}`;
+      }
+      if (!wrong) {
+        if (unread) console.log('     (typed the time; Facebook does not let the tool read it back)');
+        return;
+      }
+      if (attempt === 3) throw new Error(wrong);
+    }
   }
   // Style 2: one time box such as "8:00 PM".
   const el = page.getByRole('textbox', { name: /time/i }).filter({ visible: true }).first();
