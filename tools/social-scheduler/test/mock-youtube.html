@@ -1,0 +1,24 @@
+<!doctype html><html><body><!-- Fake YouTube Studio upload window. -->
+<ytcp-uploads-dialog>
+<input type="file" id="f" style="display:none">
+<div id="p1" hidden><div id="title-textarea"><div id="textbox" contenteditable="true" style="border:1px solid"></div></div>
+<div id="description-textarea"><div id="textbox" contenteditable="true" style="border:1px solid;white-space:pre-wrap;min-height:40px"></div></div>
+<div role="radio" name="VIDEO_MADE_FOR_KIDS_MFK" aria-checked="false">Yes, it's made for kids</div>
+<div role="radio" name="VIDEO_MADE_FOR_KIDS_NOT_MFK" aria-checked="false">No, it's not made for kids</div></div>
+<div id="p4" hidden><div role="button" id="second-container-expand-button">Schedule</div>
+<div id="when" hidden><div role="button" id="datepicker-trigger">Dec 29, 2026</div><div id="time-of-day-container"><input id="tm" value="12:00 AM"></div></div></div>
+<ytcp-video-upload-progress id="pr"></ytcp-video-upload-progress>
+<button id="next-button" hidden>Next</button><button id="done-button" hidden>Save</button>
+</ytcp-uploads-dialog>
+<ytcp-date-picker id="dp" hidden><input id="di"></ytcp-date-picker>
+<script>
+const $=(s)=>document.querySelector(s),T=$('#title-textarea #textbox'),D=$('#description-textarea #textbox');let page=0;
+$('#f').onchange=()=>{page=1;$('#p1').hidden=false;$('#next-button').hidden=false;$('#pr').textContent='Uploading 40%';setTimeout(()=>T.textContent='fake',800);setTimeout(()=>$('#pr').textContent='Checks complete. No issues found.',9000)};
+const K=$('[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]');K.onclick=()=>K.setAttribute('aria-checked','true');
+$('#next-button').onclick=()=>{page++;$('#p1').hidden=true;if(page===4){$('#p4').hidden=false;$('#next-button').hidden=true;$('#done-button').hidden=false}};
+$('#second-container-expand-button').onclick=()=>{$('#when').hidden=false;if(!/[?&]stuck/.test(location.search))$('#done-button').textContent='Schedule'};
+$('#datepicker-trigger').onclick=()=>$('#dp').hidden=false;
+$('#di').onkeydown=(e)=>{if(e.key==='Enter'){$('#datepicker-trigger').textContent=$('#di').value;$('#dp').hidden=true}};
+$('#done-button').onclick=()=>{const b=$('#done-button');if(b.textContent!=='Schedule'){console.log('YT:PUBLISHED-NOW');return}
+console.log('YT:'+JSON.stringify({title:T.innerText,desc:D.innerText,kids:K.getAttribute('aria-checked'),d:$('#datepicker-trigger').textContent,t:$('#tm').value,up:$('#pr').textContent}));b.hidden=true};
+</script></body></html>

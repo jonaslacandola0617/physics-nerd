@@ -11,6 +11,7 @@
     "download": "node src/cli.mjs download",
     "check": "node src/cli.mjs check",
     "facebook": "node src/cli.mjs facebook",
+    "youtube": "node src/cli.mjs youtube",
     "instagram": "node src/cli.mjs instagram",
     "status": "node src/cli.mjs status",
     "test": "node src/selftest.mjs"

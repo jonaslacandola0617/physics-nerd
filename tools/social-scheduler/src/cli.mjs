@@ -5,6 +5,7 @@
 //   check                          check the schedule and the videos folder
 //   facebook [--days 60] [--max-days 28] [--ep N] [--auto]
 //                                  schedule the Facebook Reels in Business Suite (they post themselves later)
+//   youtube [--days 60] [--ep N]  schedule the Shorts in YouTube Studio (they publish themselves later)
 //   instagram [--auto] [--ep N] [--all-due]
 //                                  post the Instagram Reel that is due today (Instagram's website can't schedule)
 //   download [--all]               download the videos (the tool also does this by itself when one is missing)
@@ -36,6 +37,13 @@ function problems(schedule) {
   const warn = [];
   for (const e of schedule.episodes) {
     const tag = `Episode ${e.ep}`;
+    if (e.youtube) {
+      const y = e.youtube;
+      if (!y.title || y.title.length > 100) out.push(`${tag}: the YouTube title must be 1 to 100 characters.`);
+      if (!y.description || Buffer.byteLength(y.description) > 5000) out.push(`${tag}: the YouTube description is empty or too long.`);
+      if (/[<>]/.test(`${y.title}${y.description}`)) out.push(`${tag}: YouTube does not allow < or > in the text.`);
+      if (!y.publishAt || Number.isNaN(Date.parse(y.publishAt))) out.push(`${tag}: the YouTube date is not valid.`);
+    }
     for (const p of ['facebook', 'instagram']) {
       const x = e[p];
       if (!x && p === 'instagram') continue; // Facebook-only episode
@@ -73,7 +81,7 @@ function plan() {
   if (!on.length || on.some((d) => !names.includes(d))) throw new Error('Give the posting days like --on mon,wed,fri');
   const state = loadState();
   const byEp = new Map(schedule.episodes.map((e) => [e.ep, e]));
-  const done = (e) => state[e.ep]?.facebook?.status === 'scheduled' || ['posted', 'check'].includes(state[e.ep]?.instagram?.status);
+  const done = (e) => state[e.ep]?.facebook?.status === 'scheduled' || state[e.ep]?.youtube?.status === 'scheduled' || ['posted', 'check'].includes(state[e.ep]?.instagram?.status);
   const order = parseOrder(flags.order || schedule.defaults.order, schedule.episodes.map((e) => e.ep)).filter((n) => byEp.has(n));
   let day = new Date(`${start}T00:00:00Z`);
   const nextPostingDay = () => { while (!on.includes(names[day.getUTCDay()])) day = new Date(day.getTime() + DAY); };
@@ -85,6 +93,7 @@ function plan() {
     const at = `${ymd}T${time}:00${schedule.defaults.utcOffset}`;
     e.facebook.publishAt = at;
     if (e.instagram) e.instagram.publishAt = at;
+    if (e.youtube) e.youtube.publishAt = at;
     console.log(`${ymd} ${names[day.getUTCDay()]}  ${time}  Episode ${String(n).padStart(2)}  ${e.film}`);
     day = new Date(day.getTime() + DAY);
   }
@@ -101,11 +110,11 @@ function status() {
   const schedule = loadSchedule();
   const state = loadState();
   const rows = [...schedule.episodes].sort((a, b) => Date.parse(a.facebook.publishAt || 0) - Date.parse(b.facebook.publishAt || 0));
-  console.log('Date (PH)   Ep  Video  Facebook    Instagram   Film');
+  console.log('Date (PH)   Ep  Video  Facebook    YouTube     Film');
   for (const e of rows) {
     const d = e.facebook.publishAt ? phDate(e.facebook.publishAt) : '—'.padEnd(10);
     const v = fs.existsSync(videoPath(e)) ? 'yes' : 'NO';
-    console.log(`${d}  ${String(e.ep).padStart(2)}  ${v.padEnd(5)}  ${(state[e.ep]?.facebook?.status || '-').padEnd(10)}  ${(state[e.ep]?.instagram?.status || '-').padEnd(10)}  ${e.film}`);
+    console.log(`${d}  ${String(e.ep).padStart(2)}  ${v.padEnd(5)}  ${(state[e.ep]?.facebook?.status || '-').padEnd(10)}  ${(e.youtube ? state[e.ep]?.youtube?.status || '-' : 'already up').padEnd(10)}  ${e.film}`);
   }
 }
 
@@ -132,7 +141,9 @@ async function download(eps) {
 }
 
 // ---------- facebook ----------
-async function facebook() {
+async function scheduleAll(platform) {
+  const name = platform === 'youtube' ? 'YouTube' : 'Facebook';
+  const maxDays = platform === 'youtube' ? 365 : MAX_DAYS; // Business Suite only allows about 4 weeks
   const sched = loadSchedule();
   const { out } = problems(sched);
   if (out.length) { console.log(out.join('\n')); throw new Error('Fix the schedule first (npm run check).'); }
@@ -140,39 +151,44 @@ async function facebook() {
   const state = loadState();
   const now = Date.now();
   const todo = sched.episodes
+    .filter((e) => e[platform])
     .filter((e) => !flags.ep || String(e.ep) === String(flags.ep))
-    .filter((e) => e.facebook.publishAt && Date.parse(e.facebook.publishAt) > now && Date.parse(e.facebook.publishAt) <= now + days * DAY)
-    .filter((e) => state[e.ep]?.facebook?.status !== 'scheduled')
-    .sort((a, b) => Date.parse(a.facebook.publishAt) - Date.parse(b.facebook.publishAt));
-  if (!todo.length) { console.log(`Nothing left to schedule on Facebook in the next ${days} days.`); return; }
-  console.log(`To schedule on Facebook (next ${days} days):`);
-  for (const e of todo) console.log(`  ${phDate(e.facebook.publishAt)}  Episode ${e.ep}  ${e.film}`);
+    .filter((e) => e[platform].publishAt && Date.parse(e[platform].publishAt) > now && Date.parse(e[platform].publishAt) <= now + days * DAY)
+    .filter((e) => state[e.ep]?.[platform]?.status !== 'scheduled')
+    .sort((a, b) => Date.parse(a[platform].publishAt) - Date.parse(b[platform].publishAt));
+  if (!todo.length) { console.log(`Nothing left to schedule on ${name} in the next ${days} days.`); return; }
+  console.log(`To schedule on ${name} (next ${days} days):`);
+  for (const e of todo) console.log(`  ${phDate(e[platform].publishAt)}  Episode ${e.ep}  ${e.film}`);
 
-  await download(todo.filter((e) => Date.parse(e.facebook.publishAt) <= Date.now() + MAX_DAYS * DAY));
+  await download(todo.filter((e) => Date.parse(e[platform].publishAt) <= Date.now() + maxDays * DAY));
   const { openChrome } = await import('./chrome.mjs');
-  const { scheduleFacebook } = await import('./facebook.mjs');
+  const post = platform === 'youtube'
+    ? (await import('./youtube.mjs')).scheduleYoutube
+    : (await import('./facebook.mjs')).scheduleFacebook;
   const { context } = await openChrome();
   let failsInARow = 0;
   for (const e of todo) {
-    const at = Date.parse(e.facebook.publishAt);
-    if (at > Date.now() + MAX_DAYS * DAY) { console.log(`\nEpisode ${e.ep}: more than ${MAX_DAYS} days ahead; run again closer to the date.`); continue; }
+    const at = Date.parse(e[platform].publishAt);
+    if (at > Date.now() + maxDays * DAY) { console.log(`\nEpisode ${e.ep}: more than ${maxDays} days ahead; run again closer to the date.`); continue; }
     if (at < Date.now() + 30 * 60e3) { console.log(`\nEpisode ${e.ep}: too close to now, skipped.`); continue; }
-    console.log(`\n▶ Episode ${e.ep} on Facebook: ${localTime(e.facebook.publishAt).label}`);
+    console.log(`\n▶ Episode ${e.ep} on ${name}: ${localTime(e[platform].publishAt).label}`);
     try {
-      const r = await scheduleFacebook(context, e, videoPath(e), { auto: Boolean(flags.auto) });
-      if (r.status === 'scheduled') markState(e.ep, 'facebook', r);
+      const r = await post(context, e, videoPath(e), { auto: Boolean(flags.auto) });
+      if (r.status === 'scheduled') markState(e.ep, platform, r);
       failsInARow = 0;
       console.log(`   → ${r.status}`);
     } catch (err) {
-      console.log(`   ✗ Facebook failed: ${err.message.split('\n')[0]}`);
-      if (/signed in/.test(err.message) || ++failsInARow >= 2) {
+      console.log(`   ✗ ${name} failed: ${err.message.split('\n')[0]}`);
+      if (/signed in|upload limit/i.test(err.message) || ++failsInARow >= 2) {
         console.log('\nStopping here so the same problem doesn\'t repeat for every episode. Nothing after this was touched.');
         break;
       }
     }
     await humanPause(3000, 6000);
   }
-  console.log('\nDone. Check Meta Business Suite → Content → Scheduled to see them.');
+  console.log(platform === 'youtube'
+    ? '\nDone. Check YouTube Studio → Content → Shorts to see them.'
+    : '\nDone. Check Meta Business Suite → Content → Scheduled to see them.');
 }
 
 // ---------- instagram ----------
@@ -223,15 +239,16 @@ async function instagram() {
 try {
   if (cmd === 'login') {
     const { openChrome, PROFILE_DIR } = await import('./chrome.mjs');
-    await openChrome(['https://business.facebook.com/latest/home']);
+    await openChrome(['https://business.facebook.com/latest/home', 'https://studio.youtube.com/']);
     console.log(`Chrome is open with the Physics Nerd profile (${PROFILE_DIR}).`);
-    console.log('Sign in to Facebook with the account that manages the Physics Nerd Page, and open the Page in Business Suite.');
-    console.log('Set Facebook to English (the tool reads the English labels). Then close Chrome. You only need to do this once.');
+    console.log('Tab 1: sign in to Facebook with the account that manages the Physics Nerd Page, and open the Page in Business Suite.');
+    console.log('Tab 2: sign in to YouTube Studio and pick the Physics Nerd channel.');
+    console.log('Set both to English (US) (the tool reads the English labels). Then close Chrome. You only need to do this once.');
   } else if (cmd === 'plan') plan();
   else if (cmd === 'download') {
     const s = loadSchedule();
     const st = loadState();
-    await download(flags.all ? s.episodes : s.episodes.filter((e) => (e.instagram && !['posted', 'check'].includes(st[e.ep]?.instagram?.status)) || st[e.ep]?.facebook?.status !== 'scheduled'));
+    await download(flags.all ? s.episodes : s.episodes.filter((e) => (e.instagram && !['posted', 'check'].includes(st[e.ep]?.instagram?.status)) || (e.youtube && st[e.ep]?.youtube?.status !== 'scheduled') || st[e.ep]?.facebook?.status !== 'scheduled'));
   }
   else if (cmd === 'check') {
     const { out, warn } = problems(loadSchedule());
@@ -239,11 +256,12 @@ try {
     for (const o of out) console.log('PROBLEM: ' + o);
     console.log(out.length ? `\n${out.length} problem(s) to fix.` : '\nSchedule OK.');
     if (out.length) process.exitCode = 1;
-  } else if (cmd === 'facebook') await facebook();
+  } else if (cmd === 'facebook') await scheduleAll('facebook');
+  else if (cmd === 'youtube') await scheduleAll('youtube');
   else if (cmd === 'instagram') await instagram();
   else if (cmd === 'status') status();
   else {
-    console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 11).join('\n'));
+    console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 12).join('\n'));
   }
 } catch (err) {
   console.error('\nError: ' + err.message);

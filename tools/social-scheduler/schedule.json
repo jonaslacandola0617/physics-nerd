@@ -1,5 +1,5 @@
 {
-  "about": "Physics Nerd Facebook Reels schedule. Times are Philippine time (+08:00). Edit captions freely; run `npm run check` after editing.",
+  "about": "Physics Nerd Facebook + YouTube schedule. Times are Philippine time (+08:00). Edit captions freely; run `npm run check` after editing.",
   "videoSource": "https://raw.githubusercontent.com/jonaslacandola0617/physics-nerd/f1cc1f1fb06f524a4117e50916c460703b9fff33/renders/",
   "defaults": {
     "time": "06:00",
@@ -33,6 +33,11 @@
       "facebook": {
         "publishAt": "2027-01-04T06:00:00+08:00",
         "caption": "Abu Dhabi landlords need a Vin Diesel clause in the lease.\n\nThe runway is a 60-foot penthouse. The gap is about 150 feet. Even at 100 mph that takes a full second, and in one second gravity drops the car 16 feet. He's not landing on the next floor. He's landing in someone's bathroom.\n\nWhich Fast & Furious stunt broke physics the hardest? 👇\n\n#PhysicsNerd #fastandfurious #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-04T06:00:00+08:00",
+        "title": "Why Fast 7's Skyscraper Jump Makes Zero Sense 💀",
+        "description": "Abu Dhabi landlords need a Vin Diesel clause in the lease.\n\nThe runway is a 60-foot penthouse. The gap is about 150 feet. Even at 100 mph that takes a full second, and in one second gravity drops the car 16 feet. He's not landing on the next floor. He's landing in someone's bathroom.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#fastandfurious #furious7 #dom #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -42,6 +47,11 @@
       "facebook": {
         "publishAt": "2027-01-06T06:00:00+08:00",
         "caption": "Pepper Potts tossed a 150+ lb metal suit like a weekend carry-on.\n\nA full-body metal suit weighs at least 150 to 200 lb, even in titanium. Squish it into a briefcase and the plates go paper-thin, with zero room for motors, wiring or padding. The suitcase isn't the superhero here. Pepper is.\n\nMark V suitcase or nanotech suit: which one are you taking? 👇\n\n#PhysicsNerd #ironman #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-06T06:00:00+08:00",
+        "title": "Pepper Potts Broke Physics Carrying Iron Man's Suitcase 🤯",
+        "description": "Pepper Potts tossed a 150+ lb metal suit like a weekend carry-on.\n\nA full-body metal suit weighs at least 150 to 200 lb, even in titanium. Squish it into a briefcase and the plates go paper-thin, with zero room for motors, wiring or padding. The suitcase isn't the superhero here. Pepper is.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#ironman #ironman2 #pepperpotts #marvel #physics #shorts #physicsnerd"
       }
     },
     {
@@ -51,6 +61,11 @@
       "facebook": {
         "publishAt": "2027-01-08T06:00:00+08:00",
         "caption": "Nolan got the zero gravity right. Then he forgot about the water.\n\nA van in free fall really does make everyone inside weightless. But a 55-foot drop means hitting the river at around 40 mph, and at that speed it feels like a car crash. No airbags, no bracing, everybody asleep. Half the squad wakes up in an ambulance.\n\nDid you ever catch this one, or were you still working out the ending? 👇\n\n#PhysicsNerd #inception #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-08T06:00:00+08:00",
+        "title": "The Physics Mistake Everyone Missed In Inception",
+        "description": "Nolan got the zero gravity right. Then he forgot about the water.\n\nA van in free fall really does make everyone inside weightless. But a 55-foot drop means hitting the river at around 40 mph, and at that speed it feels like a car crash. No airbags, no bracing, everybody asleep. Half the squad wakes up in an ambulance.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#inception #christophernolan #nolan #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -60,6 +75,11 @@
       "facebook": {
         "publishAt": "2027-01-11T06:00:00+08:00",
         "caption": "You cannot swing a cargo ship like a baseball bat.\n\nA ship isn't a solid chunk of steel. It's a giant hollow box built to be held up by water along its whole length. Grab 300 feet of it by one end and it snaps before you finish the backswing. Real freighters have broken in half in heavy seas alone.\n\nWhat should Gipsy Danger have swung instead? 👇\n\n#PhysicsNerd #pacificrim #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-11T06:00:00+08:00",
+        "title": "Why Swinging A Cargo Ship Would Snap It In Half 💀",
+        "description": "You cannot swing a cargo ship like a baseball bat.\n\nA ship isn't a solid chunk of steel. It's a giant hollow box built to be held up by water along its whole length. Grab 300 feet of it by one end and it snaps before you finish the backswing. Real freighters have broken in half in heavy seas alone.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#pacificrim #kaiju #jaeger #engineering #physics #shorts #physicsnerd"
       }
     },
     {
@@ -69,6 +89,11 @@
       "facebook": {
         "publishAt": "2027-01-13T06:00:00+08:00",
         "caption": "That wave is 4,000 feet tall, and it isn't even the scary part.\n\nKip Thorne helped with the science, and a black hole really can pull an ocean into a giant bulge. But the pressure at the bottom of that wave is around 2,300 psi. The Ranger survives because it rides up. If the wave rolls over it, it's an aluminum pancake.\n\nOne hour there costs seven years here. Are you getting off the ship? 👇\n\n#PhysicsNerd #interstellar #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-13T06:00:00+08:00",
+        "title": "What Interstellar's Giant Wave Would Actually Do 🤯",
+        "description": "That wave is 4,000 feet tall, and it isn't even the scary part.\n\nKip Thorne helped with the science, and a black hole really can pull an ocean into a giant bulge. But the pressure at the bottom of that wave is around 2,300 psi. The Ranger survives because it rides up. If the wave rolls over it, it's an aluminum pancake.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#interstellar #christophernolan #space #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -78,6 +103,11 @@
       "facebook": {
         "publishAt": "2027-01-15T06:00:00+08:00",
         "caption": "Forget the radiation. The fridge itself is what kills him.\n\nA thick steel and lead-lined fridge really would block some of the flash. But a blast wave taking you from zero to hundreds of mph in a fraction of a second, inside an unpadded metal box? Archaeologist smoothie. He walks out with the fedora on.\n\nIs this the most ridiculous survival in movie history, or can you beat it? 👇\n\n#PhysicsNerd #indianajones #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-15T06:00:00+08:00",
+        "title": "Could A Lead Fridge Actually Save You From A Nuke? 💀",
+        "description": "Forget the radiation. The fridge itself is what kills him.\n\nA thick steel and lead-lined fridge really would block some of the flash. But a blast wave taking you from zero to hundreds of mph in a fraction of a second, inside an unpadded metal box? Archaeologist smoothie. He walks out with the fedora on.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#indianajones #harrisonford #nuke #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -87,6 +117,11 @@
       "facebook": {
         "publishAt": "2027-01-18T06:00:00+08:00",
         "caption": "Dodging the bullets isn't the impossible part. Look at his feet.\n\nFrom 25 feet, that bullet arrives in under 20 milliseconds. Your reaction time is about 200. But even with superhuman reflexes, once your center of mass goes behind your heels, nothing is holding you up. He should be flat on his tailbone.\n\nYes, I know, it's a simulation. What would you download first? 👇\n\n#PhysicsNerd #thematrix #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-18T06:00:00+08:00",
+        "title": "Why Neo's Bullet Dodge Breaks More Than Reaction Time",
+        "description": "Dodging the bullets isn't the impossible part. Look at his feet.\n\nFrom 25 feet, that bullet arrives in under 20 milliseconds. Your reaction time is about 200. But even with superhuman reflexes, once your center of mass goes behind your heels, nothing is holding you up. He should be flat on his tailbone.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#thematrix #matrix #neo #keanureeves #physics #shorts #physicsnerd"
       }
     },
     {
@@ -96,6 +131,11 @@
       "facebook": {
         "publishAt": "2027-01-20T06:00:00+08:00",
         "caption": "Peter's shoulders aren't the problem. The ferry's paint is.\n\nA ferry weighs thousands of tons, and his webs are stuck to thin sheet metal, benches and railings. Put hundreds of tons of pull on that and the paint peels off like cheap Velcro. The webs do snap and Iron Man bails him out, so Marvel gets partial credit.\n\nTobey's train or Tom's ferry: which save was harder? 👇\n\n#PhysicsNerd #spiderman #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-20T06:00:00+08:00",
+        "title": "Could Spider-Man Actually Hold A Splitting Ferry? 💀",
+        "description": "Peter's shoulders aren't the problem. The ferry's paint is.\n\nA ferry weighs thousands of tons, and his webs are stuck to thin sheet metal, benches and railings. Put hundreds of tons of pull on that and the paint peels off like cheap Velcro. The webs do snap and Iron Man bails him out, so Marvel gets partial credit.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#spiderman #spidermanhomecoming #tomholland #marvel #physics #shorts #physicsnerd"
       }
     },
     {
@@ -105,6 +145,11 @@
       "facebook": {
         "publishAt": "2027-01-22T06:00:00+08:00",
         "caption": "C-3PO said 3,720 to 1. He's not even close.\n\nIn our asteroid belt, the average gap between major asteroids is around 600,000 miles. That's more than twice the distance to the Moon. NASA has flown over a dozen spacecraft straight through without dodging a rock. Han could have taken a nap.\n\nWhat other space movie myth should I ruin? 👇\n\n#PhysicsNerd #starwars #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-22T06:00:00+08:00",
+        "title": "Star Wars Completely Lied About Asteroid Fields 🤯",
+        "description": "C-3PO said 3,720 to 1. He's not even close.\n\nIn our asteroid belt, the average gap between major asteroids is around 600,000 miles. That's more than twice the distance to the Moon. NASA has flown over a dozen spacecraft straight through without dodging a rock. Han could have taken a nap.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#starwars #empirestrikesback #hansolo #space #physics #shorts #physicsnerd"
       }
     },
     {
@@ -114,6 +159,11 @@
       "facebook": {
         "publishAt": "2027-01-25T06:00:00+08:00",
         "caption": "Whoever paved the Fast 6 runway deserves a Nobel Prize in concrete.\n\n13 minutes of screen time at 120+ mph works out to a runway about 26 miles long. The longest real paved one is about 3.4. Then they try to hold back a 400-ton cargo plane with cars and harpoons.\n\nHow long do you think that runway really was? Drop your guess 👇\n\n#PhysicsNerd #fastandfurious #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-25T06:00:00+08:00",
+        "title": "We Did The Math On Fast 6's Endless Runway 💀",
+        "description": "Whoever paved the Fast 6 runway deserves a Nobel Prize in concrete.\n\n13 minutes of screen time at 120+ mph works out to a runway about 26 miles long. The longest real paved one is about 3.4. Then they try to hold back a 400-ton cargo plane with cars and harpoons.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#fastandfurious #fast6 #vindiesel #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -123,6 +173,11 @@
       "facebook": {
         "publishAt": "2027-01-27T06:00:00+08:00",
         "caption": "Quick question: where did the invisible ramp come from?\n\nThe road is flat, so the front wheels drop first and the bus goes nose-down. At 70 mph, a 50-foot gap takes half a second, enough for gravity to pull it down about 4 feet. The real stunt used a hidden ramp, and the gap was added in post.\n\nYou're on that bus. Are you staying on or jumping off before the gap? 👇\n\n#PhysicsNerd #speed #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-27T06:00:00+08:00",
+        "title": "How Did The Speed Bus Jump A Flat Highway Gap? 💀",
+        "description": "Quick question: where did the invisible ramp come from?\n\nThe road is flat, so the front wheels drop first and the bus goes nose-down. At 70 mph, a 50-foot gap takes half a second, enough for gravity to pull it down about 4 feet. The real stunt used a hidden ramp, and the gap was added in post.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#speed #keanureeves #sandrabullock #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -132,6 +187,11 @@
       "facebook": {
         "publishAt": "2027-01-29T06:00:00+08:00",
         "caption": "Ultron read the entire internet and still skipped civil engineering.\n\nRock is great at being squished and terrible at being bent. Lifting a 2 km slab from the middle is like picking up a giant wet pancake with one finger. The outer neighborhoods crumble off before the city clears the trees.\n\nWhich Marvel villain had the worst plan? 👇\n\n#PhysicsNerd #avengers #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-01-29T06:00:00+08:00",
+        "title": "Why Lifting Sokovia Would've Failed Immediately 🤯",
+        "description": "Ultron read the entire internet and still skipped civil engineering.\n\nRock is great at being squished and terrible at being bent. Lifting a 2 km slab from the middle is like picking up a giant wet pancake with one finger. The outer neighborhoods crumble off before the city clears the trees.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#avengers #ageofultron #ultron #marvel #physics #shorts #physicsnerd"
       }
     },
     {
@@ -141,6 +201,11 @@
       "facebook": {
         "publishAt": "2027-02-01T06:00:00+08:00",
         "caption": "George Clooney let go for zero reason.\n\nOnce they both stop moving relative to the station, there's nothing pulling him away. No cliff, no wind. One gentle tug on that tether, about the effort of lifting a soda can, and he floats right back to her.\n\nSaddest pointless death in sci-fi, or is there a worse one? 👇\n\n#PhysicsNerd #gravitymovie #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-01T06:00:00+08:00",
+        "title": "George Clooney Didn't Have To Die In Gravity 💀",
+        "description": "George Clooney let go for zero reason.\n\nOnce they both stop moving relative to the station, there's nothing pulling him away. No cliff, no wind. One gentle tug on that tether, about the effort of lifting a soda can, and he floats right back to her.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#gravitymovie #georgeclooney #sandrabullock #space #physics #shorts #physicsnerd"
       }
     },
     {
@@ -150,6 +215,11 @@
       "facebook": {
         "publishAt": "2027-02-03T06:00:00+08:00",
         "caption": "NASA spent billions. Dom's crew brought a Pontiac and duct tape.\n\nOrbit isn't about going up. It's about going sideways at 17,500 mph, which is why real rockets are nearly 90% fuel. And cabin air pushes out at almost 15 psi, so in space that car pops open like a shaken soda bottle.\n\nThey've done space. Where does the franchise go next? 👇\n\n#PhysicsNerd #fastandfurious #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-03T06:00:00+08:00",
+        "title": "Why Fast 9's Space Car Breaks Every Law Of Physics 💀",
+        "description": "NASA spent billions. Dom's crew brought a Pontiac and duct tape.\n\nOrbit isn't about going up. It's about going sideways at 17,500 mph, which is why real rockets are nearly 90% fuel. And cabin air pushes out at almost 15 psi, so in space that car pops open like a shaken soda bottle.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#fastandfurious #f9 #fast9 #space #physics #shorts #physicsnerd"
       }
     },
     {
@@ -159,6 +229,11 @@
       "facebook": {
         "publishAt": "2027-02-05T06:00:00+08:00",
         "caption": "Batman \"saved\" Rachel by slamming her into a steel roof.\n\nLet's be generous and say the cape slows them to 40 mph. Stopping in about one foot of dented taxi is still over 50 G's. Batman takes the first hit, but her organs keep going. A taxi roof is not an airbag.\n\nWho in Gotham should have the most concussions by now? 👇\n\n#PhysicsNerd #thedarkknight #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-05T06:00:00+08:00",
+        "title": "Batman Actually Should've Crushed Rachel Here 💀",
+        "description": "Batman \"saved\" Rachel by slamming her into a steel roof.\n\nLet's be generous and say the cape slows them to 40 mph. Stopping in about one foot of dented taxi is still over 50 G's. Batman takes the first hit, but her organs keep going. A taxi roof is not an airbag.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#thedarkknight #batman #gotham #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -168,6 +243,11 @@
       "facebook": {
         "publishAt": "2027-02-08T06:00:00+08:00",
         "caption": "NASA shows managers this movie to see how many mistakes they can spot.\n\nThe asteroid is the size of Texas and the plan is to drill 800 feet. That's barely scratching the paint. Physics students ran the numbers: to split it so both halves miss Earth, you'd need roughly a billion times more energy than the biggest nuke ever built.\n\nEasier to train drillers as astronauts, or astronauts to drill? 👇\n\n#PhysicsNerd #armageddon #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-08T06:00:00+08:00",
+        "title": "Why Armageddon's Nuke Plan Wouldn't Scratch That Asteroid 🤯",
+        "description": "NASA shows managers this movie to see how many mistakes they can spot.\n\nThe asteroid is the size of Texas and the plan is to drill 800 feet. That's barely scratching the paint. Physics students ran the numbers: to split it so both halves miss Earth, you'd need roughly a billion times more energy than the biggest nuke ever built.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#armageddon #brucewillis #nasa #space #physics #shorts #physicsnerd"
       }
     },
     {
@@ -177,6 +257,11 @@
       "facebook": {
         "publishAt": "2027-02-10T06:00:00+08:00",
         "caption": "The sticky gloves are based on real science. The desert is the problem.\n\nStanford engineers really built gecko-style pads that hold a person's weight. But they need clean glass, and the Burj Khalifa stands in a desert. Dust kills the grip, and swinging outward peels them off. Tom Cruise used a steel cable instead. Smart.\n\nHow much would they have to pay you to climb that with one glove? 👇\n\n#PhysicsNerd #missionimpossible #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-10T06:00:00+08:00",
+        "title": "Do Mission: Impossible's Sticky Gloves Actually Work?",
+        "description": "The sticky gloves are based on real science. The desert is the problem.\n\nStanford engineers really built gecko-style pads that hold a person's weight. But they need clean glass, and the Burj Khalifa stands in a desert. Dust kills the grip, and swinging outward peels them off. Tom Cruise used a steel cable instead. Smart.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#missionimpossible #tomcruise #burjkhalifa #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -186,6 +271,11 @@
       "facebook": {
         "publishAt": "2027-02-12T06:00:00+08:00",
         "caption": "Everyone argues about the space on the door. Wrong physics.\n\nYes, two people fit. The problem is buoyancy: that panel barely holds Rose above the water. Add Jack and it sinks enough to freeze them both. The MythBusters fix was tying a life jacket underneath for extra lift.\n\nSo, final answer: was Rose selfish or not? 👇\n\n#PhysicsNerd #titanic #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-12T06:00:00+08:00",
+        "title": "Physics Finally Settles The Titanic Door Debate 🤯",
+        "description": "Everyone argues about the space on the door. Wrong physics.\n\nYes, two people fit. The problem is buoyancy: that panel barely holds Rose above the water. Add Jack and it sinks enough to freeze them both. The MythBusters fix was tying a life jacket underneath for extra lift.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#titanic #jackandrose #jamescameron #physics #movies #shorts #physicsnerd"
       }
     },
     {
@@ -195,6 +285,11 @@
       "facebook": {
         "publishAt": "2027-02-15T06:00:00+08:00",
         "caption": "Quicksilver thinks he's pranking them. Physics says he wiped out the room.\n\nFor bullets to look frozen, he's moving at many times the speed of sound. Push someone's head that fast and it's like getting clipped by a speeding train. And his sonic boom takes out the walls before he even tastes the soup.\n\nQuicksilver, Flash or A-Train: who does the most damage by accident? 👇\n\n#PhysicsNerd #xmen #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-15T06:00:00+08:00",
+        "title": "Why Quicksilver Would've Accidentally Destroyed Everyone Here 💀",
+        "description": "Quicksilver thinks he's pranking them. Physics says he wiped out the room.\n\nFor bullets to look frozen, he's moving at many times the speed of sound. Push someone's head that fast and it's like getting clipped by a speeding train. And his sonic boom takes out the walls before he even tastes the soup.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#xmen #quicksilver #marvel #daysoffuturepast #physics #shorts #physicsnerd"
       }
     },
     {
@@ -204,6 +299,11 @@
       "facebook": {
         "publishAt": "2027-02-17T06:00:00+08:00",
         "caption": "Drop a lighter in cold jet fuel and it just goes out.\n\nJet fuel is basically refined kerosene, built not to ignite easily. It needs to be around 100°F, and this is a blizzard. Even with gasoline, flames cross a puddle at a few mph. They're not catching a 747 on takeoff.\n\nDoes this ruin the best ending in the series, or do you not care? 👇\n\n#PhysicsNerd #diehard #movies #physics"
+      },
+      "youtube": {
+        "publishAt": "2027-02-17T06:00:00+08:00",
+        "title": "Why Die Hard 2's Jet Fuel Explosion Is Totally Impossible 💀",
+        "description": "Drop a lighter in cold jet fuel and it just goes out.\n\nJet fuel is basically refined kerosene, built not to ignite easily. It needs to be around 100°F, and this is a blizzard. Even with gasoline, flames cross a puddle at a few mph. They're not catching a 747 on takeoff.\n\nWhich movie scene should I break down next? Drop it in the comments.\n\nClips are used for commentary and education.\n\n#diehard #diehard2 #brucewillis #chemistry #physics #shorts #physicsnerd"
       }
     }
   ]

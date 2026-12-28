@@ -12,7 +12,7 @@ Physics Nerd is the user's YouTube Shorts channel. Each episode is a short (≈5
 The user wants to keep and post the November videos, **not** the Dar rebuilds. The full original set of EP01-35 is at commit
 `f1cc1f1fb06f524a4117e50916c460703b9fff33` under `renders/` (EP01-15 Google Vids voice, EP16-35 AI Studio Fenrir). On `main`,
 `renders/ep16.mp4` is the later Dar version; the other 34 are still the originals. The social tool downloads from that commit, so
-never rewrite history past it. `schedule.json` is Facebook only: EP14, EP05 (missed on Facebook), then EP16-35. The user no longer posts on TikTok or Instagram. EP16-35 post copy: `brand/posts_ep16-35.html`; schedule: 30 Dec 2026 to 17 Feb 2027, Mon/Wed/Fri 6:00 am PHT.
+never rewrite history past it. `schedule.json` is Facebook only: EP14, EP05 (missed on Facebook), then EP16-35. The user no longer posts on TikTok or Instagram. The tool also schedules EP16-35 on YouTube (`src/youtube.mjs`, same dates, dry-run tested only). EP16-35 post copy: `brand/posts_ep16-35.html`; schedule: 30 Dec 2026 to 17 Feb 2027, Mon/Wed/Fri 6:00 am PHT.
 The Dar timelines, voices and Windows render kit stay in the repo; `2_RENDER_ALL.bat` makes the Dar versions, so don't post its output.
 Known cosmetic flaw in the originals: a label touches a two-line caption for a moment in EP19 (~0:50) and EP29 (~0:22).
 
