@@ -34,7 +34,7 @@ export async function ask(question) {
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** A short, slightly random pause so the pages are used at a human pace. */
-export const humanPause = (min = 700, max = 1800) => sleep(min + Math.random() * (max - min));
+export const humanPause = (min = 300, max = 800) => sleep(min + Math.random() * (max - min));
 
 /** The schedule's time, converted to this PC's own time zone (what Business Suite shows by default). */
 export function localTime(iso) {

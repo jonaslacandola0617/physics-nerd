@@ -160,19 +160,25 @@ async function saveShot(page, ep, what) {
   } catch { /* optional */ }
 }
 
-export async function scheduleFacebook(context, ep, file, opts) {
+/** Uploads and fills in one video. Returns a function that waits for the upload and schedules it. */
+export async function prepareFacebook(context, ep, file, opts) {
   const page = await context.newPage();
-  try {
-    return await scheduleOn(page, ep, file, opts);
-  } catch (err) {
-    console.log(`   ✗ ${String(err.message).split('\n')[0].slice(0, 200)}`);
-    console.log(`     page: ${page.url()}`);
-    await saveShot(page, ep.ep, 'failed');
-    throw err;
-  }
+  const guard = async (fn) => {
+    try { return await fn(); } catch (err) {
+      console.log(`     page: ${page.url().split('?')[0]}`);
+      await saveShot(page, ep.ep, 'failed');
+      throw err;
+    }
+  };
+  const finish = await guard(() => fillIn(page, ep, file, opts));
+  return () => guard(finish);
 }
 
-async function scheduleOn(page, ep, file, { auto }) {
+export async function scheduleFacebook(context, ep, file, opts) {
+  return (await prepareFacebook(context, ep, file, opts))();
+}
+
+async function fillIn(page, ep, file, { auto }) {
   const f = ep.facebook;
   const t = localTime(f.publishAt);
   await page.bringToFront();
@@ -224,7 +230,7 @@ async function scheduleOn(page, ep, file, { auto }) {
       await dismissPopups(page);
       const next = page.getByRole('button', { name: /^next$/i }).filter({ visible: true }).last();
       if (!(await next.count())) break;
-      for (let k = 0; k < 20 && !(await next.isEnabled()); k++) await page.waitForTimeout(1500);
+      for (let k = 0; k < 600 && !(await next.isEnabled()); k++) await page.waitForTimeout(1000);
       await next.click({ timeout: 10_000 });
       await page.waitForTimeout(2000);
     }
@@ -254,9 +260,14 @@ async function scheduleOn(page, ep, file, { auto }) {
   await step(`set the date to ${t.usDate}`, () => setDate(page, t));
   await step(`set the time to ${t.time12} (your PC's time zone)`, () => setTime(page, t));
 
-  console.log('   … waiting for the upload to finish');
+  if (auto && manual.length) return async () => ({ status: 'needs-you', why: manual.join('; ') });
+  console.log(`   Episode ${ep.ep} is filled in; its upload continues in the background.`);
+
+  return async () => {
+  await page.bringToFront();
+  console.log(`\n   Finishing Episode ${ep.ep} on Facebook`);
   await step('wait for the upload to finish', async () => {
-    for (let i = 0; i < 600 && !(await footerBtn.isEnabled().catch(() => false)); i++) await page.waitForTimeout(3000);
+    for (let i = 0; i < 1800 && !(await footerBtn.isEnabled().catch(() => false)); i++) await page.waitForTimeout(1000);
     if (!(await footerBtn.isEnabled().catch(() => false))) throw new Error('the button at the bottom never became active');
   });
 
@@ -264,7 +275,8 @@ async function scheduleOn(page, ep, file, { auto }) {
   if (manual.length) console.log(`   Do these by hand first: ${manual.join('; ')}.`);
   let answer = '';
   for (;;) {
-    if (!auto || manual.length) {
+    if (auto && manual.length) return { status: 'needs-you', why: manual.join('; ') };
+    if (!auto) {
       answer = (await ask('   Check the Facebook tab. Press Enter to click Schedule, type "d" if you clicked it yourself, or "s" to skip: ')).toLowerCase();
       if (answer === 's') return { status: 'skipped' };
     }
@@ -274,20 +286,25 @@ async function scheduleOn(page, ep, file, { auto }) {
     // Safety: never click "Share" (it would post right now).
     console.log(`   The button at the bottom says "${says || '?'}", not "Schedule", so I won't click it (Share posts immediately).`);
     console.log('   In the tab, select "Schedule" under Scheduling options and set the date and time.');
-    if (auto && !manual.length) manual.push('select Schedule');
+    if (auto) manual.push('select Schedule');
   }
 
   // Meta sometimes asks to confirm.
   const again = page.getByRole('dialog').getByRole('button', { name: /^(schedule|confirm|continue)$/i }).first();
   if (await again.isVisible({ timeout: 3_000 }).catch(() => false)) await again.click().catch(() => {});
 
-  // You oversee the result. Close the tab only once the composer has gone
-  // (back to Content/Planner); otherwise leave it open so nothing is lost.
-  await page.waitForTimeout(6000);
-  if (!(await page.getByText('Scheduling options', { exact: true }).filter({ visible: true }).count())) {
-    await page.close().catch(() => {});
-  } else {
-    console.log('   (Tab left open: check that it shows as scheduled, then close it yourself.)');
+  // Close the tab only once the composer has gone (back to Content/Planner).
+  // Otherwise record it as "check": it may or may not have gone through, so it
+  // must not be scheduled a second time without someone looking.
+  const composer = page.getByText('Scheduling options', { exact: true }).filter({ visible: true });
+  for (let i = 0; i < 45 && (await composer.count()); i++) await page.waitForTimeout(1000);
+  if (await composer.count()) {
+    if (answer === 'd') return { status: 'scheduled', for: f.publishAt };
+    await saveShot(page, ep.ep, 'check');
+    return { status: 'check', for: f.publishAt, why: 'Facebook did not confirm it (tab left open)' };
   }
+  await page.waitForTimeout(1500);
+  await page.close().catch(() => {});
   return { status: 'scheduled', for: f.publishAt };
+  };
 }

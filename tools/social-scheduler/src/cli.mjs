@@ -16,6 +16,7 @@ import { pipeline } from 'node:stream/promises';
 import {
   VIDEOS_DIR, humanPause, loadSchedule, loadState, localTime, markState, phDate, saveSchedule, videoPath,
 } from './util.mjs';
+import { runQueue } from './queue.mjs';
 
 const [, , cmd = 'help', ...rest] = process.argv;
 const flags = {};
@@ -116,6 +117,12 @@ function status() {
     const v = fs.existsSync(videoPath(e)) ? 'yes' : 'NO';
     console.log(`${d}  ${String(e.ep).padStart(2)}  ${v.padEnd(5)}  ${(state[e.ep]?.facebook?.status || '-').padEnd(10)}  ${(e.youtube ? state[e.ep]?.youtube?.status || '-' : 'already up').padEnd(10)}  ${e.film}`);
   }
+  const moved = [];
+  for (const e of rows) for (const p of ['facebook', 'youtube']) {
+    const s = state[e.ep]?.[p];
+    if (s?.for && e[p] && Date.parse(s.for) !== Date.parse(e[p].publishAt)) moved.push(`  Episode ${e.ep} on ${p}: scheduled for ${localTime(s.for).label}, the plan now says ${localTime(e[p].publishAt).label}`);
+  }
+  if (moved.length) console.log(`\nScheduled earlier at a different time (change these by hand on the site if you want):\n${moved.join('\n')}`);
 }
 
 // ---------- download ----------
@@ -154,7 +161,7 @@ async function scheduleAll(platform) {
     .filter((e) => e[platform])
     .filter((e) => !flags.ep || String(e.ep) === String(flags.ep))
     .filter((e) => e[platform].publishAt && Date.parse(e[platform].publishAt) > now && Date.parse(e[platform].publishAt) <= now + days * DAY)
-    .filter((e) => state[e.ep]?.[platform]?.status !== 'scheduled')
+    .filter((e) => !['scheduled', 'check'].includes(state[e.ep]?.[platform]?.status))
     .sort((a, b) => Date.parse(a[platform].publishAt) - Date.parse(b[platform].publishAt));
   if (!todo.length) { console.log(`Nothing left to schedule on ${name} in the next ${days} days.`); return; }
   console.log(`To schedule on ${name} (next ${days} days):`);
@@ -162,30 +169,41 @@ async function scheduleAll(platform) {
 
   await download(todo.filter((e) => Date.parse(e[platform].publishAt) <= Date.now() + maxDays * DAY));
   const { openChrome } = await import('./chrome.mjs');
-  const post = platform === 'youtube'
-    ? (await import('./youtube.mjs')).scheduleYoutube
-    : (await import('./facebook.mjs')).scheduleFacebook;
+  const prepare = platform === 'youtube'
+    ? (await import('./youtube.mjs')).prepareYoutube
+    : (await import('./facebook.mjs')).prepareFacebook;
   const { context } = await openChrome();
-  let failsInARow = 0;
-  for (const e of todo) {
+  const ready = todo.filter((e) => {
     const at = Date.parse(e[platform].publishAt);
-    if (at > Date.now() + maxDays * DAY) { console.log(`\nEpisode ${e.ep}: more than ${maxDays} days ahead; run again closer to the date.`); continue; }
-    if (at < Date.now() + 30 * 60e3) { console.log(`\nEpisode ${e.ep}: too close to now, skipped.`); continue; }
-    console.log(`\n▶ Episode ${e.ep} on ${name}: ${localTime(e[platform].publishAt).label}`);
-    try {
-      const r = await post(context, e, videoPath(e), { auto: Boolean(flags.auto) });
-      if (r.status === 'scheduled') markState(e.ep, platform, r);
-      failsInARow = 0;
-      console.log(`   → ${r.status}`);
-    } catch (err) {
-      console.log(`   ✗ ${name} failed: ${err.message.split('\n')[0]}`);
-      if (/signed in|upload limit/i.test(err.message) || ++failsInARow >= 2) {
-        console.log('\nStopping here so the same problem doesn\'t repeat for every episode. Nothing after this was touched.');
-        break;
-      }
-    }
-    await humanPause(3000, 6000);
-  }
+    if (at > Date.now() + maxDays * DAY) { console.log(`Episode ${e.ep}: more than ${maxDays} days ahead; run again closer to the date.`); return false; }
+    if (at < Date.now() + 30 * 60e3) { console.log(`Episode ${e.ep}: too close to now, skipped.`); return false; }
+    return true;
+  });
+  const problemsFound = [];
+  let count = 0;
+  const { stopped } = await runQueue(ready, {
+    ahead: flags.auto ? Number(flags.tabs || 3) : 1,
+    prepare: async (e) => {
+      console.log(`\n▶ Episode ${e.ep} on ${name}: ${localTime(e[platform].publishAt).label}`);
+      await humanPause(1000, 2500);
+      const finish = await prepare(context, e, videoPath(e), { auto: Boolean(flags.auto) });
+      return flags.auto ? finish : finish();
+    },
+    onResult: (e, r) => {
+      if (['scheduled', 'check'].includes(r.status)) markState(e.ep, platform, r);
+      if (r.status === 'scheduled') count += 1;
+      if (r.why) problemsFound.push(`Episode ${e.ep}: ${r.why}`);
+      console.log(`   → Episode ${e.ep}: ${r.status}`);
+    },
+    onError: (e, err) => {
+      const why = err.message.split('\n')[0];
+      problemsFound.push(`Episode ${e.ep}: ${why}`);
+      console.log(`   ✗ ${name} failed for Episode ${e.ep}: ${why}`);
+    },
+  });
+  if (stopped) console.log('\nStopped early so the same problem doesn\'t repeat for every episode.');
+  console.log(`\n${count} scheduled on ${name}.`);
+  if (problemsFound.length) console.log(`NEEDS YOU:\n  ${problemsFound.join('\n  ')}`);
   console.log(platform === 'youtube'
     ? '\nDone. Check YouTube Studio → Content → Shorts to see them.'
     : '\nDone. Check Meta Business Suite → Content → Scheduled to see them.');
@@ -259,7 +277,13 @@ try {
   } else if (cmd === 'facebook') await scheduleAll('facebook');
   else if (cmd === 'youtube') await scheduleAll('youtube');
   else if (cmd === 'instagram') await instagram();
-  else if (cmd === 'status') status();
+  else if (cmd === 'done') {
+    const e = (p) => loadSchedule().episodes.find((x) => x[p] && String(x.ep) === String(flags[p]));
+    const p = ['youtube', 'facebook'].find((x) => flags[x]);
+    if (!p || !e(p)) throw new Error('Say which one, e.g. npm run done -- --youtube 16');
+    markState(e(p).ep, p, { status: 'scheduled', for: e(p)[p].publishAt, by: 'hand' });
+    console.log(`Episode ${e(p).ep} is recorded as scheduled on ${p}.`);
+  } else if (cmd === 'status') status();
   else {
     console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 12).join('\n'));
   }

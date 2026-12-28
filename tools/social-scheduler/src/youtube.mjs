@@ -25,23 +25,34 @@ async function fill(page, box, text) {
   throw new Error(`the box shows "${norm(await box.innerText()).slice(0, 80)}"`);
 }
 
-export async function scheduleYoutube(context, ep, file, opts) {
-  const page = await context.newPage();
+async function saveShot(page, ep, what) {
   try {
-    return await scheduleOn(page, ep, file, opts);
-  } catch (err) {
-    console.log(`     page: ${page.url().split('?')[0]}`);
-    try {
-      fs.mkdirSync(DEBUG_DIR, { recursive: true });
-      const shot = path.join(DEBUG_DIR, `youtube-ep${ep.ep}-failed.png`);
-      await page.screenshot({ path: shot });
-      console.log(`     screenshot: ${shot}`);
-    } catch { /* optional */ }
-    throw err;
-  }
+    fs.mkdirSync(DEBUG_DIR, { recursive: true });
+    const shot = path.join(DEBUG_DIR, `youtube-ep${ep}-${what}.png`);
+    await page.screenshot({ path: shot });
+    console.log(`     screenshot: ${shot}`);
+  } catch { /* optional */ }
 }
 
-async function scheduleOn(page, ep, file, { auto }) {
+/** Uploads and fills in one video. Returns a function that waits for the upload and schedules it. */
+export async function prepareYoutube(context, ep, file, opts) {
+  const page = await context.newPage();
+  const guard = async (fn) => {
+    try { return await fn(); } catch (err) {
+      console.log(`     page: ${page.url().split('?')[0]}`);
+      await saveShot(page, ep.ep, 'failed');
+      throw err;
+    }
+  };
+  const finish = await guard(() => fillIn(page, ep, file, opts));
+  return () => guard(finish);
+}
+
+export async function scheduleYoutube(context, ep, file, opts) {
+  return (await prepareYoutube(context, ep, file, opts))();
+}
+
+async function fillIn(page, ep, file, { auto }) {
   const y = ep.youtube;
   const t = localTime(y.publishAt);
   await page.bringToFront();
@@ -121,15 +132,25 @@ async function scheduleOn(page, ep, file, { auto }) {
     if (![flat(t.time12), t.hm24].includes(v)) throw new Error(`the time shows "${v}"`);
   });
 
+  if (auto && manual.length) return async () => ({ status: 'needs-you', why: manual.join('; ') });
+  console.log(`   Episode ${ep.ep} is filled in; its upload continues in the background.`);
+
+  return async () => {
+  await page.bringToFront();
+  console.log(`\n   Finishing Episode ${ep.ep} on YouTube`);
   await step('wait for the upload to finish', async () => {
     const progress = dialog.locator('ytcp-video-upload-progress').first();
-    const text = async () => norm(await progress.innerText({ timeout: 5_000 }).catch(() => ''));
-    const finished = /upload complete|processing|checks? (complete|running)|checking|no issues|issues? found|ready/i;
-    for (let i = 0; i < 600; i++) {
-      const s = await text();
-      if (finished.test(s) && !/uploading/i.test(s)) return;
-      if (i % 10 === 0 && s) console.log(`   … ${s.slice(0, 80)}`);
-      await page.waitForTimeout(3000);
+    const finished = /upload complete|processing|check(s|ing)|no issues|issues? found/i;
+    let quiet = 0;
+    for (let i = 0; i < 1800; i++) {
+      const label = norm(await progress.innerText({ timeout: 2_000 }).catch(() => ''));
+      const s = label || norm(await dialog.innerText({ timeout: 5_000 }).catch(() => 'uploading?'));
+      const busy = /uploading|\d+% uploaded|waiting to upload/i.test(s);
+      if (!busy && finished.test(label)) return;
+      quiet = busy ? 0 : quiet + 1;
+      if (quiet >= 20) return; // no sign of an upload for 20 s: it is done
+      if (i % 20 === 0 && label) console.log(`   … ${label.slice(0, 80)}`);
+      await page.waitForTimeout(1000);
     }
     throw new Error('it is still uploading');
   });
@@ -137,8 +158,9 @@ async function scheduleOn(page, ep, file, { auto }) {
   console.log(`\n   YouTube is filled in for Episode ${ep.ep}: ${t.label} (your PC's time).`);
   if (manual.length) console.log(`   Do these by hand first: ${manual.join('; ')}.`);
   for (;;) {
+    if (auto && manual.length) return { status: 'needs-you', why: manual.join('; ') };
     let answer = '';
-    if (!auto || manual.length) {
+    if (!auto) {
       answer = (await ask('   Check the YouTube tab. Press Enter to click Schedule, type "d" if you clicked it yourself, or "s" to skip: ')).toLowerCase();
       if (answer === 's') return { status: 'skipped' };
     }
@@ -149,6 +171,10 @@ async function scheduleOn(page, ep, file, { auto }) {
       // Only believe it once the upload window has moved on.
       const gone = await done.waitFor({ state: 'hidden', timeout: 45_000 }).then(() => true, () => false);
       if (gone) break;
+      if (auto) {
+        await saveShot(page, ep.ep, 'check');
+        return { status: 'check', for: y.publishAt, why: 'YouTube did not confirm it (tab left open)' };
+      }
       console.log('   YouTube did not confirm it. Look at the tab for a message.');
     } else {
       console.log(`   The last button says "${label || '?'}", not "Schedule", so I won't click it (it could publish right now).`);
@@ -158,4 +184,5 @@ async function scheduleOn(page, ep, file, { auto }) {
   await page.waitForTimeout(3000);
   await page.close().catch(() => {});
   return { status: 'scheduled', for: y.publishAt };
+  };
 }

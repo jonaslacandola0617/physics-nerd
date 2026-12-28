@@ -1,4 +1,4 @@
 @echo off
 cd /d "%~dp0"
-call npm run youtube -- --days 90
+call npm run youtube -- --days 90 --auto
 pause

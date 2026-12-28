@@ -50,6 +50,9 @@ export async function openChrome(urls = []) {
       '--remote-debugging-address=127.0.0.1',
       '--no-first-run',
       '--no-default-browser-check',
+      '--disable-background-timer-throttling',
+      '--disable-backgrounding-occluded-windows',
+      '--disable-renderer-backgrounding',
       ...(process.env.PN_EXTRA_ARGS ? process.env.PN_EXTRA_ARGS.split(' ') : []),
       ...urls,
     ], { detached: true, stdio: 'ignore' });
