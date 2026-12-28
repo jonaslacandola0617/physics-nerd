@@ -172,7 +172,19 @@ async function fillIn(page, ep, file, { auto }) {
       const success = page.getByText(/^\s*(video|short) scheduled\s*$|will be (published|public) on/i).filter({ visible: true }).first();
       const anyway = page.getByRole('button', { name: /^schedule anyway$/i }).filter({ visible: true }).first();
       let gone = false;
+      // "We're still checking your content" → Got it. YouTube then schedules it.
+      const checking = page.getByText(/still checking your content/i).filter({ visible: true }).first();
+      const gotIt = page.getByRole('button', { name: /^got it$/i }).filter({ visible: true }).last();
+      let gotItAt = -1;
       for (let i = 0; i < 90 && !gone; i++) {
+        if (await checking.count()) {
+          await gotIt.click({ timeout: 5_000 }).catch(() => {});
+          await page.waitForTimeout(1500);
+          if (gotItAt < 0 && !(await checking.count())) { console.log('   ✓ clicked "Got it" (YouTube is still checking the video)'); gotItAt = i; }
+          continue;
+        }
+        // Back on the form 10 s after "Got it": Schedule needs one more click.
+        if (gotItAt >= 0 && i === gotItAt + 10 && /^schedule$/i.test(await says())) await done.click({ timeout: 5_000 }).catch(() => {});
         gone = (await success.count()) > 0 || !(await done.isVisible().catch(() => false));
         if (!gone && (await anyway.count())) await anyway.click({ timeout: 5_000 }).catch(() => {});
         if (!gone) await page.waitForTimeout(1000);

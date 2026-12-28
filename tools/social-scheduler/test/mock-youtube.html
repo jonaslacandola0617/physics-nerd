@@ -20,5 +20,7 @@ $('#second-container-expand-button').onclick=()=>{$('#when').hidden=false;if(!/[
 $('#datepicker-trigger').onclick=()=>$('#dp').hidden=false;
 $('#di').onkeydown=(e)=>{if(e.key==='Enter'){$('#datepicker-trigger').textContent=$('#di').value;$('#dp').hidden=true}};
 $('#done-button').onclick=()=>{const b=$('#done-button');if(b.textContent!=='Schedule'){console.log('YT:PUBLISHED-NOW');return}
-console.log('YT:'+JSON.stringify({title:T.innerText,desc:D.innerText,kids:K.getAttribute('aria-checked'),d:$('#datepicker-trigger').textContent,t:$('#tm').value,up:$('#pr').textContent}));b.hidden=true};
+console.log('YT:'+JSON.stringify({title:T.innerText,desc:D.innerText,kids:K.getAttribute('aria-checked'),d:$('#datepicker-trigger').textContent,t:$('#tm').value,up:$('#pr').textContent}));
+const x=document.createElement('div');x.id='chk';x.setAttribute('role','dialog');x.style='position:fixed;inset:0;background:#fff;z-index:9';x.innerHTML='<h2>We\u2019re still checking your content</h2><p>Come back before your video is published on Jan 4, 2027 to make sure there are no issues.</p><button>Got it</button>';
+x.querySelector('button').onclick=()=>{x.remove();if(window.again&&!window.once){window.once=1;return}b.hidden=true;console.log('MOCK:DONE')};if(window.nopop)b.hidden=true;else document.body.appendChild(x)};
 </script></body></html>
