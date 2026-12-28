@@ -169,7 +169,14 @@ async function fillIn(page, ep, file, { auto }) {
     if (/^schedule$/i.test(label)) {
       await done.click({ timeout: 15_000 }).catch(() => {});
       // Only believe it once the upload window has moved on.
-      const gone = await done.waitFor({ state: 'hidden', timeout: 45_000 }).then(() => true, () => false);
+      const success = page.getByText(/^\s*(video|short) scheduled\s*$|will be (published|public) on/i).filter({ visible: true }).first();
+      const anyway = page.getByRole('button', { name: /^schedule anyway$/i }).filter({ visible: true }).first();
+      let gone = false;
+      for (let i = 0; i < 90 && !gone; i++) {
+        gone = (await success.count()) > 0 || !(await done.isVisible().catch(() => false));
+        if (!gone && (await anyway.count())) await anyway.click({ timeout: 5_000 }).catch(() => {});
+        if (!gone) await page.waitForTimeout(1000);
+      }
       if (gone) break;
       if (auto) {
         await saveShot(page, ep.ep, 'check');

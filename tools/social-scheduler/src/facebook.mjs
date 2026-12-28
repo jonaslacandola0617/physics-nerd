@@ -329,7 +329,23 @@ async function fillIn(page, ep, file, { auto }) {
   // Otherwise record it as "check": it may or may not have gone through, so it
   // must not be scheduled a second time without someone looking.
   const composer = page.getByText('Scheduling options', { exact: true }).filter({ visible: true });
-  for (let i = 0; i < 45 && (await composer.count()); i++) await page.waitForTimeout(1000);
+  // Facebook's own confirmation: "Reel scheduled. Your reel is scheduled to publish on Jan 6, 2027 …" + Done.
+  const success = page.getByText(/your reel is scheduled to publish on/i).filter({ visible: true }).first();
+  for (let i = 0; i < 90 && (await composer.count()); i++) {
+    if (await success.count()) {
+      const said = norm(await success.innerText().catch(() => ''));
+      console.log(`   ✓ Facebook says: ${said}`);
+      if (!said.includes(t.usDate)) {
+        await saveShot(page, ep.ep, 'check');
+        return { status: 'check', for: f.publishAt, why: `Facebook confirmed a different date than ${t.usDate} (tab left open)` };
+      }
+      await page.getByRole('button', { name: /^done$/i }).filter({ visible: true }).last().click({ timeout: 5_000 }).catch(() => {});
+      await page.waitForTimeout(1500);
+      await page.close().catch(() => {});
+      return { status: 'scheduled', for: f.publishAt };
+    }
+    await page.waitForTimeout(1000);
+  }
   if (await composer.count()) {
     if (answer === 'd') return { status: 'scheduled', for: f.publishAt };
     await saveShot(page, ep.ep, 'check');

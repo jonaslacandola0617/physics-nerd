@@ -41,7 +41,9 @@ main.onclick=()=>{
   if(stage==='edit'){stage='share';return render()}
   if(main.textContent==='Share'){console.log('FB:SHARED-NOW');return}
   console.log('FB:'+JSON.stringify({cap:ed.innerText,d:d.value,t:hh.textContent+':'+mi.textContent+' '+ap.textContent}));
-  setTimeout(()=>location.href='/latest/content_calendar',100);
+  const p=(n)=>['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][n-1], [m,dd,y]=d.value.split('/').map(Number);
+  setTimeout(()=>{const x=document.createElement('div');x.setAttribute('role','dialog');x.style='position:fixed;inset:60px;background:#fff;z-index:20';
+    x.innerHTML='<h2>Reel scheduled</h2><p>Your reel is scheduled to publish on '+p(m)+' '+dd+', '+y+' after it finishes processing.</p><div role="button" onclick="this.parentNode.remove()">Done</div>';document.body.appendChild(x)},1500);
 };
 for (const el of [hh,mi]) { let buf=''; el.addEventListener('focus',()=>buf=''); el.addEventListener('keydown',e=>{ if(/\d/.test(e.key)){buf=(buf+e.key).slice(-2); el.textContent=buf.padStart(2,'0');} }); }
 ap.addEventListener('keydown',e=>{ if(/^[ap]$/i.test(e.key)) ap.textContent=e.key.toUpperCase()+'M'; });
