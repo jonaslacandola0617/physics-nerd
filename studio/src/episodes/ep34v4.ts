@@ -1,0 +1,40 @@
+import {Episode} from '../template/types';
+import words from './ep34v4.words.json';
+
+// EP34 X-Men, Quicksilver's kitchen (13 January): V4. Script episodes/SCRIPTS_V4.md, shot plan episodes/V4_EDIT_PLAN.md.
+// Voice: Aaron (ElevenLabs), volume only, episodes/vo_aaron/. Word times come from ElevenLabs. Renders to renders/ep34_v4.mp4.
+export const ep34v4: Episode = {
+  id: 'ep34v4',
+  title: ['Physics Nerd reacts to', 'X-Men: Days of Future Past'],
+  voiceover: 'ep34/vo_v4.wav',
+  words,
+  emphasis: {yellow: ["thousands"], red: []},
+  beats: [
+    // film moment
+    {kind: 'play', dur: 3, clip: {file: 'ep34/clips/01-stroll_v4.mp4', start: 6, label: "3 s: Quicksilver tastes the flying food (01-stroll)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0.1}]},
+    {kind: 'vo', from: 0, to: 2.71, clip: {file: 'ep34/clips/02-poke_v4.mp4', start: 0, zoom: 0.06, label: "People are shooting and he's trying the soup."}, overlays: [
+      {type: 'arrow', x1: 42, y1: 26, x2: 18, y2: 56, at: 0.64, dur: 1.08},
+      {type: 'meme', file: 'ep34/assets/soup.jpg', emoji: '', corner: 'inset', at: 1.76, dur: 0.91},
+    ]},
+    {kind: 'vo', from: 2.71, to: 5.16, clip: {file: 'ep34/clips/03-walls.mp4', start: 9, zoom: 0.06, label: "For bullets to hang there like that, he has to move"}},
+    {kind: 'vo', from: 5.16, to: 7.95, clip: {file: 'ep34/clips/03-walls.mp4', start: 14, zoom: 0.06, label: "at thousands of miles an hour. In a kitchen."}, overlays: [
+      {type: 'pop', text: "THOUSANDS OF MPH", x: 50, y: 20, at: 0.2, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 7.95, to: 12.38, clip: {file: 'ep34/clips/04-guards.mp4', start: 7, rate: 0.903, zoom: 0.06, label: "That's several sonic booms. Indoors. Next to the good plates."}, overlays: [
+      {type: 'pop', text: "SONIC BOOM", x: 50, y: 20, at: 0.85, dur: 1.6, color: '#FFD60A'},
+    ]},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep34/clips/02-poke_v4.mp4', start: 5, label: "2 s: he moves a guard's arm (02-poke)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0.1}]},
+    {kind: 'vo', from: 12.38, to: 16.87, clip: {file: 'ep34/clips/04-guards.mp4', start: 2, rate: 0.891, zoom: 0.06, label: "No, don't touch the guard. At that speed, a poke is a car accident."}},
+    {kind: 'vo', from: 16.87, to: 20.15, clip: {file: 'ep34/clips/04-guards.mp4', start: 12, zoom: 0.06, label: "He just rearranged a man's whole skeleton for a joke."}},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep34/clips/05-snap_v4.mp4', start: 2.5, label: "2 s: the guards go flying (05-snap)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0.1}]},
+    {kind: 'vo', from: 20.15, to: 26.19, clip: {file: 'ep34/clips/01-stroll_v4.mp4', start: 1, rate: 0.828, zoom: 0.06, label: "And wait. He's got headphones on. The whole room is frozen, but the song is playing at normal speed?"}, overlays: [
+      {type: 'arrow', x1: 78, y1: 30, x2: 55, y2: 48, at: 1.61, dur: 1.7},
+    ]},
+    {kind: 'vo', from: 26.19, to: 29.52, clip: {file: 'ep34/clips/01-stroll_v4.mp4', start: 5, zoom: 0.06, label: "The tape isn't fast. HE'S fast. I believed"}, overlays: [
+      {type: 'stamp', text: "TAPE 1x · HIM 1000x", good: false, at: 1.09, dur: 1.5},
+    ]},
+    {kind: 'vo', from: 29.52, to: 31.76, clip: {file: 'ep34/clips/04-guards.mp4', start: 8, zoom: 0.06, label: "everything else, and the tape is what broke me."}},
+  ],
+};

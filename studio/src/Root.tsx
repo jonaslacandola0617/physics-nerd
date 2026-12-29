@@ -36,10 +36,32 @@ import {ep32} from './episodes/ep32';
 import {ep33} from './episodes/ep33';
 import {ep34} from './episodes/ep34';
 import {ep35} from './episodes/ep35';
+import {ep16v4} from './episodes/ep16v4';
+import {ep17v4} from './episodes/ep17v4';
+import {ep18v4} from './episodes/ep18v4';
+import {ep19v4} from './episodes/ep19v4';
+import {ep20v4} from './episodes/ep20v4';
+import {ep21v4} from './episodes/ep21v4';
+import {ep22v4} from './episodes/ep22v4';
+import {ep23v4} from './episodes/ep23v4';
+import {ep24v4} from './episodes/ep24v4';
+import {ep25v4} from './episodes/ep25v4';
+import {ep26v4} from './episodes/ep26v4';
+import {ep27v4} from './episodes/ep27v4';
+import {ep28v4} from './episodes/ep28v4';
+import {ep29v4} from './episodes/ep29v4';
+import {ep30v4} from './episodes/ep30v4';
+import {ep31v4} from './episodes/ep31v4';
+import {ep32v4} from './episodes/ep32v4';
+import {ep33v4} from './episodes/ep33v4';
+import {ep34v4} from './episodes/ep34v4';
+import {ep35v4} from './episodes/ep35v4';
 import {FPS, Short, episodeFrames} from './template/Short';
 import {Episode} from './template/types';
 
-const episodes: Episode[] = [ep01, ep02, ep03, ep04, ep05, ep06, ep07, ep08, ep09, ep10, ep11, ep12, ep13, ep14, ep15, ep16, ep17, ep18, ep19, ep20, ep21, ep22, ep23, ep24, ep25, ep26, ep27, ep28, ep29, ep30, ep31, ep32, ep33, ep34, ep35];
+const episodes: Episode[] = [ep01, ep02, ep03, ep04, ep05, ep06, ep07, ep08, ep09, ep10, ep11, ep12, ep13, ep14, ep15, ep16, ep17, ep18, ep19, ep20, ep21, ep22, ep23, ep24, ep25, ep26, ep27, ep28, ep29, ep30, ep31, ep32, ep33, ep34, ep35,
+  // V4 (2026-12-29): new scripts, Aaron voice. The versions above stay as they were.
+  ep16v4, ep17v4, ep18v4, ep19v4, ep20v4, ep21v4, ep22v4, ep23v4, ep24v4, ep25v4, ep26v4, ep27v4, ep28v4, ep29v4, ep30v4, ep31v4, ep32v4, ep33v4, ep34v4, ep35v4];
 
 export const Root: React.FC = () => (
   <>

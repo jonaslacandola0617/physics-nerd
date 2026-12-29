@@ -69,3 +69,7 @@ The token gives full access to that Google Drive, so keep it only in the GitHub 
 - `studio/public/epNN/`: vo.mp3, clips/, memes/
 - `tools/fetch_vo.py`: downloads ElevenLabs takes and transcribes them (laptop side)
 - `renders/`: finished videos from the cloud
+
+## V4 versions (2026-12-29)
+Composition ids are `epNNv4`; the output keeps the underscore: `npx remotion render ep32v4 ../renders/ep32_v4.mp4 --crf 20`, then
+`python3 -I tools/master_audio.py renders/ep32_v4.mp4`. Never overwrite `renders/epNN.mp4`. Order: 32, 30, 21, 22, 34, 18, 19, 20, 23, 24, 25, 26, 27, 28, 17, 29, 16, 31, 33, 35.

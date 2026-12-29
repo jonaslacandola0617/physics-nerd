@@ -1,0 +1,41 @@
+import {Episode} from '../template/types';
+import words from './ep20v4.words.json';
+
+// EP20 Interstellar, the giant wave (20 January): V4. Script episodes/SCRIPTS_V4.md, shot plan episodes/V4_EDIT_PLAN.md.
+// Voice: Aaron (ElevenLabs), volume only, episodes/vo_aaron/. Word times come from ElevenLabs. Renders to renders/ep20_v4.mp4.
+export const ep20v4: Episode = {
+  id: 'ep20v4',
+  title: ['Physics Nerd reacts to', 'Interstellar'],
+  voiceover: 'ep20/vo_v4.wav',
+  words,
+  voBedDb: -20,
+  emphasis: {yellow: ["four", "seven", "thirty", "thousand", "two"], red: []},
+  beats: [
+    // film moment
+    {kind: 'play', dur: 3.5, clip: {file: 'ep20/clips/01-waves.mp4', start: 0, label: "3 s: \"Those aren't mountains.\" (01-waves)"}},
+    {kind: 'vo', from: 0, to: 2.28, clip: {file: 'ep20/clips/01-waves.mp4', start: 3.5, rate: 0.789, zoom: 0.06, label: "Then why are we still standing here?"}},
+    {kind: 'vo', from: 2.28, to: 6, clip: {file: 'ep20/clips/03-rolling.mp4', start: 13, rate: 0.914, zoom: 0.06, label: "An hour on this planet is seven years at home. So they"}, overlays: [
+      {type: 'pop', text: "1 HOUR = 7 YEARS", x: 50, y: 20, at: 0.36, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 6, to: 8.08, clip: {file: 'ep20/clips/01-waves.mp4', start: 1, rate: 0.962, label: "walked. Nice and slow."}},
+    {kind: 'vo', from: 8.08, to: 12.94, clip: {file: 'ep20/clips/03-rolling.mp4', start: 0, zoom: 0.06, label: "The wave is fair, though. A black hole that big really could pull an ocean into a bulge."}, overlays: [
+      {type: 'arrow', x1: 50, y1: 78, x2: 50, y2: 43, at: 3.91, dur: 0.9},
+    ]},
+    // film moment
+    {kind: 'play', dur: 2.5, clip: {file: 'ep20/clips/02-wall.mp4', start: 0, label: "2.5 s: the wave rises (02-wall)"}},
+    {kind: 'vo', from: 12.94, to: 17.68, clip: {file: 'ep20/clips/02-wall.mp4', start: 2.5, zoom: 0.06, label: "That's about four thousand feet of water. Under it, the pressure is over two thousand pounds"}, overlays: [
+      {type: 'pop', text: "4,000 FT", x: 50, y: 20, at: 0.74, dur: 1.6, color: '#FFD60A'},
+      {type: 'pop', text: "2,000+ PSI", x: 50, y: 20, at: 3.86, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 17.68, to: 21.13, clip: {file: 'ep20/clips/03-rolling.mp4', start: 1, zoom: 0.06, label: "on every square inch. Your car tire has thirty five."}},
+    {kind: 'vo', from: 21.13, to: 23.5, clip: {file: 'ep20/clips/04-lift.mp4', start: 2, zoom: 0.06, label: "So the only plan is, don't be under it."}},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep20/clips/05-over.mp4', start: 0, label: "2 s: the ship tumbles off the back (05-over)"}},
+    {kind: 'vo', from: 23.5, to: 25.45, clip: {file: 'ep20/clips/04-lift.mp4', start: 11, label: "Okay. They're alive."}},
+    {kind: 'vo', from: 25.45, to: 26.96, clip: {file: 'ep20/clips/05-over.mp4', start: 2, label: "And now they have to wait for the"}},
+    {kind: 'vo', from: 26.96, to: 28.4, clip: {file: 'ep20/clips/06-drain_v4.mp4', start: 0, rate: 0.903, label: "engine to dry. At"}},
+    {kind: 'vo', from: 28.4, to: 31.36, clip: {file: 'ep20/clips/04-lift.mp4', start: 14, zoom: 0.06, label: "seven years an hour. I've had shorter bus rides."}, overlays: [
+      {type: 'pop', text: "7 YEARS AN HOUR", x: 50, y: 20, at: 0.0, dur: 1.6, color: '#FFD60A'},
+    ]},
+  ],
+};

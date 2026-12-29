@@ -1,0 +1,46 @@
+import {Episode} from '../template/types';
+import words from './ep30v4.words.json';
+
+// EP30 The Dark Knight, catching Rachel (6 January): V4. Script episodes/SCRIPTS_V4.md, shot plan episodes/V4_EDIT_PLAN.md.
+// Voice: Aaron (ElevenLabs), volume only, episodes/vo_aaron/. Word times come from ElevenLabs. Renders to renders/ep30_v4.mp4.
+export const ep30v4: Episode = {
+  id: 'ep30v4',
+  title: ['Physics Nerd reacts to', 'The Dark Knight'],
+  voiceover: 'ep30/vo_v4.wav',
+  words,
+  voBedDb: -20,
+  emphasis: {yellow: ["fifty", "forty", "two"], red: []},
+  beats: [
+    // film moment
+    {kind: 'play', dur: 3, clip: {file: 'ep30/clips/01-catch.mp4', start: 0, label: "3 s: Rachel goes out the window, Batman dives (01-catch)"}},
+    {kind: 'vo', from: 0, to: 3.52, clip: {file: 'ep30/clips/03-cape.mp4', start: 1.5, rate: 0.994, zoom: 0.06, label: "He jumped too. Great. Now there's two of them."}, overlays: [
+      {type: 'pop', text: "2 PEOPLE FALLING", x: 50, y: 20, at: 2.57, dur: 0.91, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 3.52, to: 8.82, clip: {file: 'ep30/clips/03-cape.mp4', start: 6, rate: 0.887, zoom: 0.06, label: "Okay, the cape opens. That helps. Let's be nice and say they're down to forty miles an hour."}, overlays: [
+      {type: 'pop', text: "~40 MPH", x: 50, y: 20, at: 4.24, dur: 1.02, color: '#FFD60A'},
+    ]},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep30/clips/01-catch.mp4', start: 4.3, label: "2 s: they hit the taxi (04-impact)"}},
+    {kind: 'vo', from: 8.82, to: 10.48, clip: {file: 'ep30/clips/04-impact.mp4', start: 0, rate: 0.602, label: "Into a taxi."}},
+    {kind: 'vo', from: 10.48, to: 12.72, clip: {file: 'ep30/clips/02-roof.mp4', start: 0, zoom: 0.06, label: "He saved her from the street with a CAR."}, overlays: [
+      {type: 'stamp', text: "SAVED (BY A CAR)", good: false, at: 1.29, dur: 0.91},
+    ]},
+    {kind: 'vo', from: 12.72, to: 15.76, clip: {file: 'ep30/clips/03-cape.mp4', start: 8, rate: 0.888, zoom: 0.06, label: "Forty to zero in about a foot of roof is over fifty"}, overlays: [
+      {type: 'pop', text: "40 to 0 IN 1 FOOT", x: 50, y: 20, at: 0.24, dur: 1.6, color: '#FFD60A'},
+      {type: 'pop', text: "50+ G", x: 50, y: 20, at: 2.64, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 15.76, to: 18.86, clip: {file: 'ep30/clips/02-roof.mp4', start: 1, rate: 0.968, zoom: 0.06, label: "G's. He basically hugged her through a car crash."}, overlays: [
+      {type: 'meme', file: 'ep30/assets/flattened-metal.jpg', emoji: '', corner: 'inset', at: 2.15, dur: 0.91},
+    ]},
+    {kind: 'vo', from: 18.86, to: 21.42, clip: {file: 'ep30/clips/05-driver.mp4', start: 0, rate: 0.781, zoom: 0.06, label: "And look at the driver. He was drinking his coffee."}},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep30/clips/02-roof.mp4', start: 3, label: "2 s: Rachel and Batman on the roof (02-roof)"}},
+    {kind: 'vo', from: 21.42, to: 25.2, clip: {file: 'ep30/clips/02-roof.mp4', start: 5, zoom: 0.06, label: "She's fine. Hair's fine. My back hurts from my chair."}, overlays: [
+      {type: 'arrow', x1: 28, y1: 45, x2: 46, y2: 14, at: 1.14, dur: 1.7},
+    ]},
+    {kind: 'vo', from: 25.2, to: 28.08, clip: {file: 'ep30/clips/03-cape.mp4', start: 0, zoom: 0.06, label: "Hang on. The Joker's still upstairs. With all"}, overlays: [
+      {type: 'arrow', x1: 50, y1: 52, x2: 50, y2: 16, at: 1.76, dur: 1.12},
+    ]},
+    {kind: 'vo', from: 28.08, to: 30.48, clip: {file: 'ep30/clips/01-catch.mp4', start: 0, zoom: 0.06, label: "the guests. Batman? Buddy?"}},
+  ],
+};

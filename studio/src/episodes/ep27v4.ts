@@ -1,0 +1,45 @@
+import {Episode} from '../template/types';
+import words from './ep27v4.words.json';
+
+// EP27 Avengers: Age of Ultron, the flying city (1 February): V4. Script episodes/SCRIPTS_V4.md, shot plan episodes/V4_EDIT_PLAN.md.
+// Voice: Aaron (ElevenLabs), volume only, episodes/vo_aaron/. Word times come from ElevenLabs. Renders to renders/ep27_v4.mp4.
+export const ep27v4: Episode = {
+  id: 'ep27v4',
+  title: ['Physics Nerd reacts to', 'Age of Ultron'],
+  voiceover: 'ep27/vo_v4.wav',
+  words,
+  voBedDb: -20,
+  emphasis: {yellow: [], red: []},
+  beats: [
+    // film moment
+    {kind: 'play', dur: 3, clip: {file: 'ep27/clips/01-lift.mp4', start: 0, label: "3 s: the city tears out of the ground (01-lift)"}},
+    {kind: 'vo', from: 0, to: 3.04, clip: {file: 'ep27/clips/01-lift.mp4', start: 2, zoom: 0.06, label: "He's picking up a city. From the middle."}, overlays: [
+      {type: 'arrow', x1: 50, y1: 80, x2: 50, y2: 50, at: 2.6, dur: 0.9},
+    ]},
+    {kind: 'vo', from: 3.04, to: 4.64, clip: {file: 'ep27/clips/04-under.mp4', start: 8, label: "Has he ever held a pizza?"}, overlays: [
+      {type: 'meme', file: 'ep27/assets/pizza.jpg', emoji: '', corner: 'inset', at: 0.65, dur: 0.91},
+    ]},
+    {kind: 'vo', from: 4.64, to: 8.48, clip: {file: 'ep27/clips/04-under.mp4', start: 9, zoom: 0.06, label: "Rock is great when you squeeze it. It's terrible when you bend it."}, overlays: [
+      {type: 'arrow', x1: 78, y1: 46, x2: 92, y2: 72, at: 3.17, dur: 0.9},
+    ]},
+    {kind: 'vo', from: 8.48, to: 10.93, clip: {file: 'ep27/clips/01-lift.mp4', start: 0, zoom: 0.06, label: "Lift the center, and the edges just break off."}},
+    // film moment
+    {kind: 'play', dur: 2.5, clip: {file: 'ep27/clips/04-under.mp4', start: 5, label: "2.5 s: debris falling from the slab (03-wide)"}},
+    {kind: 'vo', from: 10.93, to: 13.87, clip: {file: 'ep27/clips/03-wide.mp4', start: 0, zoom: 0.06, label: "See? There goes a street. Somebody parked there."}, overlays: [
+      {type: 'arrow', x1: 56, y1: 48, x2: 80, y2: 72, at: 1.99, dur: 0.9},
+    ]},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep27/clips/04-under.mp4', start: 0.8, label: "2 s: the underside (04-under)"}},
+    {kind: 'vo', from: 13.87, to: 16.64, clip: {file: 'ep27/clips/02-float.mp4', start: 0, zoom: 0.06, label: "And the whole city stays perfectly level."}, overlays: [
+      {type: 'pop', text: "PERFECTLY LEVEL", x: 50, y: 20, at: 2.17, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 16.64, to: 18.74, clip: {file: 'ep27/clips/01-lift.mp4', start: 2, label: "My table wobbles with a napkin under it."}},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep27/clips/05-blast.mp4', start: 4, label: "2 s: the core breaks up (05-blast)"}},
+    {kind: 'vo', from: 18.74, to: 22.08, clip: {file: 'ep27/clips/05-blast.mp4', start: 0, zoom: 0.06, label: "Then the good guys fix it. By blowing it up. In the"}},
+    {kind: 'vo', from: 22.08, to: 23.49, clip: {file: 'ep27/clips/05-blast.mp4', start: 6, label: "sky. Above the ground."}, overlays: [
+      {type: 'pop', text: "ABOVE THE GROUND", x: 50, y: 20, at: 0.46, dur: 0.91, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 23.49, to: 26.56, clip: {file: 'ep27/clips/06-ultron.mp4', start: 1, zoom: 0.06, label: "So now it's raining downtown. Take an umbrella."}},
+  ],
+};

@@ -1,0 +1,47 @@
+import {Episode} from '../template/types';
+import words from './ep29v4.words.json';
+
+// EP29 F9, the car in space (8 February): V4. Script episodes/SCRIPTS_V4.md, shot plan episodes/V4_EDIT_PLAN.md.
+// Voice: Aaron (ElevenLabs), volume only, episodes/vo_aaron/. Word times come from ElevenLabs. Renders to renders/ep29_v4.mp4.
+export const ep29v4: Episode = {
+  id: 'ep29v4',
+  title: ['Physics Nerd reacts to', 'F9'],
+  voiceover: 'ep29/vo_v4.wav',
+  words,
+  voBedDb: -20,
+  emphasis: {yellow: ["thousand"], red: ["diving"]},
+  beats: [
+    // film moment
+    {kind: 'play', dur: 3, clip: {file: 'ep29/clips/01-boost.mp4', start: 0, label: "3 s: the car fires its rocket over Earth (01-boost)"}},
+    {kind: 'vo', from: 0, to: 5.24, clip: {file: 'ep29/clips/03-space.mp4', start: 8, rate: 0.515, zoom: 0.06, label: "Okay. I'm just going to say what I see. It's a Pontiac. In space."}, overlays: [
+      {type: 'pop', text: "PONTIAC", x: 50, y: 20, at: 3.4, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 5.24, to: 11.94, clip: {file: 'ep29/clips/03-space.mp4', start: 0, rate: 0.597, zoom: 0.06, label: "To stay up there you need to go seventeen thousand miles an hour. Sideways. My car shakes at seventy."}, overlays: [
+      {type: 'pop', text: "17,000 MPH, SIDEWAYS", x: 50, y: 20, at: 1.72, dur: 1.6, color: '#FFD60A'},
+      {type: 'arrow', x1: 28, y1: 18, x2: 76, y2: 18, at: 4.08, dur: 1.7},
+    ]},
+    // film moment
+    {kind: 'play', dur: 2.5, clip: {file: 'ep29/clips/02-float.mp4', start: 0, label: "2.5 s: the taped car floating (02-float)"}},
+    {kind: 'vo', from: 11.94, to: 13.26, clip: {file: 'ep29/clips/02-float.mp4', start: 0.5, label: "Is that duct tape?"}, overlays: [
+      {type: 'arrow', x1: 80, y1: 74, x2: 52, y2: 50, at: 0.37, dur: 0.9},
+    ]},
+    {kind: 'vo', from: 13.26, to: 16.24, clip: {file: 'ep29/clips/03-space.mp4', start: 5, zoom: 0.06, label: "The air inside pushes out on that windshield with over ten"}},
+    {kind: 'vo', from: 16.24, to: 18.81, clip: {file: 'ep29/clips/03-space.mp4', start: 12, rate: 0.778, zoom: 0.06, label: "tons. Tape can't hold my gift wrapping."}, overlays: [
+      {type: 'pop', text: "10+ TONS OUTWARD", x: 50, y: 20, at: 0.0, dur: 1.6, color: '#FFD60A'},
+    ]},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep29/clips/05-helmet.mp4', start: 0, label: "2 s: Roman in his helmet (05-helmet)"}},
+    {kind: 'vo', from: 18.81, to: 22.67, clip: {file: 'ep29/clips/05-helmet.mp4', start: 1, rate: 0.777, zoom: 0.06, label: "And those are DIVING suits. Those keep the pressure out."}},
+    {kind: 'vo', from: 22.67, to: 24.53, clip: {file: 'ep29/clips/03-space.mp4', start: 14, rate: 0.968, label: "Up here you need it to stay in."}},
+    {kind: 'vo', from: 24.53, to: 25.6, clip: {file: 'ep29/clips/03-space.mp4', start: 4, rate: 0.935, label: "So they've got the right"}},
+    {kind: 'vo', from: 25.6, to: 27.11, clip: {file: 'ep29/clips/05-helmet.mp4', start: 2, label: "idea, inside out."}},
+    // film moment
+    {kind: 'play', dur: 2, clip: {file: 'ep29/clips/06-smash.mp4', start: 0.5, label: "2 s: they hit the satellite (06-smash)"}},
+    {kind: 'vo', from: 27.11, to: 28.8, clip: {file: 'ep29/clips/03-space.mp4', start: 12, label: "Then the magnets don't"}, overlays: [
+      {type: 'pop', text: "MAGNETS: NO", x: 50, y: 20, at: 0.77, dur: 1.6, color: '#FFD60A'},
+    ]},
+    {kind: 'vo', from: 28.8, to: 31.84, clip: {file: 'ep29/clips/06-smash.mp4', start: 1.5, zoom: 0.06, label: "work. So the backup plan is... hit it with the car."}, overlays: [
+      {type: 'stamp', text: "PLAN B", good: false, at: 1.2, dur: 1.5},
+    ]},
+  ],
+};
