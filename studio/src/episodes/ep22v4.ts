@@ -12,33 +12,33 @@ export const ep22v4: Episode = {
   emphasis: {yellow: ["eighteen", "hundred", "two"], red: []},
   beats: [
     // film moment
-    {kind: 'play', dur: 3, clip: {file: 'ep22/clips/03-shot.mp4', start: 4, label: "3 s: the agent fires, Neo leans back (03-shot)"}},
-    {kind: 'vo', from: 0, to: 1.68, clip: {file: 'ep22/clips/03-shot.mp4', start: 0, label: "I know it's a simulation."}, overlays: [
-      {type: 'pop', text: "SIMULATION. YES.", x: 50, y: 20, at: 0.72, dur: 1.6, color: '#FFD60A'},
+    {kind: 'play', dur: 3, clip: {file: 'ep22/clips/film1_v4.mp4', start: 0, label: "03-shot 4-7: 3 s: the agent fires, Neo leans back (03-shot)"}},
+    {kind: 'vo', from: 0, to: 1.62, clip: {file: 'ep22/clips/03-shot.mp4', start: 0, label: "I know it's a simulation."}, overlays: [
+      {type: 'pop', text: "SIMULATION. YES.", x: 50, y: 20, at: 0.67, dur: 1.6, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 1.68, to: 2.79, clip: {file: 'ep22/clips/03-shot.mp4', start: 2, label: "Let me have this."}},
-    {kind: 'vo', from: 2.79, to: 4.96, clip: {file: 'ep22/clips/03-shot.mp4', start: 2, label: "That bullet crosses the roof in about eighteen"}, overlays: [
-      {type: 'pop', text: "BULLET: 18 MS", x: 50, y: 20, at: 1.77, dur: 1.6, color: '#FFD60A'},
+    {kind: 'vo', from: 1.62, to: 2.79, clip: {file: 'ep22/clips/03-shot.mp4', start: 2, label: "Let me have this."}},
+    {kind: 'vo', from: 2.79, to: 4.89, clip: {file: 'ep22/clips/03-shot.mp4', start: 2, label: "That bullet crosses the roof in about eighteen"}, overlays: [
+      {type: 'pop', text: "BULLET: 18 MS", x: 50, y: 20, at: 1.67, dur: 1.6, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 4.96, to: 8.8, clip: {file: 'ep22/clips/01-dodge.mp4', start: 0, zoom: 0.06, label: "milliseconds. Your brain needs around two hundred to notice a loud noise."}, overlays: [
-      {type: 'pop', text: "YOUR BRAIN: 200 MS", x: 50, y: 20, at: 2.04, dur: 1.6, color: '#FFD60A'},
+    {kind: 'vo', from: 4.89, to: 8.8, clip: {file: 'ep22/clips/01-dodge.mp4', start: 0, zoom: 0.06, label: "milliseconds. Your brain needs around two hundred to notice a loud noise."}, overlays: [
+      {type: 'pop', text: "YOUR BRAIN: 200 MS", x: 50, y: 20, at: 2.01, dur: 1.6, color: '#FFD60A'},
     ]},
     {kind: 'vo', from: 8.8, to: 12.22, clip: {file: 'ep22/clips/01-dodge.mp4', start: 4, rate: 0.877, zoom: 0.06, label: "So right now, Neo should still be thinking, huh."}},
     // film moment
-    {kind: 'play', dur: 2.5, clip: {file: 'ep22/clips/04-bullets.mp4', start: 0.5, label: "2.5 s: bullets rippling past (04-bullets)"}},
+    {kind: 'play', dur: 2.5, clip: {file: 'ep22/clips/film2_v4.mp4', start: 0, label: "04-bullets 0.5-3: 2.5 s: bullets rippling past (04-bullets)"}},
     {kind: 'vo', from: 12.22, to: 17.76, clip: {file: 'ep22/clips/01-dodge.mp4', start: 5, rate: 0.812, zoom: 0.06, label: "And look at his feet. Everything he owns is behind his heels. What's holding him up? Confidence?"}, overlays: [
-      {type: 'arrow', x1: 52, y1: 52, x2: 52, y2: 82, at: 0.74, dur: 1.7},
-      {type: 'pop', text: "BALANCE POINT", x: 50, y: 20, at: 2.9, dur: 1.6, color: '#FFD60A'},
+      {type: 'arrow', x1: 52, y1: 52, x2: 52, y2: 82, at: 0.64, dur: 1.7},
+      {type: 'pop', text: "BALANCE POINT", x: 50, y: 20, at: 2.82, dur: 1.6, color: '#FFD60A'},
     ]},
     {kind: 'vo', from: 17.76, to: 21.09, clip: {file: 'ep22/clips/04-bullets.mp4', start: 0.5, zoom: 0.06, label: "Try it at home. You'll be on the floor before your arms do the cool thing."}, overlays: [
-      {type: 'meme', file: 'ep22/assets/plank.jpg', emoji: '', corner: 'inset', at: 0.48, dur: 1.5},
+      {type: 'meme', file: 'ep22/assets/plank.jpg', emoji: '', corner: 'inset', at: 0.42, dur: 1.5},
     ]},
     // film moment
-    {kind: 'play', dur: 2, clip: {file: 'ep22/clips/05-fall.mp4', start: 0.5, label: "2 s: Neo drops onto the roof (05-fall)"}},
-    {kind: 'vo', from: 21.09, to: 23.64, clip: {file: 'ep22/clips/05-fall.mp4', start: 3, zoom: 0.06, label: "There it is. Gravity remembered him."}},
-    {kind: 'vo', from: 23.64, to: 26.4, clip: {file: 'ep22/clips/05-fall.mp4', start: 4.2, rate: 0.507, zoom: 0.06, label: "And after all that, he STILL got hit. Best"}, overlays: [
-      {type: 'meme', file: 'ep22/assets/limbo.jpg', emoji: '', corner: 'inset', at: 2.68, dur: 1.5},
+    {kind: 'play', dur: 2, clip: {file: 'ep22/clips/film3_v4.mp4', start: 0, label: "05-fall 0.5-2.5: 2 s: Neo drops onto the roof (05-fall)"}},
+    {kind: 'vo', from: 21.09, to: 23.58, clip: {file: 'ep22/clips/05-fall.mp4', start: 3, zoom: 0.06, label: "There it is. Gravity remembered him."}},
+    {kind: 'vo', from: 23.58, to: 26.3, clip: {file: 'ep22/clips/05-fall.mp4', start: 4.2, rate: 0.515, zoom: 0.06, label: "And after all that, he STILL got hit. Best"}, overlays: [
+      {type: 'meme', file: 'ep22/assets/limbo.jpg', emoji: '', corner: 'inset', at: 2.64, dur: 1.5},
     ]},
-    {kind: 'vo', from: 26.4, to: 28.8, clip: {file: 'ep22/clips/05-fall.mp4', start: 1.95, rate: 0.521, zoom: 0.06, label: "limbo of all time, and it didn't work."}},
+    {kind: 'vo', from: 26.3, to: 28.8, clip: {file: 'ep22/clips/05-fall.mp4', start: 1.95, rate: 0.500, zoom: 0.06, label: "limbo of all time, and it didn't work."}},
   ],
 };

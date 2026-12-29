@@ -12,32 +12,32 @@ export const ep18v4: Episode = {
   emphasis: {yellow: ["forty", "two"], red: ["asleep"]},
   beats: [
     // film moment
-    {kind: 'play', dur: 2.5, clip: {file: 'ep18/clips/01-hang.mp4', start: 0, label: "3 s: the van falls past the bridge (01-hang)"}},
-    {kind: 'vo', from: 0, to: 1.6, clip: {file: 'ep18/clips/04-fall.mp4', start: 0, label: "So the plan to wake up"}, overlays: [
-      {type: 'meme', file: 'ep18/assets/nap.jpg', emoji: '', corner: 'inset', at: 0.88, dur: 1.5},
+    {kind: 'play', dur: 2.5, clip: {file: 'ep18/clips/film1_v4.mp4', start: 0, label: "01-hang 0-2.5: 3 s: the van falls past the bridge (01-hang)"}},
+    {kind: 'vo', from: 0, to: 1.42, clip: {file: 'ep18/clips/04-fall.mp4', start: 0, label: "So the plan to wake up"}, overlays: [
+      {type: 'meme', file: 'ep18/assets/nap.jpg', emoji: '', corner: 'inset', at: 0.81, dur: 1.5},
     ]},
-    {kind: 'vo', from: 1.6, to: 3.8, clip: {file: 'ep18/clips/04-fall.mp4', start: 4, rate: 0.909, label: "is... a car accident."}, overlays: [
-      {type: 'meme', file: 'ep26/assets/crash-barrier.jpg', emoji: '', corner: 'inset', at: 1.25, dur: 0.91},
+    {kind: 'vo', from: 1.42, to: 3.8, clip: {file: 'ep18/clips/04-fall.mp4', start: 4, rate: 0.840, zoom: 0.06, label: "is... a car accident."}, overlays: [
+      {type: 'meme', file: 'ep26/assets/crash-barrier.jpg', emoji: '', corner: 'inset', at: 1.43, dur: 0.91},
     ]},
     {kind: 'vo', from: 3.8, to: 10.33, clip: {file: 'ep18/clips/02-zerog.mp4', start: 0, rate: 0.919, zoom: 0.06, label: "I'll give Nolan this one. When the van falls, everyone inside is weightless. So the floating hotel makes sense."}, overlays: [
-      {type: 'pop', text: "FREE FALL = WEIGHTLESS", x: 50, y: 20, at: 4.0, dur: 1.6, color: '#FFD60A'},
+      {type: 'pop', text: "FREE FALL = WEIGHTLESS", x: 50, y: 20, at: 3.84, dur: 1.6, color: '#FFD60A'},
     ]},
     // film moment
-    {kind: 'play', dur: 2.5, clip: {file: 'ep18/clips/02-zerog.mp4', start: 4, label: "2.5 s: the crew floating (02-zerog)"}},
+    {kind: 'play', dur: 2.5, clip: {file: 'ep18/clips/film2_v4.mp4', start: 0, label: "02-zerog 4-6.5: 2.5 s: the crew floating (02-zerog)"}},
     {kind: 'vo', from: 10.33, to: 13.96, clip: {file: 'ep18/clips/02-zerog.mp4', start: 6.8, rate: 0.882, zoom: 0.06, label: "Look at them. Peaceful. Tied up like groceries."}},
-    {kind: 'vo', from: 13.96, to: 15.84, clip: {file: 'ep18/clips/01-hang.mp4', start: 0, label: "That real drop takes about two"}, overlays: [
-      {type: 'pop', text: "REAL FALL: ~2 S", x: 50, y: 20, at: 1.64, dur: 1.6, color: '#FFD60A'},
+    {kind: 'vo', from: 13.96, to: 15.73, clip: {file: 'ep18/clips/01-hang.mp4', start: 0, label: "That real drop takes about two"}, overlays: [
+      {type: 'pop', text: "REAL FALL: ~2 S", x: 50, y: 20, at: 1.48, dur: 1.6, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 15.84, to: 18.6, clip: {file: 'ep18/clips/04-fall.mp4', start: 0, zoom: 0.06, label: "seconds. Nolan makes it last half the movie."}},
+    {kind: 'vo', from: 15.73, to: 18.6, clip: {file: 'ep18/clips/04-fall.mp4', start: 0, zoom: 0.06, label: "seconds. Nolan makes it last half the movie."}},
     // film moment
-    {kind: 'play', dur: 2, clip: {file: 'ep18/clips/03-impact.mp4', start: 0.5, label: "2 s: the splash (03-impact)"}},
-    {kind: 'vo', from: 18.6, to: 22.52, clip: {file: 'ep18/clips/03-impact.mp4', start: 2.5, rate: 0.816, zoom: 0.06, label: "And that's water at forty miles an hour. At that speed, water doesn't"}, overlays: [
-      {type: 'pop', text: "40 MPH", x: 50, y: 20, at: 1.28, dur: 1.6, color: '#FFD60A'},
-      {type: 'meme', file: 'ep18/assets/belly-flop.jpg', emoji: '', corner: 'inset', at: 3.84, dur: 1.5},
+    {kind: 'play', dur: 2, clip: {file: 'ep18/clips/film3_v4.mp4', start: 0, label: "03-impact 0.5-2.5: 2 s: the splash (03-impact)"}},
+    {kind: 'vo', from: 18.6, to: 22.4, clip: {file: 'ep18/clips/03-impact.mp4', start: 2.5, rate: 0.842, zoom: 0.06, label: "And that's water at forty miles an hour. At that speed, water doesn't"}, overlays: [
+      {type: 'pop', text: "40 MPH", x: 50, y: 20, at: 1.2, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep18/assets/belly-flop.jpg', emoji: '', corner: 'inset', at: 3.72, dur: 1.5},
     ]},
-    {kind: 'vo', from: 22.52, to: 24.21, clip: {file: 'ep18/clips/04-fall.mp4', start: 6, rate: 0.888, label: "move over. It hits back."}},
+    {kind: 'vo', from: 22.4, to: 24.21, clip: {file: 'ep18/clips/04-fall.mp4', start: 6, rate: 0.829, label: "move over. It hits back."}},
     {kind: 'vo', from: 24.21, to: 26.52, clip: {file: 'ep18/clips/02-zerog.mp4', start: 8, zoom: 0.06, label: "Nobody braced. They're ASLEEP."}, overlays: [
-      {type: 'pop', text: "NOBODY BRACED", x: 50, y: 20, at: 0.67, dur: 1.6, color: '#FFD60A'},
+      {type: 'pop', text: "NOBODY BRACED", x: 50, y: 20, at: 0.54, dur: 1.6, color: '#FFD60A'},
     ]},
     {kind: 'vo', from: 26.52, to: 31.28, clip: {file: 'ep18/clips/05-wake.mp4', start: 0, rate: 0.987, zoom: 0.06, label: "Then they wake up underwater, totally calm. I wake up worse than that on Mondays."}},
   ],
