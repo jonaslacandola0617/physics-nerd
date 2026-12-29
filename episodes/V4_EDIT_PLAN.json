@@ -1,0 +1,3850 @@
+{
+ "made": "2026-12-29",
+ "note": "shots = [clip, from, to] in seconds; visuals end with @word = the spoken word they start on; est = estimated seconds",
+ "episodes": [
+  {
+   "ep": 32,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-desert",
+       8.5,
+       11.5
+      ]
+     ],
+     "cue": "3 s: he steps out onto the ledge (04-desert)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 1,
+     "shots": [
+      [
+       "04-desert",
+       11.5,
+       15.5
+      ]
+     ],
+     "visuals": [
+      "zoom: slow push to the drop"
+     ],
+     "voice": "[tired] No. Nope. Go back inside.",
+     "caption": "No. Nope. Go back inside."
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.75,
+     "shots": [
+      [
+       "01-slap",
+       0.0,
+       2.4
+      ],
+      [
+       "02-hang",
+       0.0,
+       4.1
+      ]
+     ],
+     "visuals": [
+      "photo gecko-foot.jpg @pads",
+      "new:climbing-wall-of-glass.jpg (plain tall glass facade) @glass",
+      "num:\"STANFORD, 2014\" @Stanford"
+     ],
+     "voice": "[casual] The gloves are the believable part. Stanford made climbing pads like that, and a guy really went up a glass wall.",
+     "caption": "The gloves are the believable part. Stanford made climbing pads like that, and a guy really went up a glass wall."
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 1,
+     "shots": [
+      [
+       "04-desert",
+       0.0,
+       4.5
+      ]
+     ],
+     "visuals": [
+      "new:dusty-window.jpg (finger mark in window dust) @desert"
+     ],
+     "voice": "[dry] Clean glass, though. This building is in a desert.",
+     "caption": "Clean glass, though. This building is in a desert."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-slap",
+       5.0,
+       7.0
+      ]
+     ],
+     "cue": "2 s: he throws a glove away (01-slap)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.8,
+     "shots": [
+      [
+       "01-slap",
+       7.0,
+       9.7
+      ],
+      [
+       "03-climb",
+       20.0,
+       22.0
+      ]
+     ],
+     "visuals": [
+      "num:\"1 GLOVE LEFT\" @HALF"
+     ],
+     "voice": "[annoyed] One glove died, so he threw it away. That was HALF the plan, man.",
+     "caption": "One glove died, so he threw it away. That was HALF the plan, man."
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 1,
+     "shots": [
+      [
+       "03-climb",
+       22.0,
+       27.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to his bare hand @sweaty"
+     ],
+     "voice": "Now it's one glove and one sweaty hand. On a window.",
+     "caption": "Now it's one glove and one sweaty hand. On a window."
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 1,
+     "shots": [
+      [
+       "05-glove",
+       2.0,
+       6.0
+      ],
+      [
+       "05-glove",
+       10.5,
+       12.5
+      ]
+     ],
+     "visuals": [
+      "arrow:straight down along the arm @down",
+      "new:laundry-on-a-line.jpg @laundry"
+     ],
+     "voice": "And those pads grip when you pull straight down. He's swinging around like laundry.",
+     "caption": "And those pads grip when you pull straight down. He's swinging around like laundry."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-glove",
+       7.0,
+       9.0
+      ]
+     ],
+     "cue": "2 s: his legs kicking (05-glove)"
+    },
+    {
+     "kind": "vo",
+     "est": 6.3,
+     "rate": 0.63,
+     "shots": [
+      [
+       "06-swing",
+       6.0,
+       10.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the window frame @frame"
+     ],
+     "voice": "[exasperated] Now he's jumping for the window. And he hits the frame. Of course he does.",
+     "caption": "Now he's jumping for the window. And he hits the frame. Of course he does."
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 1,
+     "shots": [
+      [
+       "02-hang",
+       1.0,
+       4.1
+      ],
+      [
+       "06-swing",
+       1.2,
+       4.0
+      ],
+      [
+       "06-swing",
+       11.0,
+       14.0
+      ]
+     ],
+     "visuals": [
+      "num:\"REALLY HIM (ON A CABLE)\" @building",
+      "new:empty-chair.jpg @sit"
+     ],
+     "voice": "[quietly] Worst part? Tom Cruise really hung off that building. For a movie. [sighs] I need to sit down.",
+     "caption": "Worst part? Tom Cruise really hung off that building. For a movie. I need to sit down."
+    }
+   ],
+   "notes": [
+    "The scene has the glove dying, the throw and the frame hit: all three jokes match the picture.",
+    "\"Really hung off that building\" is true, but he was on a cable. The small label keeps it honest."
+   ],
+   "photosToFind": [
+    "climbing-wall-of-glass.jpg (plain tall glass facade)",
+    "dusty-window.jpg (finger mark in window dust)",
+    "laundry-on-a-line.jpg",
+    "empty-chair.jpg"
+   ]
+  },
+  {
+   "ep": 30,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-catch",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: Rachel goes out the window, Batman dives (01-catch)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 0.9,
+     "shots": [
+      [
+       "03-cape",
+       1.5,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "num:\"2 PEOPLE FALLING\" @two"
+     ],
+     "voice": "[deadpan] He jumped too. Great. Now there's two of them.",
+     "caption": "He jumped too. Great. Now there's two of them."
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.63,
+     "shots": [
+      [
+       "03-cape",
+       6.0,
+       10.7
+      ]
+     ],
+     "visuals": [
+      "arrow:to the open cape @opens",
+      "num:\"~40 MPH\" @forty"
+     ],
+     "voice": "[hopeful] Okay, the cape opens. That helps. Let's be nice and say they're down to forty miles an hour.",
+     "caption": "Okay, the cape opens. That helps. Let's be nice and say they're down to forty miles an hour."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-catch",
+       4.3,
+       6.3
+      ]
+     ],
+     "cue": "2 s: they hit the taxi (04-impact)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 0.78,
+     "shots": [
+      [
+       "04-impact",
+       0.0,
+       1.0
+      ],
+      [
+       "02-roof",
+       0.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "photo taxi.jpg @taxi",
+      "stamp:\"SAVED (BY A CAR)\" @CAR"
+     ],
+     "voice": "[wincing] Into a taxi. He saved her from the street with a CAR.",
+     "caption": "Into a taxi. He saved her from the street with a CAR."
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.66,
+     "shots": [
+      [
+       "03-cape",
+       8.0,
+       10.7
+      ],
+      [
+       "02-roof",
+       1.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"40 to 0 IN 1 FOOT\" @Forty",
+      "num:\"50+ G\" @fifty",
+      "photo flattened-metal.jpg @crash"
+     ],
+     "voice": "Forty to zero in about a foot of roof is over fifty G's. He basically hugged her through a car crash.",
+     "caption": "Forty to zero in about a foot of roof is over fifty G's. He basically hugged her through a car crash."
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.7,
+     "shots": [
+      [
+       "05-driver",
+       0.0,
+       2.0
+      ],
+      [
+       "04-impact",
+       0.0,
+       1.0
+      ]
+     ],
+     "visuals": [
+      "new:spilled-coffee.jpg @coffee"
+     ],
+     "voice": "[sympathetic] And look at the driver. He was drinking his coffee.",
+     "caption": "And look at the driver. He was drinking his coffee."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-roof",
+       3.0,
+       5.0
+      ]
+     ],
+     "cue": "2 s: Rachel and Batman on the roof (02-roof)"
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 1,
+     "shots": [
+      [
+       "02-roof",
+       5.0,
+       10.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to her hair @Hair's",
+      "new:office-chair.jpg @chair"
+     ],
+     "voice": "She's fine. Hair's fine. My back hurts from my chair.",
+     "caption": "She's fine. Hair's fine. My back hurts from my chair."
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 1,
+     "shots": [
+      [
+       "03-cape",
+       0.0,
+       3.0
+      ],
+      [
+       "01-catch",
+       0.0,
+       2.5
+      ]
+     ],
+     "visuals": [
+      "arrow:up at the window @upstairs",
+      "new:party-guests-with-champagne.jpg @guests"
+     ],
+     "voice": "[realizing] Hang on. The Joker's still upstairs. With all the guests. [flat] Batman? Buddy?",
+     "caption": "Hang on. The Joker's still upstairs. With all the guests. Batman? Buddy?"
+    }
+   ],
+   "notes": [
+    "`04-impact` is only 1.0 s long, so the 2 s film moment uses `01-catch` 4.3-6.3 (same crash, longer).",
+    "There is no clip of the Joker or the guests. The last line plays over the broken window plus a photo.",
+    "These clips are very dark. Labels must be bright; check them on a phone."
+   ],
+   "photosToFind": [
+    "spilled-coffee.jpg",
+    "office-chair.jpg",
+    "party-guests-with-champagne.jpg"
+   ]
+  },
+  {
+   "ep": 21,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-fridge",
+       1.0,
+       4.0
+      ]
+     ],
+     "cue": "3 s: Indy climbs into the fridge (02-fridge)"
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.7,
+     "shots": [
+      [
+       "02-fridge",
+       3.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "photo fridge-1950s.jpg @fridge",
+      "photo mushroom-cloud.jpg @bomb"
+     ],
+     "voice": "[slowly] There's a nuclear bomb outside, and he's emptying the fridge.",
+     "caption": "There's a nuclear bomb outside, and he's emptying the fridge."
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.51,
+     "shots": [
+      [
+       "02-fridge",
+       4.0,
+       7.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the LEAD LINED plate @lead",
+      "stamp:\"I'LL ALLOW IT\" @allow"
+     ],
+     "voice": "[grudging] Fine. It's lead lined. That would block some of the radiation. I'll allow it.",
+     "caption": "Fine. It's lead lined. That would block some of the radiation. I'll allow it."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-launch",
+       1.3,
+       3.8
+      ]
+     ],
+     "cue": "2.5 s: the fridge flies past the car (01-launch)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 0.74,
+     "shots": [
+      [
+       "01-launch",
+       3.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the fridge in the sky @passed"
+     ],
+     "voice": "[shocked] The fridge just passed a car!",
+     "caption": "The fridge just passed a car!"
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.92,
+     "shots": [
+      [
+       "03-blast",
+       7.0,
+       15.0
+      ]
+     ],
+     "visuals": [
+      "num:\"~9 G: PILOTS BLACK OUT\" @nine",
+      "photo fighter-jet (ep26/fighter-jet.jpg) @pilots",
+      "new:vegetable-drawer.jpg @vegetable"
+     ],
+     "voice": "Fighter pilots start blacking out around nine G's. This is way past that, and his seat belt is a vegetable drawer.",
+     "caption": "Fighter pilots start blacking out around nine G's. This is way past that, and his seat belt is a vegetable drawer."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-launch",
+       7.0,
+       9.0
+      ]
+     ],
+     "cue": "2 s: the fridge slams and tumbles (04-tumble)"
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.86,
+     "shots": [
+      [
+       "04-tumble",
+       0.0,
+       3.7
+      ]
+     ],
+     "visuals": [
+      "photo smoothie.jpg @smoothie",
+      "new:drinking-straw.jpg @straw"
+     ],
+     "voice": "[wincing] Now it's bouncing. He's a smoothie. Somebody bring a straw.",
+     "caption": "Now it's bouncing. He's a smoothie. Somebody bring a straw."
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 1,
+     "shots": [
+      [
+       "05-cloud",
+       0.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "photo fedora.jpg @hat"
+     ],
+     "voice": "[flat] He's fine. He's got his hat.",
+     "caption": "He's fine. He's got his hat."
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.76,
+     "shots": [
+      [
+       "05-cloud",
+       0.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "zoom: slow push to Indy and the cloud",
+      "arrow:to the cloud @cloud"
+     ],
+     "voice": "[tired] And now he's just standing there, looking at the mushroom cloud. Sir. That's the part the fridge was FOR.",
+     "caption": "And now he's just standing there, looking at the mushroom cloud. Sir. That's the part the fridge was FOR."
+    }
+   ],
+   "notes": [
+    "The cue \"Indy climbs into the fridge\" isn't in the clip: he empties it. That suits the first line, so nothing is lost.",
+    "`04-tumble` has no fridge in it (dust, then Indy crawling). The crash moment uses `01-launch` 7-9, where the fridge hits the ground.",
+    "9 G is about where trained pilots in G-suits struggle; people without training pass out nearer 5. The line is fair as written."
+   ],
+   "photosToFind": [
+    "vegetable-drawer.jpg",
+    "drinking-straw.jpg"
+   ]
+  },
+  {
+   "ep": 22,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-shot",
+       4.0,
+       7.0
+      ]
+     ],
+     "cue": "3 s: the agent fires, Neo leans back (03-shot)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 1,
+     "shots": [
+      [
+       "03-shot",
+       0.0,
+       2.0
+      ],
+      [
+       "06-look",
+       0.0,
+       3.4
+      ]
+     ],
+     "visuals": [
+      "num:\"SIMULATION. YES.\" @simulation"
+     ],
+     "voice": "[preemptive] I know it's a simulation. Let me have this.",
+     "caption": "I know it's a simulation. Let me have this."
+    },
+    {
+     "kind": "vo",
+     "est": 8.3,
+     "rate": 0.84,
+     "shots": [
+      [
+       "03-shot",
+       2.0,
+       5.0
+      ],
+      [
+       "01-dodge",
+       0.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"BULLET: 18 MS\" @eighteen",
+      "num:\"YOUR BRAIN: 200 MS\" @two",
+      "new:human-brain-model.jpg @brain"
+     ],
+     "voice": "That bullet crosses the roof in about eighteen milliseconds. Your brain needs around two hundred to notice a loud noise.",
+     "caption": "That bullet crosses the roof in about eighteen milliseconds. Your brain needs around two hundred to notice a loud noise."
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 0.77,
+     "shots": [
+      [
+       "01-dodge",
+       4.0,
+       7.0
+      ]
+     ],
+     "visuals": [
+      "zoom: push on Neo's face"
+     ],
+     "voice": "[dry] So right now, Neo should still be thinking, huh.",
+     "caption": "So right now, Neo should still be thinking, huh."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-bullets",
+       0.5,
+       3.0
+      ]
+     ],
+     "cue": "2.5 s: bullets rippling past (04-bullets)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.63,
+     "shots": [
+      [
+       "01-dodge",
+       5.0,
+       9.5
+      ]
+     ],
+     "visuals": [
+      "arrow:down through his heels @feet",
+      "num:\"BALANCE POINT\" @heels"
+     ],
+     "voice": "[suspicious] And look at his feet. Everything he owns is behind his heels. What's holding him up? Confidence?",
+     "caption": "And look at his feet. Everything he owns is behind his heels. What's holding him up? Confidence?"
+    },
+    {
+     "kind": "vo",
+     "est": 6.7,
+     "rate": 0.67,
+     "shots": [
+      [
+       "04-bullets",
+       0.5,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "photo plank.jpg @home",
+      "new:man-fallen-on-floor.jpg @floor"
+     ],
+     "voice": "Try it at home. You'll be on the floor before your arms do the cool thing.",
+     "caption": "Try it at home. You'll be on the floor before your arms do the cool thing."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-fall",
+       0.5,
+       2.5
+      ]
+     ],
+     "cue": "2 s: Neo drops onto the roof (05-fall)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 1,
+     "shots": [
+      [
+       "05-fall",
+       3.0,
+       6.6
+      ]
+     ],
+     "visuals": [
+      "arrow:down @Gravity"
+     ],
+     "voice": "[amused] There it is. Gravity remembered him.",
+     "caption": "There it is. Gravity remembered him."
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.59,
+     "shots": [
+      [
+       "05-fall",
+       1.9,
+       3.5
+      ],
+      [
+       "05-fall",
+       4.0,
+       6.6
+      ]
+     ],
+     "visuals": [
+      "arrow:to the bullet mark @hit",
+      "photo limbo.jpg @limbo"
+     ],
+     "voice": "And after all that, he STILL got hit. Best limbo of all time, and it didn't work.",
+     "caption": "And after all that, he STILL got hit. Best limbo of all time, and it didn't work."
+    }
+   ],
+   "notes": [
+    "Facts and picture agree: `05-fall` even shows the bullet mark at about 2 s, right for \"he STILL got hit\".",
+    "200 ms is the usual figure for seeing something. For a sound it's nearer 150 ms. The point still holds."
+   ],
+   "photosToFind": [
+    "human-brain-model.jpg",
+    "man-fallen-on-floor.jpg"
+   ]
+  },
+  {
+   "ep": 34,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-stroll",
+       6.0,
+       9.0
+      ]
+     ],
+     "cue": "3 s: Quicksilver tastes the flying food (01-stroll)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 0.86,
+     "shots": [
+      [
+       "02-poke",
+       0.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the muzzle flash @shooting",
+      "photo soup.jpg @soup"
+     ],
+     "voice": "[annoyed] People are shooting and he's trying the soup.",
+     "caption": "People are shooting and he's trying the soup."
+    },
+    {
+     "kind": "vo",
+     "est": 8.3,
+     "rate": 1,
+     "shots": [
+      [
+       "03-walls",
+       9.0,
+       14.0
+      ],
+      [
+       "03-walls",
+       14.0,
+       19.6
+      ]
+     ],
+     "visuals": [
+      "num:\"THOUSANDS OF MPH\" @thousands",
+      "new:restaurant-kitchen.jpg @kitchen"
+     ],
+     "voice": "For bullets to hang there like that, he has to move at thousands of miles an hour. In a kitchen.",
+     "caption": "For bullets to hang there like that, he has to move at thousands of miles an hour. In a kitchen."
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.93,
+     "shots": [
+      [
+       "04-guards",
+       7.0,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "num:\"SONIC BOOM\" @sonic",
+      "new:stack-of-plates.jpg @plates"
+     ],
+     "voice": "[dry] That's several sonic booms. Indoors. Next to the good plates.",
+     "caption": "That's several sonic booms. Indoors. Next to the good plates."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-poke",
+       5.0,
+       7.0
+      ]
+     ],
+     "cue": "2 s: he moves a guard's arm (02-poke)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.68,
+     "shots": [
+      [
+       "04-guards",
+       2.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to his hand on the guard @touch",
+      "new:dented-car-door.jpg @accident"
+     ],
+     "voice": "[worried] No, don't touch the guard. At that speed, a poke is a car accident.",
+     "caption": "No, don't touch the guard. At that speed, a poke is a car accident."
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.93,
+     "shots": [
+      [
+       "04-guards",
+       12.0,
+       16.0
+      ]
+     ],
+     "visuals": [
+      "new:skeleton-model.jpg @skeleton"
+     ],
+     "voice": "He just rearranged a man's whole skeleton for a joke.",
+     "caption": "He just rearranged a man's whole skeleton for a joke."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-snap",
+       2.5,
+       4.5
+      ]
+     ],
+     "cue": "2 s: the guards go flying (05-snap)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.63,
+     "shots": [
+      [
+       "01-stroll",
+       1.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the headphones @headphones",
+      "new:cassette-player.jpg @song"
+     ],
+     "voice": "[realizing] And wait. He's got headphones on. The whole room is frozen, but the song is playing at normal speed?",
+     "caption": "And wait. He's got headphones on. The whole room is frozen, but the song is playing at normal speed?"
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 1,
+     "shots": [
+      [
+       "01-stroll",
+       5.0,
+       9.5
+      ],
+      [
+       "04-guards",
+       8.0,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "new:cassette-tape.jpg @tape",
+      "stamp:\"TAPE: 1x  HIM: 1000x\" @fast"
+     ],
+     "voice": "[baffled] The tape isn't fast. HE'S fast. I believed everything else, and the tape is what broke me.",
+     "caption": "The tape isn't fast. HE'S fast. I believed everything else, and the tape is what broke me."
+    }
+   ],
+   "notes": [
+    "Whisper hears \"Time in a Bottle\" in `01-stroll`. The film moment and the last joke use that shot, so a music claim is possible. The original video used the same clip.",
+    "One person moving makes one long boom, not several. It's a joke, but a physics viewer may comment. Your call."
+   ],
+   "photosToFind": [
+    "restaurant-kitchen.jpg",
+    "stack-of-plates.jpg",
+    "dented-car-door.jpg",
+    "skeleton-model.jpg",
+    "cassette-player.jpg",
+    "cassette-tape.jpg"
+   ]
+  },
+  {
+   "ep": 18,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-hang",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "3 s: the van falls past the bridge (01-hang)"
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.93,
+     "shots": [
+      [
+       "04-fall",
+       0.0,
+       2.0
+      ],
+      [
+       "04-fall",
+       4.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "photo nap.jpg @wake",
+      "photo car-crash (ep26/crash-barrier.jpg) @accident"
+     ],
+     "voice": "[suspicious] So the plan to wake up is... a car accident.",
+     "caption": "So the plan to wake up is... a car accident."
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.76,
+     "shots": [
+      [
+       "02-zerog",
+       0.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "num:\"FREE FALL = WEIGHTLESS\" @weightless",
+      "new:parabolic-flight.jpg (NASA, public domain) @floating"
+     ],
+     "voice": "[impressed] I'll give Nolan this one. When the van falls, everyone inside is weightless. So the floating hotel makes sense.",
+     "caption": "I'll give Nolan this one. When the van falls, everyone inside is weightless. So the floating hotel makes sense."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-zerog",
+       4.0,
+       6.5
+      ]
+     ],
+     "cue": "2.5 s: the crew floating (02-zerog)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 0.91,
+     "shots": [
+      [
+       "02-zerog",
+       6.8,
+       10.0
+      ]
+     ],
+     "visuals": [
+      "new:grocery-bags.jpg @groceries"
+     ],
+     "voice": "[enjoying it] Look at them. Peaceful. Tied up like groceries.",
+     "caption": "Look at them. Peaceful. Tied up like groceries."
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 1,
+     "shots": [
+      [
+       "01-hang",
+       0.0,
+       2.5
+      ],
+      [
+       "04-fall",
+       0.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"REAL FALL: ~2 S\" @two",
+      "new:hourglass.jpg @half"
+     ],
+     "voice": "That real drop takes about two seconds. Nolan makes it last half the movie.",
+     "caption": "That real drop takes about two seconds. Nolan makes it last half the movie."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-impact",
+       0.5,
+       2.5
+      ]
+     ],
+     "cue": "2 s: the splash (03-impact)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.63,
+     "shots": [
+      [
+       "03-impact",
+       2.5,
+       5.7
+      ],
+      [
+       "04-fall",
+       6.0,
+       7.5
+      ]
+     ],
+     "visuals": [
+      "num:\"40 MPH\" @forty",
+      "photo belly-flop.jpg @move"
+     ],
+     "voice": "[wincing] And that's water at forty miles an hour. At that speed, water doesn't move over. It hits back.",
+     "caption": "And that's water at forty miles an hour. At that speed, water doesn't move over. It hits back."
+    },
+    {
+     "kind": "vo",
+     "est": 1.9,
+     "rate": 1,
+     "shots": [
+      [
+       "02-zerog",
+       8.0,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "num:\"NOBODY BRACED\" @braced"
+     ],
+     "voice": "Nobody braced. They're ASLEEP.",
+     "caption": "Nobody braced. They're ASLEEP."
+    },
+    {
+     "kind": "vo",
+     "est": 6.3,
+     "rate": 0.75,
+     "shots": [
+      [
+       "05-wake",
+       0.0,
+       4.7
+      ]
+     ],
+     "visuals": [
+      "new:alarm-clock.jpg @Mondays"
+     ],
+     "voice": "[dry] Then they wake up underwater, totally calm. I wake up worse than that on Mondays.",
+     "caption": "Then they wake up underwater, totally calm. I wake up worse than that on Mondays."
+    }
+   ],
+   "notes": [
+    "`01-hang` doesn't show the van falling past the bridge. It is 2.5 s long and starts with the nose already at the water. A longer cut from the trimmed scene file would fix the opening.",
+    "The zero gravity clip shows sleeping faces and tied hands, not the floating hotel crew. \"Tied up like groceries\" works; \"look at them floating\" is weaker than it reads.",
+    "The photo `ambulance.jpg` isn't needed any more."
+   ],
+   "photosToFind": [
+    "parabolic-flight.jpg (NASA, public domain)",
+    "grocery-bags.jpg",
+    "hourglass.jpg",
+    "alarm-clock.jpg"
+   ]
+  },
+  {
+   "ep": 19,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-ship",
+       1.5,
+       4.5
+      ]
+     ],
+     "cue": "3 s: Gipsy walks in dragging the ship (03-ship)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 0.71,
+     "shots": [
+      [
+       "03-ship",
+       3.5,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "new:rowing-boat.jpg @boat",
+      "new:boxing-gloves.jpg @fist"
+     ],
+     "voice": "[pained] He brought a boat. To a fist fight.",
+     "caption": "He brought a boat. To a fist fight."
+    },
+    {
+     "kind": "vo",
+     "est": 5.5,
+     "rate": 0.78,
+     "shots": [
+      [
+       "03-ship",
+       9.0,
+       11.3
+      ],
+      [
+       "03-ship",
+       6.0,
+       8.0
+      ]
+     ],
+     "visuals": [
+      "zoom: slow push on the ship"
+     ],
+     "voice": "[admitting] Coolest shot in the movie. I hate that I have to do this.",
+     "caption": "Coolest shot in the movie. I hate that I have to do this."
+    },
+    {
+     "kind": "vo",
+     "est": 10.7,
+     "rate": 0.7,
+     "shots": [
+      [
+       "03-ship",
+       4.0,
+       9.0
+      ],
+      [
+       "03-ship",
+       0.0,
+       2.5
+      ]
+     ],
+     "visuals": [
+      "new:empty-cardboard-box.jpg @box",
+      "arrow:along the whole bottom @bottom",
+      "arrow:to the one hand @hand"
+     ],
+     "voice": "A ship is a big hollow box. It's built for water to hold up the whole bottom at once. Not for one hand on the end.",
+     "caption": "A ship is a big hollow box. It's built for water to hold up the whole bottom at once. Not for one hand on the end."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-swing",
+       0.0,
+       2.4
+      ]
+     ],
+     "cue": "2.5 s: the swing (01-swing)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.56,
+     "shots": [
+      [
+       "02-held",
+       0.0,
+       2.0
+      ],
+      [
+       "03-ship",
+       6.0,
+       8.0
+      ]
+     ],
+     "visuals": [
+      "new:ss-schenectady-1943.jpg (public domain) @cracked"
+     ],
+     "voice": "[matter of fact] Real ships have cracked in half just tied up at the dock. Nobody was even swinging them.",
+     "caption": "Real ships have cracked in half just tied up at the dock. Nobody was even swinging them."
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 0.83,
+     "shots": [
+      [
+       "01-swing",
+       0.0,
+       2.4
+      ],
+      [
+       "03-ship",
+       9.5,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the end he holds @front"
+     ],
+     "voice": "So he winds up, he swings, and he's holding... the front.",
+     "caption": "So he winds up, he swings, and he's holding... the front."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-ship",
+       11.3,
+       13.3
+      ]
+     ],
+     "cue": "2 s: the hit (03-ship, last part)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 0.64,
+     "shots": [
+      [
+       "03-ship",
+       12.0,
+       14.5
+      ]
+     ],
+     "visuals": [
+      "photo baseball-bat.jpg @bat",
+      "photo crushed-can (ep17/crushed-can.jpg) @soda"
+     ],
+     "voice": "[laughing softly] It's a baseball bat made of a soda can.",
+     "caption": "It's a baseball bat made of a soda can."
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 0.64,
+     "shots": [
+      [
+       "03-ship",
+       9.5,
+       11.0
+      ],
+      [
+       "03-ship",
+       3.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "new:man-filling-out-form.jpg @form"
+     ],
+     "voice": "[flat] And somewhere, there's a captain filling out a form.",
+     "caption": "And somewhere, there's a captain filling out a form."
+    }
+   ],
+   "notes": [
+    "Only about 10 different seconds of ship footage exist, so shots repeat. The photos carry the middle.",
+    "The \"holding the front\" joke looks right: the raised end is in his hand and the funnel is at the low end.",
+    "SS Schenectady (1943) cracked at the dock, so that line is true."
+   ],
+   "photosToFind": [
+    "rowing-boat.jpg",
+    "boxing-gloves.jpg",
+    "empty-cardboard-box.jpg",
+    "ss-schenectady-1943.jpg (public domain)",
+    "man-filling-out-form.jpg"
+   ]
+  },
+  {
+   "ep": 20,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-waves",
+       0.0,
+       3.5
+      ]
+     ],
+     "cue": "3 s: \"Those aren't mountains.\" (01-waves)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.1,
+     "rate": 0.58,
+     "shots": [
+      [
+       "01-waves",
+       3.5,
+       5.3
+      ]
+     ],
+     "visuals": [
+      "arrow:to the \"mountains\" @still"
+     ],
+     "voice": "[nervous] Then why are we still standing here?",
+     "caption": "Then why are we still standing here?"
+    },
+    {
+     "kind": "vo",
+     "est": 6.3,
+     "rate": 0.86,
+     "shots": [
+      [
+       "03-rolling",
+       13.0,
+       16.4
+      ],
+      [
+       "01-waves",
+       1.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "num:\"1 HOUR = 7 YEARS\" @hour",
+      "new:calendar-pages.jpg @years",
+      "new:muddy-boots-walking.jpg @WALKED"
+     ],
+     "voice": "An hour on this planet is seven years at home. They walked. They WALKED, man.",
+     "caption": "An hour on this planet is seven years at home. They walked. They WALKED, man."
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.67,
+     "shots": [
+      [
+       "03-rolling",
+       0.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "new:black-hole-image.jpg (EHT, CC BY 4.0) @black",
+      "arrow:up the wave @bulge"
+     ],
+     "voice": "[grudging] The wave is fair, though. A black hole that big really could pull an ocean into a bulge.",
+     "caption": "The wave is fair, though. A black hole that big really could pull an ocean into a bulge."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-wall",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: the wave rises (02-wall)"
+    },
+    {
+     "kind": "vo",
+     "est": 10.7,
+     "rate": 0.89,
+     "shots": [
+      [
+       "02-wall",
+       2.5,
+       8.0
+      ],
+      [
+       "03-rolling",
+       1.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "num:\"4,000 FT\" @four",
+      "num:\"2,000+ PSI\" @two",
+      "new:car-tire-gauge.jpg @tire"
+     ],
+     "voice": "[uneasy] That's about four thousand feet of water. Under it, the pressure is over two thousand pounds on every square inch. Your car tire has thirty five.",
+     "caption": "That's about four thousand feet of water. Under it, the pressure is over two thousand pounds on every square inch. Your car tire has thirty five."
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 0.77,
+     "shots": [
+      [
+       "04-lift",
+       2.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "arrow:under the wave @under"
+     ],
+     "voice": "So the only plan is, don't be under it.",
+     "caption": "So the only plan is, don't be under it."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-over",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: the ship tumbles off the back (05-over)"
+    },
+    {
+     "kind": "vo",
+     "est": 1.5,
+     "rate": 1,
+     "shots": [
+      [
+       "04-lift",
+       11.0,
+       13.0
+      ]
+     ],
+     "visuals": [
+      "num:\"ALIVE\" @alive"
+     ],
+     "voice": "[relieved] Okay. They're alive.",
+     "caption": "Okay. They're alive."
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.68,
+     "shots": [
+      [
+       "05-over",
+       2.0,
+       3.6
+      ],
+      [
+       "06-drain",
+       0.0,
+       1.3
+      ],
+      [
+       "04-lift",
+       14.0,
+       17.0
+      ]
+     ],
+     "visuals": [
+      "num:\"7 YEARS AN HOUR\" @seven",
+      "new:people-waiting-bus-stop.jpg @bus"
+     ],
+     "voice": "[pained] And now they have to wait for the engine to dry. At seven years an hour. I've had shorter bus rides.",
+     "caption": "And now they have to wait for the engine to dry. At seven years an hour. I've had shorter bus rides."
+    }
+   ],
+   "notes": [
+    "\"They walked\" isn't in any clip. It needs a new cut of them wading, or the boots photo stands in.",
+    "`06-drain` has black bars top and bottom and jumps to Cooper shouting after about 1.4 s. It needs a cropped copy.",
+    "`05-over` shows the ship's nose, then a dark blur. It doesn't clearly read as tumbling off the back."
+   ],
+   "photosToFind": [
+    "calendar-pages.jpg",
+    "muddy-boots-walking.jpg",
+    "black-hole-image.jpg (EHT, CC BY 4.0)",
+    "car-tire-gauge.jpg",
+    "people-waiting-bus-stop.jpg"
+   ]
+  },
+  {
+   "ep": 23,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-hold",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: Peter holds both halves (01-hold)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 1,
+     "shots": [
+      [
+       "01-hold",
+       3.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to both arms @boat"
+     ],
+     "voice": "[concerned] Kid. Let go of the boat.",
+     "caption": "Kid. Let go of the boat."
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.67,
+     "shots": [
+      [
+       "02-wide",
+       0.0,
+       3.0
+      ],
+      [
+       "01-hold",
+       0.0,
+       2.0
+      ]
+     ],
+     "visuals": [
+      "num:\"THOUSANDS OF TONS\" @thousands",
+      "new:broken-jacket-zipper.jpg @zipper"
+     ],
+     "voice": "That ferry weighs thousands of tons, and he's holding it shut like a jacket with a broken zipper.",
+     "caption": "That ferry weighs thousands of tons, and he's holding it shut like a jacket with a broken zipper."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-webs",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: webs straining (03-webs)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.69,
+     "shots": [
+      [
+       "03-webs",
+       2.0,
+       4.0
+      ],
+      [
+       "02-wide",
+       13.0,
+       15.1
+      ]
+     ],
+     "visuals": [
+      "arrow:to where the web is stuck @stuck",
+      "new:ferry-railing.jpg @Railings",
+      "photo velcro.jpg @Paint"
+     ],
+     "voice": "[reasonable] Say the webs are strong enough. What are they stuck to? Railings. Benches. Paint.",
+     "caption": "Say the webs are strong enough. What are they stuck to? Railings. Benches. Paint."
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 0.85,
+     "shots": [
+      [
+       "03-webs",
+       4.0,
+       8.0
+      ]
+     ],
+     "visuals": [
+      "new:lone-park-bench.jpg @bench"
+     ],
+     "voice": "[dry] You didn't save the ferry. You're about to own a bench.",
+     "caption": "You didn't save the ferry. You're about to own a bench."
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.57,
+     "shots": [
+      [
+       "02-wide",
+       1.0,
+       3.0
+      ],
+      [
+       "02-wide",
+       4.0,
+       7.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the water pouring in @WATER"
+     ],
+     "voice": "And the boat is open down the middle. Webs don't stop WATER. That's the one thing a boat has to do.",
+     "caption": "And the boat is open down the middle. Webs don't stop WATER. That's the one thing a boat has to do."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-ironman",
+       2.0,
+       4.0
+      ]
+     ],
+     "cue": "2 s: Iron Man flies in (04-ironman)"
+    },
+    {
+     "kind": "vo",
+     "est": 1.5,
+     "rate": 1,
+     "shots": [
+      [
+       "04-ironman",
+       2.5,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "zoom: push on Iron Man"
+     ],
+     "voice": "[relieved] Good. An adult.",
+     "caption": "Good. An adult."
+    },
+    {
+     "kind": "vo",
+     "est": 9.9,
+     "rate": 0.6,
+     "shots": [
+      [
+       "04-ironman",
+       2.0,
+       4.0
+      ],
+      [
+       "02-wide",
+       0.0,
+       1.0
+      ],
+      [
+       "05-tony",
+       0.0,
+       2.9
+      ]
+     ],
+     "visuals": [
+      "new:welding-sparks.jpg @welds",
+      "new:leaky-sink.jpg @sink"
+     ],
+     "voice": "[amused] Tony pushes it closed and welds it. Then he yells at a teenager. I know that man. That's my dad with a leaky sink.",
+     "caption": "Tony pushes it closed and welds it. Then he yells at a teenager. I know that man. That's my dad with a leaky sink."
+    }
+   ],
+   "notes": [
+    "No clip shows Tony pushing the ferry closed or welding it. The photo covers \"welds\".",
+    "`05-tony` is only 2.9 s for a line of about 9 s, so it plays slowed down and shares the line with two photos."
+   ],
+   "photosToFind": [
+    "broken-jacket-zipper.jpg",
+    "ferry-railing.jpg",
+    "lone-park-bench.jpg",
+    "welding-sparks.jpg",
+    "leaky-sink.jpg"
+   ]
+  },
+  {
+   "ep": 24,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-field",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: the ship dives between rocks (01-field)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.1,
+     "rate": 0.71,
+     "shots": [
+      [
+       "01-field",
+       2.0,
+       4.2
+      ]
+     ],
+     "visuals": [
+      "arrow:circling the rocks @crowded"
+     ],
+     "voice": "[arguing] Why is it so crowded in here?",
+     "caption": "Why is it so crowded in here?"
+    },
+    {
+     "kind": "vo",
+     "est": 9.1,
+     "rate": 0.55,
+     "shots": [
+      [
+       "03-ties",
+       0.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "num:\"~600,000 MILES APART\" @six",
+      "new:earth-and-moon-to-scale.jpg (NASA, public domain) @Moon"
+     ],
+     "voice": "In our asteroid belt, the big ones are around six hundred thousand miles apart. That's more than two trips to the Moon.",
+     "caption": "In our asteroid belt, the big ones are around six hundred thousand miles apart. That's more than two trips to the Moon."
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.8,
+     "shots": [
+      [
+       "04-surface",
+       3.0,
+       9.0
+      ]
+     ],
+     "visuals": [
+      "photo blindfold.jpg @asleep",
+      "new:space-probe.jpg (NASA, public domain) @probes",
+      "num:\"12+ PROBES, 0 HITS\" @dozen"
+     ],
+     "voice": "[dry] You could fly through it asleep. NASA has sent over a dozen probes through, and nobody yelled once.",
+     "caption": "You could fly through it asleep. NASA has sent over a dozen probes through, and nobody yelled once."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-ties",
+       8.3,
+       10.8
+      ]
+     ],
+     "cue": "2.5 s: a fighter hits a rock (03-ties)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.68,
+     "shots": [
+      [
+       "03-ties",
+       11.0,
+       15.0
+      ]
+     ],
+     "visuals": [
+      "stamp:\"FOUND ONE\" @found"
+     ],
+     "voice": "[impressed] That guy found one. In real life, hitting a rock out there takes talent.",
+     "caption": "That guy found one. In real life, hitting a rock out there takes talent."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-odds",
+       2.2,
+       4.2
+      ]
+     ],
+     "cue": "2 s: \"Never tell me the odds.\" (05-odds)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.69,
+     "shots": [
+      [
+       "05-odds",
+       0.0,
+       2.2
+      ],
+      [
+       "04-surface",
+       0.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "num:\"3,720 TO 1\" @math",
+      "new:raised-hand-classroom.jpg @listens"
+     ],
+     "voice": "[siding with the robot] No, tell him. The robot did the math. Nobody EVER listens to the one who did the math.",
+     "caption": "No, tell him. The robot did the math. Nobody EVER listens to the one who did the math."
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 0.78,
+     "shots": [
+      [
+       "04-surface",
+       9.5,
+       11.6
+      ]
+     ],
+     "visuals": [
+      "zoom: slow push, then out on the last word"
+     ],
+     "voice": "[bitter] And yes, I'm taking that personally.",
+     "caption": "And yes, I'm taking that personally."
+    }
+   ],
+   "notes": [
+    "Han's line starts at about 2.4 s in `05-odds`, so the film moment is timed to it.",
+    "Everything matches the picture. The clips are dark; keep labels bright."
+   ],
+   "photosToFind": [
+    "earth-and-moon-to-scale.jpg (NASA, public domain)",
+    "space-probe.jpg (NASA, public domain)",
+    "raised-hand-classroom.jpg"
+   ]
+  },
+  {
+   "ep": 25,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-runway",
+       1.0,
+       4.0
+      ]
+     ],
+     "cue": "3 s: cars racing under the plane (01-runway)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 0.7,
+     "shots": [
+      [
+       "04-lights",
+       0.0,
+       1.6
+      ]
+     ],
+     "visuals": [
+      "arrow:down the runway @runway"
+     ],
+     "voice": "[squinting] How long is this runway?",
+     "caption": "How long is this runway?"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 1,
+     "shots": [
+      [
+       "01-runway",
+       0.0,
+       3.0
+      ],
+      [
+       "03-endless",
+       5.0,
+       9.0
+      ]
+     ],
+     "visuals": [
+      "num:\"100+ MPH x 13 MIN\" @thirteen"
+     ],
+     "voice": "The plane's doing over a hundred, and this fight goes on for thirteen minutes.",
+     "caption": "The plane's doing over a hundred, and this fight goes on for thirteen minutes."
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.85,
+     "shots": [
+      [
+       "03-endless",
+       0.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "num:\"20+ MILES\" @twenty",
+      "num:\"LONGEST REAL: ~3\" @three",
+      "photo marathon.jpg @more"
+     ],
+     "voice": "[doing the sum] That's more than twenty miles of runway. The longest real ones are about three.",
+     "caption": "That's more than twenty miles of runway. The longest real ones are about three."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-endless",
+       9.0,
+       11.5
+      ]
+     ],
+     "cue": "2.5 s: still on the runway (03-endless)"
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 0.91,
+     "shots": [
+      [
+       "03-endless",
+       12.0,
+       16.3
+      ]
+     ],
+     "visuals": [
+      "new:gas-station-at-night.jpg @gas",
+      "new:restroom-sign.jpg @bathroom"
+     ],
+     "voice": "[tired] Still going. They've passed two gas stations. Somebody needs the bathroom.",
+     "caption": "Still going. They've passed two gas stations. Somebody needs the bathroom."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-harpoon",
+       1.0,
+       3.0
+      ]
+     ],
+     "cue": "2 s: harpoons into the plane (05-harpoon)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.7,
+     "shots": [
+      [
+       "05-harpoon",
+       4.0,
+       9.0
+      ]
+     ],
+     "visuals": [
+      "new:small-dogs-on-leashes.jpg @dogs",
+      "new:horse.jpg @horse"
+     ],
+     "voice": "[worried] Now they've tied a few cars to it. That's a bunch of small dogs walking a horse.",
+     "caption": "Now they've tied a few cars to it. That's a bunch of small dogs walking a horse."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "07-out",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: a car bursts out of the wreck (07-out)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 0.57,
+     "shots": [
+      [
+       "07-out",
+       2.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the car in the flames @nose"
+     ],
+     "voice": "[flat] And he drives out through the nose. Sure.",
+     "caption": "And he drives out through the nose. Sure."
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 0.68,
+     "shots": [
+      [
+       "07-out",
+       3.0,
+       6.2
+      ]
+     ],
+     "visuals": [
+      "num:\"20+ MILES\" @Twenty",
+      "new:lost-luggage-carousel.jpg @bag"
+     ],
+     "voice": "[deadpan] Twenty miles, and somebody at that airport still lost my bag.",
+     "caption": "Twenty miles, and somebody at that airport still lost my bag."
+    }
+   ],
+   "notes": [
+    "`05-harpoon` 2-4 is almost black. The film moment reads by sound more than picture; it may need brightening.",
+    "`07-out` shows the car leaving the fire, not clearly \"through the nose\".",
+    "13 minutes at just over 100 mph is about 22 miles, so the sum is right."
+   ],
+   "photosToFind": [
+    "gas-station-at-night.jpg",
+    "restroom-sign.jpg",
+    "small-dogs-on-leashes.jpg",
+    "horse.jpg",
+    "lost-luggage-carousel.jpg"
+   ]
+  },
+  {
+   "ep": 26,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-jump",
+       2.5,
+       5.5
+      ]
+     ],
+     "cue": "3 s: the bus leaves the ledge (01-jump)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 0.65,
+     "shots": [
+      [
+       "02-air",
+       0.0,
+       1.5
+      ]
+     ],
+     "visuals": [
+      "arrow:where a ramp would be @ramp"
+     ],
+     "voice": "[suspicious] Hold on. Where's the ramp?",
+     "caption": "Hold on. Where's the ramp?"
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.93,
+     "shots": [
+      [
+       "03-road",
+       2.0,
+       4.0
+      ],
+      [
+       "03-road",
+       7.0,
+       9.0
+      ],
+      [
+       "05-gap",
+       4.0,
+       7.0
+      ]
+     ],
+     "visuals": [
+      "num:\"FLAT\" @flat",
+      "arrow:along the road @Look",
+      "arrow:up from the edge @up"
+     ],
+     "voice": "The road is flat. Look at it. Flat. And the bus goes up like it heard good news.",
+     "caption": "The road is flat. Look at it. Flat. And the bus goes up like it heard good news."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-air",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: nose up in the air (02-air)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.7,
+     "shots": [
+      [
+       "04-edge",
+       0.0,
+       1.0
+      ],
+      [
+       "01-jump",
+       3.0,
+       5.5
+      ],
+      [
+       "02-air",
+       0.0,
+       2.0
+      ]
+     ],
+     "visuals": [
+      "num:\"FRONT WHEELS: NOTHING UNDER THEM\" @front",
+      "arrow:down at the nose @DOWN"
+     ],
+     "voice": "[explaining, annoyed] The front wheels leave first. The back ones are still on the road. So the nose should go DOWN.",
+     "caption": "The front wheels leave first. The back ones are still on the road. So the nose should go DOWN."
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 1,
+     "shots": [
+      [
+       "03-road",
+       4.0,
+       7.0
+      ],
+      [
+       "05-gap",
+       6.0,
+       12.0
+      ]
+     ],
+     "visuals": [
+      "num:\"70 MPH\" @seventy",
+      "num:\"50 FT = 0.5 S\" @fifty",
+      "num:\"4 FT DROP\" @drop",
+      "photo crash-barrier.jpg @concrete"
+     ],
+     "voice": "At seventy, that fifty foot gap takes half a second. That's a four foot drop. Into concrete.",
+     "caption": "At seventy, that fifty foot gap takes half a second. That's a four foot drop. Into concrete."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "06-land",
+       2.3,
+       4.3
+      ]
+     ],
+     "cue": "2 s: the bus lands (06-land)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 0.7,
+     "shots": [
+      [
+       "06-land",
+       3.5,
+       5.1
+      ]
+     ],
+     "visuals": [
+      "new:cheering-crowd.jpg @cheering"
+     ],
+     "voice": "[flat] Everyone's cheering. Good for them.",
+     "caption": "Everyone's cheering. Good for them."
+    },
+    {
+     "kind": "vo",
+     "est": 6.7,
+     "rate": 1,
+     "shots": [
+      [
+       "05-gap",
+       0.0,
+       4.0
+      ],
+      [
+       "05-gap",
+       7.0,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "new:stunt-ramp.jpg @ramp",
+      "arrow:to the gap @hole"
+     ],
+     "voice": "[confiding] The real stunt had a ramp. They hid it. Then they painted the hole in later.",
+     "caption": "The real stunt had a ramp. They hid it. Then they painted the hole in later."
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 0.78,
+     "shots": [
+      [
+       "01-jump",
+       3.0,
+       5.5
+      ],
+      [
+       "02-air",
+       1.0,
+       2.5
+      ]
+     ],
+     "visuals": [
+      "stamp:\"TOLD YOU\" @right"
+     ],
+     "voice": "[satisfied] So I was right, and it only cost me the whole movie.",
+     "caption": "So I was right, and it only cost me the whole movie."
+    }
+   ],
+   "notes": [
+    "No clip shows the passengers cheering. The photo stands in, or the line plays on the landing.",
+    "`01-jump` has someone swearing in the first 2 s. The film moment starts at 2.5 s, after it.",
+    "The last seconds of `06-land` are the bus smashing barriers: strong, use it."
+   ],
+   "photosToFind": [
+    "cheering-crowd.jpg",
+    "stunt-ramp.jpg"
+   ]
+  },
+  {
+   "ep": 27,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-lift",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: the city tears out of the ground (01-lift)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.93,
+     "shots": [
+      [
+       "01-lift",
+       2.0,
+       5.5
+      ],
+      [
+       "04-under",
+       8.0,
+       10.0
+      ]
+     ],
+     "visuals": [
+      "arrow:up from the middle @middle",
+      "photo pizza.jpg @pizza"
+     ],
+     "voice": "[tired] He's picking up a city. From the middle. Has he ever held a pizza?",
+     "caption": "He's picking up a city. From the middle. Has he ever held a pizza?"
+    },
+    {
+     "kind": "vo",
+     "est": 9.1,
+     "rate": 0.88,
+     "shots": [
+      [
+       "04-under",
+       9.0,
+       14.0
+      ],
+      [
+       "01-lift",
+       0.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "arrow:squeezing from both sides @squeeze",
+      "arrow:bending down at the edges @bend",
+      "new:cracked-concrete-slab.jpg @edges"
+     ],
+     "voice": "Rock is great when you squeeze it. It's terrible when you bend it. Lift the center, and the edges just break off.",
+     "caption": "Rock is great when you squeeze it. It's terrible when you bend it. Lift the center, and the edges just break off."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-under",
+       5.0,
+       7.5
+      ]
+     ],
+     "cue": "2.5 s: debris falling from the slab (03-wide)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 0.86,
+     "shots": [
+      [
+       "03-wide",
+       0.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the car on the edge @parked"
+     ],
+     "voice": "[pointing] See? There goes a street. Somebody parked there.",
+     "caption": "See? There goes a street. Somebody parked there."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-under",
+       0.8,
+       2.8
+      ]
+     ],
+     "cue": "2 s: the underside (04-under)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.96,
+     "shots": [
+      [
+       "02-float",
+       0.0,
+       3.8
+      ],
+      [
+       "01-lift",
+       2.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "num:\"PERFECTLY LEVEL\" @level",
+      "new:wobbly-table-napkin.jpg @table"
+     ],
+     "voice": "[annoyed] And everything's still level. People are RUNNING up there. My table wobbles with a napkin under it.",
+     "caption": "And everything's still level. People are RUNNING up there. My table wobbles with a napkin under it."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-blast",
+       4.0,
+       6.0
+      ]
+     ],
+     "cue": "2 s: the core breaks up (05-blast)"
+    },
+    {
+     "kind": "vo",
+     "est": 6.7,
+     "rate": 0.9,
+     "shots": [
+      [
+       "05-blast",
+       0.0,
+       4.0
+      ],
+      [
+       "05-blast",
+       6.0,
+       8.0
+      ]
+     ],
+     "visuals": [
+      "num:\"ABOVE THE GROUND\" @Above"
+     ],
+     "voice": "[concerned] Then the good guys fix it. By blowing it up. In the sky. Above the ground.",
+     "caption": "Then the good guys fix it. By blowing it up. In the sky. Above the ground."
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 1,
+     "shots": [
+      [
+       "06-ultron",
+       1.0,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "new:umbrella-in-rain.jpg @umbrella"
+     ],
+     "voice": "[flat] So now it's raining downtown. Take an umbrella.",
+     "caption": "So now it's raining downtown. Take an umbrella."
+    }
+   ],
+   "notes": [
+    "No clip shows the city tearing out of the ground: `01-lift` starts with it already in the sky.",
+    "`03-wide` has no falling debris. It does show a car parked at the broken edge, so it now sits under \"Somebody parked there\". The falling dirt is in `04-under` 5-8, used for the film moment.",
+    "No clip shows people running, though the script leans on it."
+   ],
+   "photosToFind": [
+    "cracked-concrete-slab.jpg",
+    "wobbly-table-napkin.jpg",
+    "umbrella-in-rain.jpg"
+   ]
+  },
+  {
+   "ep": 28,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-tangled",
+       5.0,
+       8.0
+      ]
+     ],
+     "cue": "3 s: she grabs the strap (03-tangled)"
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 1,
+     "shots": [
+      [
+       "03-tangled",
+       8.0,
+       10.0
+      ],
+      [
+       "03-tangled",
+       13.0,
+       15.0
+      ]
+     ],
+     "visuals": [
+      "num:\"STOPPED\" @stopped"
+     ],
+     "voice": "[relieved] Okay. She caught him. They stopped. Everybody breathe.",
+     "caption": "Okay. She caught him. They stopped. Everybody breathe."
+    },
+    {
+     "kind": "vo",
+     "est": 3.9,
+     "rate": 1,
+     "shots": [
+      [
+       "03-tangled",
+       10.0,
+       12.0
+      ],
+      [
+       "01-letgo",
+       0.0,
+       2.0
+      ]
+     ],
+     "visuals": [
+      "arrow:the way he is pulled, with a \"?\" @pulled"
+     ],
+     "voice": "[confused] So why is he still being pulled? By what?",
+     "caption": "So why is he still being pulled? By what?"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 1,
+     "shots": [
+      [
+       "03-tangled",
+       8.0,
+       10.0
+      ],
+      [
+       "05-float",
+       0.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "photo cliff-climber.jpg @cliff",
+      "new:windsock.jpg @wind",
+      "num:\"SPEED: 0\" @stay"
+     ],
+     "voice": "There's no cliff. There's no wind. Once you stop up there, you just... stay.",
+     "caption": "There's no cliff. There's no wind. Once you stop up there, you just... stay."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-letgo",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: he lets go and drifts away (01-letgo)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 0.93,
+     "shots": [
+      [
+       "01-letgo",
+       2.5,
+       5.0
+      ]
+     ],
+     "visuals": [
+      "zoom: push on his face"
+     ],
+     "voice": "[upset] No! Why would you do that?",
+     "caption": "No! Why would you do that?"
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.94,
+     "shots": [
+      [
+       "03-tangled",
+       13.0,
+       16.7
+      ],
+      [
+       "01-letgo",
+       3.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "arrow:back toward her @tug",
+      "new:hand-opening-drawer.jpg @drawer"
+     ],
+     "voice": "One little tug on that strap, like opening a drawer, and he floats right back to her.",
+     "caption": "One little tug on that strap, like opening a drawer, and he floats right back to her."
+    },
+    {
+     "kind": "vo",
+     "est": 1.5,
+     "rate": 1,
+     "shots": [
+      [
+       "03-tangled",
+       15.0,
+       16.7
+      ]
+     ],
+     "visuals": [
+      "num:\"ONE TUG\" @DRAWER"
+     ],
+     "voice": "[pleading] A DRAWER, George.",
+     "caption": "A DRAWER, George."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-float",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: he floats off alone (05-float)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.69,
+     "shots": [
+      [
+       "05-float",
+       2.0,
+       6.1
+      ]
+     ],
+     "visuals": [
+      "new:sunrise-from-orbit.jpg (NASA, public domain) @sun"
+     ],
+     "voice": "[quietly] And now he's telling her how pretty the sun is. It's beautiful. I'm crying.",
+     "caption": "And now he's telling her how pretty the sun is. It's beautiful. I'm crying."
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 0.78,
+     "shots": [
+      [
+       "05-float",
+       4.0,
+       6.1
+      ]
+     ],
+     "visuals": [
+      "new:tissue-box.jpg @crying"
+     ],
+     "voice": "[annoyed] I'm so mad, and I'm crying.",
+     "caption": "I'm so mad, and I'm crying."
+    }
+   ],
+   "notes": [
+    "`03-tangled` 5-8 is her leg catching in the parachute cords. \"She grabs the strap\" isn't clearly shown.",
+    "Whisper thinks it hears swearing somewhere in `03-tangled` (it may be noise). Listen to 5-8 s before rendering.",
+    "Known argument: some viewers say the cords were still stretching, so there was a pull. Expect it in the comments."
+   ],
+   "photosToFind": [
+    "windsock.jpg",
+    "hand-opening-drawer.jpg",
+    "sunrise-from-orbit.jpg (NASA, public domain)",
+    "tissue-box.jpg"
+   ]
+  },
+  {
+   "ep": 17,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-toss",
+       0.0,
+       2.7
+      ]
+     ],
+     "cue": "3 s: Pepper throws the case (01-toss)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 0.96,
+     "shots": [
+      [
+       "05-pepper",
+       0.0,
+       0.5
+      ],
+      [
+       "01-toss",
+       1.0,
+       2.7
+      ]
+     ],
+     "visuals": [
+      "arrow:to the case @THROW"
+     ],
+     "voice": "[alarmed] Did she just THROW that?",
+     "caption": "Did she just THROW that?"
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.62,
+     "shots": [
+      [
+       "02-case",
+       11.0,
+       14.4
+      ],
+      [
+       "03-plates",
+       0.0,
+       2.0
+      ]
+     ],
+     "visuals": [
+      "num:\"~200 LB\" @two",
+      "arrow:to the closed case @solid"
+     ],
+     "voice": "For a whole metal suit to fit in there, it has to be packed almost solid. That's around two hundred pounds.",
+     "caption": "For a whole metal suit to fit in there, it has to be packed almost solid. That's around two hundred pounds."
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.67,
+     "shots": [
+      [
+       "02-case",
+       4.0,
+       9.0
+      ]
+     ],
+     "visuals": [
+      "num:\"AIRLINE LIMIT: 50 LB\" @fifty",
+      "photo carry-on.jpg @airline"
+     ],
+     "voice": "[dry] The airline gets mad at me over fifty. She did it from the back seat of a car.",
+     "caption": "The airline gets mad at me over fifty. She did it from the back seat of a car."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-plates",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: the suit unfolds (03-plates)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.68,
+     "shots": [
+      [
+       "03-plates",
+       3.0,
+       7.0
+      ]
+     ],
+     "visuals": [
+      "new:electric-motor.jpg @motors"
+     ],
+     "voice": "[grudging] This is a great scene. It is. I'm just asking where the motors are.",
+     "caption": "This is a great scene. It is. I'm just asking where the motors are."
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.68,
+     "shots": [
+      [
+       "03-plates",
+       7.0,
+       10.0
+      ],
+      [
+       "02-case",
+       12.0,
+       14.4
+      ]
+     ],
+     "visuals": [
+      "new:tangled-wires.jpg @wires",
+      "new:car-battery.jpg @battery",
+      "new:pair-of-jeans.jpg @pants"
+     ],
+     "voice": "And the wires. And the battery. There's no room left in there. He'd have to leave out the pants.",
+     "caption": "And the wires. And the battery. There's no room left in there. He'd have to leave out the pants."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-done",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: the mask closes (04-done)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 0.96,
+     "shots": [
+      [
+       "04-done",
+       2.0,
+       4.2
+      ]
+     ],
+     "visuals": [
+      "arrow:to Tony @Tony"
+     ],
+     "voice": "[realizing] And everyone's looking at Tony.",
+     "caption": "And everyone's looking at Tony."
+    },
+    {
+     "kind": "vo",
+     "est": 5.5,
+     "rate": 0.95,
+     "shots": [
+      [
+       "01-toss",
+       0.7,
+       2.7
+      ],
+      [
+       "03-plates",
+       13.0,
+       16.2
+      ]
+     ],
+     "visuals": [
+      "photo fridge (ep21/fridge-1950s.jpg) @refrigerator",
+      "stamp:\"GIVE HER THE SUIT\" @HER"
+     ],
+     "voice": "[impressed] He stepped on a box. She pitched a refrigerator. Give HER the suit.",
+     "caption": "He stepped on a box. She pitched a refrigerator. Give HER the suit."
+    }
+   ],
+   "notes": [
+    "`05-pepper` is half a second and `01-toss` 2.8 s, so Pepper's throw is shown three times. A longer cut would help.",
+    "The 200 lb is an estimate, and the script says \"around\". Fine.",
+    "`trophy.jpg` and `shoulder-xray.jpg` aren't needed any more."
+   ],
+   "photosToFind": [
+    "electric-motor.jpg",
+    "tangled-wires.jpg",
+    "car-battery.jpg",
+    "pair-of-jeans.jpg"
+   ]
+  },
+  {
+   "ep": 29,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-boost",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: the car fires its rocket over Earth (01-boost)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.53,
+     "shots": [
+      [
+       "03-space",
+       8.0,
+       12.0
+      ]
+     ],
+     "visuals": [
+      "num:\"PONTIAC\" @Pontiac",
+      "new:earth-from-orbit.jpg (NASA, public domain) @space"
+     ],
+     "voice": "[very tired] I'm not mad. I'm just going to read you what I'm looking at. It's a Pontiac. In space.",
+     "caption": "I'm not mad. I'm just going to read you what I'm looking at. It's a Pontiac. In space."
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.51,
+     "shots": [
+      [
+       "03-space",
+       0.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"17,000 MPH, SIDEWAYS\" @seventeen",
+      "arrow:sideways @Sideways",
+      "new:old-car-dashboard.jpg @seventy"
+     ],
+     "voice": "To stay up there you need to go seventeen thousand miles an hour. Sideways. My car shakes at seventy.",
+     "caption": "To stay up there you need to go seventeen thousand miles an hour. Sideways. My car shakes at seventy."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "02-float",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: the taped car floating (02-float)"
+    },
+    {
+     "kind": "vo",
+     "est": 1.9,
+     "rate": 1,
+     "shots": [
+      [
+       "02-float",
+       0.5,
+       3.3
+      ]
+     ],
+     "visuals": [
+      "arrow:to the tape @tape"
+     ],
+     "voice": "[leaning in] Is that duct tape?",
+     "caption": "Is that duct tape?"
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.67,
+     "shots": [
+      [
+       "03-space",
+       5.0,
+       8.0
+      ],
+      [
+       "03-space",
+       12.0,
+       14.0
+      ]
+     ],
+     "visuals": [
+      "num:\"10+ TONS OUTWARD\" @tons",
+      "arrow:outward from the glass @pushes",
+      "new:badly-wrapped-gift.jpg @gift"
+     ],
+     "voice": "The air inside pushes out on that windshield with over ten tons. Tape can't hold my gift wrapping.",
+     "caption": "The air inside pushes out on that windshield with over ten tons. Tape can't hold my gift wrapping."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "05-helmet",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: Roman in his helmet (05-helmet)"
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.64,
+     "shots": [
+      [
+       "05-helmet",
+       1.0,
+       4.0
+      ],
+      [
+       "03-space",
+       14.0,
+       15.8
+      ]
+     ],
+     "visuals": [
+      "new:old-diving-suit.jpg @DIVING",
+      "arrow:inward, then outward @pressure"
+     ],
+     "voice": "[pained] And those are DIVING suits. Those keep the pressure out. Up here you need it to stay in.",
+     "caption": "And those are DIVING suits. Those keep the pressure out. Up here you need it to stay in."
+    },
+    {
+     "kind": "vo",
+     "est": 3.5,
+     "rate": 0.86,
+     "shots": [
+      [
+       "03-space",
+       4.0,
+       5.0
+      ],
+      [
+       "05-helmet",
+       2.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "stamp:\"INSIDE OUT\" @inside"
+     ],
+     "voice": "So they've got the right idea, inside out.",
+     "caption": "So they've got the right idea, inside out."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "06-smash",
+       0.5,
+       2.5
+      ]
+     ],
+     "cue": "2 s: they hit the satellite (06-smash)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.85,
+     "shots": [
+      [
+       "06-smash",
+       2.0,
+       5.0
+      ],
+      [
+       "01-boost",
+       1.0,
+       3.0
+      ]
+     ],
+     "visuals": [
+      "stamp:\"THE PLAN\" @plan"
+     ],
+     "voice": "[giving up] And the plan was to crash. All that, and the plan was to crash.",
+     "caption": "And the plan was to crash. All that, and the plan was to crash."
+    }
+   ],
+   "notes": [
+    "FACT PROBLEM: the last line says the plan was to crash. In our own clip `03-space` they say \"let's power up these magnets and fry them\". Crashing was the backup after that failed. Please change the line before the voice is made.",
+    "The helmet clip is a close-up through glass. I can't tell if it's Roman or Tej; the voice doesn't name him, so nothing breaks.",
+    "`cloud.jpg` isn't needed any more."
+   ],
+   "photosToFind": [
+    "earth-from-orbit.jpg (NASA, public domain)",
+    "old-car-dashboard.jpg",
+    "badly-wrapped-gift.jpg",
+    "old-diving-suit.jpg"
+   ]
+  },
+  {
+   "ep": 16,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-exit",
+       0.0,
+       2.7
+      ]
+     ],
+     "cue": "3 s: the car leaves tower one (01-exit)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 0.87,
+     "shots": [
+      [
+       "02-rev",
+       0.0,
+       2.0
+      ]
+     ],
+     "visuals": [
+      "new:apartment-door.jpg @door"
+     ],
+     "voice": "[deadpan] The door was right there.",
+     "caption": "The door was right there."
+    },
+    {
+     "kind": "vo",
+     "est": 10.7,
+     "rate": 0.65,
+     "shots": [
+      [
+       "02-rev",
+       2.0,
+       9.0
+      ]
+     ],
+     "visuals": [
+      "num:\"$3,400,000\" @three",
+      "num:\"60 FT\" @sixty",
+      "num:\"~40 MPH\" @forty",
+      "new:living-room.jpg @living"
+     ],
+     "voice": "That car costs over three million dollars, and he had maybe sixty feet of living room to speed up in. That gets you to about forty.",
+     "caption": "That car costs over three million dollars, and he had maybe sixty feet of living room to speed up in. That gets you to about forty."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-slowmo",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: between the towers (03-slowmo)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.9,
+     "shots": [
+      [
+       "04-towers",
+       0.0,
+       1.8
+      ],
+      [
+       "03-slowmo",
+       2.5,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "num:\"40 MPH\" @forty",
+      "arrow:down between the towers, \"-100 FT\" @drops"
+     ],
+     "voice": "[explaining] At forty, he drops around a hundred feet before he reaches the next building.",
+     "caption": "At forty, he drops around a hundred feet before he reaches the next building."
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 0.72,
+     "shots": [
+      [
+       "03-slowmo",
+       5.0,
+       7.0
+      ],
+      [
+       "05-land",
+       0.0,
+       1.4
+      ]
+     ],
+     "visuals": [
+      "new:office-meeting-room.jpg @meeting"
+     ],
+     "voice": "[dry] So he does make it across. To a much lower meeting.",
+     "caption": "So he does make it across. To a much lower meeting."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "06-crash",
+       0.0,
+       2.0
+      ]
+     ],
+     "cue": "2 s: he smashes into tower two (06-crash)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.5,
+     "rate": 0.73,
+     "shots": [
+      [
+       "07-gallery",
+       2.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "num:\"NO BRAKES\" @brakes",
+      "arrow:to the next tower @again"
+     ],
+     "voice": "[tired] And there are no brakes, so now he has to do it again.",
+     "caption": "And there are no brakes, so now he has to do it again."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "07-gallery",
+       7.0,
+       9.0
+      ]
+     ],
+     "cue": "2 s: through the statues (07-gallery)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 0.8,
+     "shots": [
+      [
+       "07-gallery",
+       10.0,
+       12.1
+      ],
+      [
+       "07-gallery",
+       7.0,
+       9.0
+      ]
+     ],
+     "visuals": [
+      "new:terracotta-warriors.jpg @statues",
+      "num:\"2,000 YEARS\" @two"
+     ],
+     "voice": "[horrified] Not the statues! Those waited two thousand years for a quiet room.",
+     "caption": "Not the statues! Those waited two thousand years for a quiet room."
+    },
+    {
+     "kind": "vo",
+     "est": 7.5,
+     "rate": 0.56,
+     "shots": [
+      [
+       "08-dom",
+       0.0,
+       1.8
+      ],
+      [
+       "09-fall",
+       0.0,
+       2.4
+      ]
+     ],
+     "visuals": [
+      "new:insurance-paperwork.jpg @insurance"
+     ],
+     "voice": "[flat] He jumps out, and the car falls out of the building. Try explaining that to the insurance guy.",
+     "caption": "He jumps out, and the car falls out of the building. Try explaining that to the insurance guy."
+    }
+   ],
+   "notes": [
+    "Facts check: 60 ft gives about 40 mph, and crossing 150 ft at 40 mph takes 2.5 s, a drop of about 105 ft.",
+    "`contract.jpg` can stand in for the insurance paperwork. `toilet.jpg` isn't needed any more."
+   ],
+   "photosToFind": [
+    "apartment-door.jpg",
+    "living-room.jpg",
+    "office-meeting-room.jpg",
+    "terracotta-warriors.jpg",
+    "insurance-paperwork.jpg"
+   ]
+  },
+  {
+   "ep": 31,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-drill",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: the drilling rig (03-drill)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.5,
+     "rate": 0.73,
+     "shots": [
+      [
+       "05-rock",
+       0.0,
+       2.0
+      ],
+      [
+       "03-drill",
+       15.0,
+       17.0
+      ]
+     ],
+     "visuals": [
+      "num:\"18 DAYS\" @eighteen",
+      "new:map-of-texas.jpg @Texas"
+     ],
+     "voice": "[weary] A rock the size of Texas, and they noticed it eighteen days before.",
+     "caption": "A rock the size of Texas, and they noticed it eighteen days before."
+    },
+    {
+     "kind": "vo",
+     "est": 5.9,
+     "rate": 0.85,
+     "shots": [
+      [
+       "03-drill",
+       4.0,
+       6.0
+      ],
+      [
+       "03-drill",
+       10.0,
+       13.0
+      ]
+     ],
+     "visuals": [
+      "num:\"800 MILES WIDE\" @miles",
+      "num:\"800 FEET DEEP\" @FEET"
+     ],
+     "voice": "[counting] It's about eight hundred miles wide. The plan is to drill eight hundred FEET.",
+     "caption": "It's about eight hundred miles wide. The plan is to drill eight hundred FEET."
+    },
+    {
+     "kind": "vo",
+     "est": 5.5,
+     "rate": 0.55,
+     "shots": [
+      [
+       "03-drill",
+       1.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "arrow:tiny scratch on the rock @scratch",
+      "new:scratched-wood-floor.jpg @couch"
+     ],
+     "voice": "That's not a hole. That's a scratch. I've done worse moving a couch.",
+     "caption": "That's not a hole. That's a scratch. I've done worse moving a couch."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-nuke",
+       5.0,
+       7.5
+      ]
+     ],
+     "cue": "2.5 s: the bomb goes off (04-nuke)"
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.63,
+     "shots": [
+      [
+       "04-nuke",
+       7.5,
+       11.0
+      ],
+      [
+       "01-split",
+       4.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "num:\"x 1,000,000,000\" @billion",
+      "new:tsar-bomba-replica.jpg @bomb"
+     ],
+     "voice": "Students in England did the math. To split that thing, you need about a billion times the biggest bomb ever built.",
+     "caption": "Students in England did the math. To split that thing, you need about a billion times the biggest bomb ever built."
+    },
+    {
+     "kind": "vo",
+     "est": 1.5,
+     "rate": 1,
+     "shots": [
+      [
+       "04-nuke",
+       2.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"USED: 1\" @one"
+     ],
+     "voice": "[dry] They used one.",
+     "caption": "They used one."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-split",
+       7.0,
+       9.0
+      ]
+     ],
+     "cue": "2 s: the halves rush past (01-split)"
+    },
+    {
+     "kind": "vo",
+     "est": 4.3,
+     "rate": 0.7,
+     "shots": [
+      [
+       "01-split",
+       8.0,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "new:cookie-broken-in-half.jpg @cookie"
+     ],
+     "voice": "[impressed] And it splits perfectly down the middle. Like a cookie.",
+     "caption": "And it splits perfectly down the middle. Like a cookie."
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.76,
+     "shots": [
+      [
+       "06-cheer",
+       0.0,
+       4.0
+      ],
+      [
+       "01-split",
+       6.0,
+       8.0
+      ]
+     ],
+     "visuals": [
+      "num:\"2 OF THEM\" @two",
+      "arrow:to the second half @second"
+     ],
+     "voice": "[uneasy] Now there are two of them, each half of Texas, and everybody's hugging. Can somebody check the second one?",
+     "caption": "Now there are two of them, each half of Texas, and everybody's hugging. Can somebody check the second one?"
+    }
+   ],
+   "notes": [
+    "No clip shows two halves rushing past. `01-split` shows the blast, then a glowing ring around the rock. \"Splits perfectly down the middle\" has no picture except the ring opening.",
+    "`firecracker-bowling-ball.jpg` and `radioactive-texas.jpg` aren't needed any more."
+   ],
+   "photosToFind": [
+    "map-of-texas.jpg",
+    "scratched-wood-floor.jpg",
+    "tsar-bomba-replica.jpg",
+    "cookie-broken-in-half.jpg"
+   ]
+  },
+  {
+   "ep": 33,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-panel",
+       0.0,
+       3.0
+      ]
+     ],
+     "cue": "3 s: Rose on the panel, Jack in the water (01-panel)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 0.78,
+     "shots": [
+      [
+       "02-room",
+       4.0,
+       8.0
+      ]
+     ],
+     "visuals": [
+      "num:\"~30 YEARS\" @thirty",
+      "new:chair-pulled-out.jpg @Sit"
+     ],
+     "voice": "[worn out] I've been arguing about this door for almost thirty years. Sit down.",
+     "caption": "I've been arguing about this door for almost thirty years. Sit down."
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 1,
+     "shots": [
+      [
+       "02-room",
+       8.0,
+       11.0
+      ],
+      [
+       "01-panel",
+       1.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"ROOM: YES\" @room",
+      "new:pencil-floor-plan.jpg @drawings"
+     ],
+     "voice": "Yes, there's room. I've seen the drawings. Room was never the problem.",
+     "caption": "Yes, there's room. I've seen the drawings. Room was never the problem."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-waterline",
+       0.0,
+       2.5
+      ]
+     ],
+     "cue": "2.5 s: Rose on the panel, Jack holding on (03-waterline)"
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.57,
+     "shots": [
+      [
+       "02-room",
+       6.0,
+       11.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to the waterline @edge",
+      "num:\"+1 PERSON\" @Add",
+      "photo pool-float.jpg @sinks"
+     ],
+     "voice": "[explaining] Look at the edge. With one person, it's barely above the water. Add Jack, and it sinks under both of them.",
+     "caption": "Look at the edge. With one person, it's barely above the water. Add Jack, and it sinks under both of them."
+    },
+    {
+     "kind": "vo",
+     "est": 8.7,
+     "rate": 0.69,
+     "shots": [
+      [
+       "05-sink",
+       1.0,
+       7.0
+      ]
+     ],
+     "visuals": [
+      "num:\"28°F\" @twenty",
+      "photo frozen-face.jpg @water",
+      "new:heart-necklace.jpg @necklace"
+     ],
+     "voice": "[serious] And that water is twenty eight degrees. So then nobody gets to be old and throw a necklace in the sea.",
+     "caption": "And that water is twenty eight degrees. So then nobody gets to be old and throw a necklace in the sea."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "04-hands",
+       1.0,
+       3.0
+      ]
+     ],
+     "cue": "2 s: their hands (04-hands)"
+    },
+    {
+     "kind": "vo",
+     "est": 5.5,
+     "rate": 0.71,
+     "shots": [
+      [
+       "02-room",
+       14.0,
+       17.9
+      ]
+     ],
+     "visuals": [
+      "new:life-jacket.jpg @jacket",
+      "stamp:\"IT WORKED\" @held"
+     ],
+     "voice": "[excited] BUT. MythBusters tied her life jacket underneath, and it held them both up.",
+     "caption": "BUT. MythBusters tied her life jacket underneath, and it held them both up."
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 0.59,
+     "shots": [
+      [
+       "03-waterline",
+       3.0,
+       6.0
+      ]
+     ],
+     "visuals": [
+      "arrow:to her life jacket @her"
+     ],
+     "voice": "[slowly] So he had a way. It was on her the whole time.",
+     "caption": "So he had a way. It was on her the whole time."
+    },
+    {
+     "kind": "vo",
+     "est": 5.1,
+     "rate": 1,
+     "shots": [
+      [
+       "05-sink",
+       8.0,
+       14.0
+      ]
+     ],
+     "visuals": [
+      "new:pencil-sketch-portrait.jpg @drew",
+      "photo life-jacket (reuse) @jacket"
+     ],
+     "voice": "[heartbroken] He drew her for an hour, and he never noticed the jacket.",
+     "caption": "He drew her for an hour, and he never noticed the jacket."
+    }
+   ],
+   "notes": [
+    "`03-waterline` is a close-up of Rose's face. The edge of the panel and the water can't be seen, so \"Look at the edge\" plays on `02-room` 6-11, where the waterline shows.",
+    "`04-hands` shows Jack's face more than their hands.",
+    "Very dark blue footage. Labels must be bright and stay in the top third."
+   ],
+   "photosToFind": [
+    "chair-pulled-out.jpg",
+    "pencil-floor-plan.jpg",
+    "heart-necklace.jpg",
+    "life-jacket.jpg",
+    "pencil-sketch-portrait.jpg"
+   ]
+  },
+  {
+   "ep": 35,
+   "beats": [
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "03-zippo",
+       0.5,
+       3.5
+      ]
+     ],
+     "cue": "3 s: McClane flicks the lighter (03-zippo)"
+    },
+    {
+     "kind": "vo",
+     "est": 6.7,
+     "rate": 0.9,
+     "shots": [
+      [
+       "03-zippo",
+       3.0,
+       6.0
+      ],
+      [
+       "05-plane",
+       1.0,
+       4.0
+      ]
+     ],
+     "visuals": [
+      "num:\"PLANE vs LIGHTER\" @lighter"
+     ],
+     "voice": "[resigned] He's going to blow up a plane with a lighter. In the snow. Go on, then.",
+     "caption": "He's going to blow up a plane with a lighter. In the snow. Go on, then."
+    },
+    {
+     "kind": "vo",
+     "est": 7.9,
+     "rate": 0.96,
+     "shots": [
+      [
+       "04-snow",
+       0.0,
+       3.6
+      ],
+      [
+       "03-zippo",
+       6.0,
+       10.0
+      ]
+     ],
+     "visuals": [
+      "new:oil-lamp.jpg @lamp",
+      "num:\"LIGHTS ABOVE ~100°F\" @hundred",
+      "photo match-in-water.jpg @light"
+     ],
+     "voice": "Jet fuel isn't gasoline. It's closer to lamp oil. Below about a hundred degrees, it doesn't want to light.",
+     "caption": "Jet fuel isn't gasoline. It's closer to lamp oil. Below about a hundred degrees, it doesn't want to light."
+    },
+    {
+     "kind": "vo",
+     "est": 4.7,
+     "rate": 0.66,
+     "shots": [
+      [
+       "04-snow",
+       0.5,
+       3.6
+      ]
+     ],
+     "visuals": [
+      "new:snowman.jpg @snowman"
+     ],
+     "voice": "[dry] That's snow. It's freezing. He'd have better luck burning the snowman.",
+     "caption": "That's snow. It's freezing. He'd have better luck burning the snowman."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "01-trail",
+       1.7,
+       4.2
+      ]
+     ],
+     "cue": "2.5 s: the flame races down the trail (02-race)"
+    },
+    {
+     "kind": "vo",
+     "est": 11.5,
+     "rate": 0.57,
+     "shots": [
+      [
+       "02-race",
+       0.0,
+       2.2
+      ],
+      [
+       "05-plane",
+       0.0,
+       4.3
+      ]
+     ],
+     "visuals": [
+      "num:\"FIRE: A FEW FT/S\" @few",
+      "photo snail.jpg @ground",
+      "num:\"PLANE: 100+ MPH\" @hundred"
+     ],
+     "voice": "[amused] And look at it go! It's chasing a plane. Fire on the ground moves a few feet a second. That plane's doing over a hundred miles an hour.",
+     "caption": "And look at it go! It's chasing a plane. Fire on the ground moves a few feet a second. That plane's doing over a hundred miles an hour."
+    },
+    {
+     "kind": "play",
+     "shots": [
+      [
+       "06-boom",
+       5.5,
+       7.5
+      ]
+     ],
+     "cue": "2 s: the explosion (06-boom)"
+    },
+    {
+     "kind": "vo",
+     "est": 2.3,
+     "rate": 1,
+     "shots": [
+      [
+       "07-mcclane",
+       0.0,
+       2.5
+      ]
+     ],
+     "visuals": [
+      "stamp:\"IMPOSSIBLE\" @Impossible"
+     ],
+     "voice": "[cheering] Yes! [catching himself] I mean, no. Impossible.",
+     "caption": "Yes! I mean, no. Impossible."
+    },
+    {
+     "kind": "vo",
+     "est": 7.1,
+     "rate": 0.86,
+     "shots": [
+      [
+       "07-mcclane",
+       2.5,
+       4.6
+      ],
+      [
+       "03-zippo",
+       9.0,
+       13.0
+      ]
+     ],
+     "visuals": [
+      "photo plane-island.jpg @gone",
+      "new:puddle.jpg @puddle"
+     ],
+     "voice": "In real life the bad guys are gone, and he's a wet man yelling at a puddle.",
+     "caption": "In real life the bad guys are gone, and he's a wet man yelling at a puddle."
+    },
+    {
+     "kind": "vo",
+     "est": 2.7,
+     "rate": 0.67,
+     "shots": [
+      [
+       "06-boom",
+       6.5,
+       8.3
+      ]
+     ],
+     "visuals": [
+      "new:christmas-tree.jpg @Christmas"
+     ],
+     "voice": "[quietly] Still watching it every Christmas, though.",
+     "caption": "Still watching it every Christmas, though."
+    }
+   ],
+   "notes": [
+    "`03-zippo` has McClane's famous swear line somewhere in the first 5.5 s, under the film moment. Mute the word or pick the silent part.",
+    "`02-race` is 2.2 s, so the 2.5 s film moment uses `01-trail` 1.7-4.2 (same flame).",
+    "In `07-mcclane` he's laughing, not yelling at a puddle. The puddle photo carries the joke."
+   ],
+   "photosToFind": [
+    "oil-lamp.jpg",
+    "snowman.jpg",
+    "puddle.jpg",
+    "christmas-tree.jpg"
+   ]
+  }
+ ]
+}
