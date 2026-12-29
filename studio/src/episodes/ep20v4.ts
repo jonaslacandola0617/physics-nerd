@@ -16,6 +16,7 @@ export const ep20v4: Episode = {
     {kind: 'vo', from: 0, to: 2.28, clip: {file: 'ep20/clips/01-waves.mp4', start: 3.5, rate: 0.789, zoom: 0.06, label: "Then why are we still standing here?"}},
     {kind: 'vo', from: 2.28, to: 5.89, clip: {file: 'ep20/clips/03-rolling.mp4', start: 13, rate: 0.942, zoom: 0.06, label: "An hour on this planet is seven years at home. So they"}, overlays: [
       {type: 'pop', text: "1 HOUR = 7 YEARS", x: 50, y: 20, at: 0.26, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep20/assets/muddy-boots-walking.jpg', emoji: '', corner: 'inset', at: 3.53, dur: 1.5},
     ]},
     {kind: 'vo', from: 5.89, to: 8.08, clip: {file: 'ep20/clips/01-waves.mp4', start: 1, rate: 0.913, label: "walked. Nice and slow."}},
     {kind: 'vo', from: 8.08, to: 12.94, clip: {file: 'ep20/clips/03-rolling.mp4', start: 0, zoom: 0.06, label: "The wave is fair, though. A black hole that big really could pull an ocean into a bulge."}, overlays: [
@@ -27,7 +28,9 @@ export const ep20v4: Episode = {
       {type: 'pop', text: "4,000 FT", x: 50, y: 20, at: 0.64, dur: 1.6, color: '#FFD60A'},
       {type: 'pop', text: "2,000+ PSI", x: 50, y: 20, at: 3.76, dur: 1.6, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 17.56, to: 21.09, clip: {file: 'ep20/clips/03-rolling.mp4', start: 1, zoom: 0.06, label: "on every square inch. Your car tire has thirty five."}},
+    {kind: 'vo', from: 17.56, to: 21.09, clip: {file: 'ep20/clips/03-rolling.mp4', start: 1, zoom: 0.06, label: "on every square inch. Your car tire has thirty five."}, overlays: [
+      {type: 'meme', file: 'ep20/assets/car-tire-gauge.jpg', emoji: '', corner: 'inset', at: 1.89, dur: 1.5},
+    ]},
     {kind: 'vo', from: 21.09, to: 23.45, clip: {file: 'ep20/clips/04-lift.mp4', start: 2, zoom: 0.06, label: "So the only plan is, don't be under it."}},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep20/clips/film3_v4.mp4', start: 0, label: "05-over 0-2: 2 s: the ship tumbles off the back (05-over)"}},
@@ -36,6 +39,7 @@ export const ep20v4: Episode = {
     {kind: 'vo', from: 27.12, to: 28.2, clip: {file: 'ep20/clips/06-drain_v4.mp4', start: 0, label: "to dry. At"}},
     {kind: 'vo', from: 28.2, to: 31.36, clip: {file: 'ep20/clips/04-lift.mp4', start: 14, rate: 0.949, zoom: 0.06, label: "seven years an hour. I've had shorter bus rides."}, overlays: [
       {type: 'pop', text: "7 YEARS AN HOUR", x: 50, y: 20, at: 0.0, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep20/assets/people-waiting-bus-stop.jpg', emoji: '', corner: 'inset', at: 2.21, dur: 0.91},
     ]},
   ],
 };

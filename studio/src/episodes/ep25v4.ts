@@ -36,6 +36,7 @@ export const ep25v4: Episode = {
     ]},
     {kind: 'vo', from: 21.6, to: 25.12, clip: {file: 'ep25/clips/07-out.mp4', start: 3, rate: 0.909, zoom: 0.06, label: "Twenty miles, and somebody at that airport still lost my bag."}, overlays: [
       {type: 'pop', text: "20+ MILES", x: 50, y: 20, at: 0.14, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep25/assets/lost-luggage-carousel.jpg', emoji: '', corner: 'inset', at: 2.57, dur: 0.91},
     ]},
   ],
 };

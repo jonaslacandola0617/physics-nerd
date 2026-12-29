@@ -19,7 +19,7 @@ export const ep24v4: Episode = {
     ]},
     {kind: 'vo', from: 8.88, to: 14.86, clip: {file: 'ep24/clips/04-surface.mp4', start: 3, zoom: 0.06, label: "You could fly through it asleep. NASA has sent over a dozen probes through, and nobody yelled once."}, overlays: [
       {type: 'meme', file: 'ep24/assets/blindfold.jpg', emoji: '', corner: 'inset', at: 0.83, dur: 1.5},
-      {type: 'pop', text: "12+ PROBES, 0 HITS", x: 50, y: 20, at: 3.17, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep24/assets/space-probe.jpg', emoji: '', corner: 'inset', at: 3.38, dur: 1.5},
     ]},
     // film moment
     {kind: 'play', dur: 2.5, clip: {file: 'ep24/clips/film2_v4.mp4', start: 0, label: "03-ties 8.3-10.8: 2.5 s: a fighter hits a rock (03-ties)"}},

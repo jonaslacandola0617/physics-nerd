@@ -22,18 +22,24 @@ export const ep34v4: Episode = {
     ]},
     {kind: 'vo', from: 7.95, to: 12.38, clip: {file: 'ep34/clips/04-guards.mp4', start: 7, rate: 0.903, zoom: 0.06, label: "That's several sonic booms. Indoors. Next to the good plates."}, overlays: [
       {type: 'pop', text: "SONIC BOOM", x: 50, y: 20, at: 0.76, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep34/assets/stack-of-plates.jpg', emoji: '', corner: 'inset', at: 3.48, dur: 0.91},
     ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep34/clips/film2_v4.mp4', start: 0, label: "02-poke 5-7: 2 s: he moves a guard's arm (02-poke)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0.1, volume: 0.9}, {type: 'sfx', name: 'pop', at: 0.9, volume: 0.9}]},
-    {kind: 'vo', from: 12.38, to: 16.87, clip: {file: 'ep34/clips/04-guards.mp4', start: 2, rate: 0.891, zoom: 0.06, label: "No, don't touch the guard. At that speed, a poke is a car accident."}},
-    {kind: 'vo', from: 16.87, to: 20.15, clip: {file: 'ep34/clips/04-guards.mp4', start: 12, zoom: 0.06, label: "He just rearranged a man's whole skeleton for a joke."}},
+    {kind: 'vo', from: 12.38, to: 16.87, clip: {file: 'ep34/clips/04-guards.mp4', start: 2, rate: 0.891, zoom: 0.06, label: "No, don't touch the guard. At that speed, a poke is a car accident."}, overlays: [
+      {type: 'meme', file: 'ep34/assets/dented-car-door.jpg', emoji: '', corner: 'inset', at: 3.54, dur: 0.91},
+    ]},
+    {kind: 'vo', from: 16.87, to: 20.15, clip: {file: 'ep34/clips/04-guards.mp4', start: 12, zoom: 0.06, label: "He just rearranged a man's whole skeleton for a joke."}, overlays: [
+      {type: 'meme', file: 'ep34/assets/skeleton-model.jpg', emoji: '', corner: 'inset', at: 1.6, dur: 1.5},
+    ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep34/clips/film3_v4.mp4', start: 0, label: "05-snap 2.5-4.5: 2 s: the guards go flying (05-snap)"}, overlays: [{type: 'sfx', name: 'boom', at: 0.1, volume: 1}, {type: 'sfx', name: 'whoosh', at: 0.6, volume: 0.9}, {type: 'sfx', name: 'metal_pipe', at: 1.2, volume: 0.5}]},
     {kind: 'vo', from: 20.15, to: 26.19, clip: {file: 'ep34/clips/01-stroll_v4.mp4', start: 1, rate: 0.828, zoom: 0.06, label: "And wait. He's got headphones on. The whole room is frozen, but the song is playing at normal speed?"}, overlays: [
       {type: 'arrow', x1: 78, y1: 30, x2: 55, y2: 48, at: 1.51, dur: 1.7},
     ]},
     {kind: 'vo', from: 26.19, to: 29.39, clip: {file: 'ep34/clips/01-stroll_v4.mp4', start: 5, zoom: 0.06, label: "The tape isn't fast. HE'S fast. I believed"}, overlays: [
-      {type: 'stamp', text: "TAPE 1x · HIM 1000x", good: false, at: 0.95, dur: 1.5},
+      {type: 'meme', file: 'ep34/assets/cassette-tape.jpg', emoji: '', corner: 'inset', at: 0.24, dur: 0.96},
+      {type: 'stamp', text: "TAPE 1x · HIM 1000x", good: false, at: 1.24, dur: 1.5},
     ]},
     {kind: 'vo', from: 29.39, to: 31.76, clip: {file: 'ep34/clips/04-guards.mp4', start: 8, zoom: 0.06, label: "everything else, and the tape is what broke me."}},
   ],

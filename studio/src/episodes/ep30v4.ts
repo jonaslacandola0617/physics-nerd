@@ -36,10 +36,12 @@ export const ep30v4: Episode = {
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep30/clips/film3_v4.mp4', start: 0, label: "02-roof 3-5: 2 s: Rachel and Batman on the roof (02-roof)"}},
     {kind: 'vo', from: 21.42, to: 25.2, clip: {file: 'ep30/clips/02-roof.mp4', start: 5, zoom: 0.06, label: "She's fine. Hair's fine. My back hurts from my chair."}, overlays: [
-      {type: 'arrow', x1: 28, y1: 45, x2: 46, y2: 14, at: 1.1, dur: 1.7},
+      {type: 'arrow', x1: 28, y1: 45, x2: 46, y2: 14, at: 1.1, dur: 1.69},
+      {type: 'meme', file: 'ep30/assets/office-chair.jpg', emoji: '', corner: 'inset', at: 2.83, dur: 0.91},
     ]},
     {kind: 'vo', from: 25.2, to: 28.12, clip: {file: 'ep30/clips/03-cape.mp4', start: 0, zoom: 0.06, label: "Hang on. The Joker's still upstairs. With all the"}, overlays: [
-      {type: 'arrow', x1: 50, y1: 52, x2: 50, y2: 16, at: 1.66, dur: 1.26},
+      {type: 'arrow', x1: 50, y1: 52, x2: 50, y2: 16, at: 1.66, dur: 1.14},
+      {type: 'meme', file: 'ep30/assets/party-guests-with-champagne.jpg', emoji: '', corner: 'inset', at: 2.84, dur: 1.5},
     ]},
     {kind: 'vo', from: 28.12, to: 30.48, clip: {file: 'ep30/clips/01-catch.mp4', start: 0, zoom: 0.06, label: "guests. Batman? Buddy?"}},
   ],

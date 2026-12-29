@@ -19,6 +19,7 @@ export const ep29v4: Episode = {
     {kind: 'vo', from: 5.24, to: 11.94, clip: {file: 'ep29/clips/03-space.mp4', start: 0, rate: 0.597, zoom: 0.06, label: "To stay up there you need to go seventeen thousand miles an hour. Sideways. My car shakes at seventy."}, overlays: [
       {type: 'pop', text: "17,000 MPH, SIDEWAYS", x: 50, y: 20, at: 1.62, dur: 1.6, color: '#FFD60A'},
       {type: 'arrow', x1: 28, y1: 18, x2: 76, y2: 18, at: 3.91, dur: 1.7},
+      {type: 'meme', file: 'ep29/assets/old-car-dashboard.jpg', emoji: '', corner: 'inset', at: 5.75, dur: 0.91},
     ]},
     // film moment
     {kind: 'play', dur: 2.5, clip: {file: 'ep29/clips/film2_v4.mp4', start: 0, label: "02-float 0-2.5: 2.5 s: the taped car floating (02-float)"}},
@@ -31,7 +32,9 @@ export const ep29v4: Episode = {
     ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep29/clips/film3_v4.mp4', start: 0, label: "05-helmet 0-2: 2 s: Roman in his helmet (05-helmet)"}},
-    {kind: 'vo', from: 18.81, to: 22.59, clip: {file: 'ep29/clips/05-helmet.mp4', start: 1, rate: 0.794, zoom: 0.06, label: "And those are DIVING suits. Those keep the pressure out."}},
+    {kind: 'vo', from: 18.81, to: 22.59, clip: {file: 'ep29/clips/05-helmet.mp4', start: 1, rate: 0.794, zoom: 0.06, label: "And those are DIVING suits. Those keep the pressure out."}, overlays: [
+      {type: 'meme', file: 'ep29/assets/old-diving-suit.jpg', emoji: '', corner: 'inset', at: 0.97, dur: 1.5},
+    ]},
     {kind: 'vo', from: 22.59, to: 24.53, clip: {file: 'ep29/clips/03-space.mp4', start: 14, rate: 0.928, label: "Up here you need it to stay in."}},
     {kind: 'vo', from: 24.53, to: 25.39, clip: {file: 'ep29/clips/03-space.mp4', start: 4, label: "So they've got the"}},
     {kind: 'vo', from: 25.39, to: 27.11, clip: {file: 'ep29/clips/05-helmet.mp4', start: 2, label: "right idea, inside out."}},

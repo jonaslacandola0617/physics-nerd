@@ -230,7 +230,7 @@
 - 07-gallery 2-6 | num:"NO BRAKES" @brakes ; arrow:to the next tower @again
 > 07-gallery 7-9
 - 07-gallery 10.8-12.1; 07-gallery 7-8 | new:terracotta-warriors.jpg @statues
-- 08-dom 0-1.8; 09-fall 0-2.4 | new:insurance-paperwork.jpg @insurance
+- 08-dom 0-1.8; 09-fall 0-2.4 | photo contract.jpg @insurance
 ! Facts check: 60 ft gives about 40 mph, and crossing 150 ft at 40 mph takes 2.5 s, a drop of about 105 ft.
 ! `contract.jpg` can stand in for the insurance paperwork. `toilet.jpg` isn't needed any more.
 # 31

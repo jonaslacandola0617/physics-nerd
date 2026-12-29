@@ -39,6 +39,8 @@ export const ep18v4: Episode = {
     {kind: 'vo', from: 24.21, to: 26.52, clip: {file: 'ep18/clips/02-zerog.mp4', start: 8, zoom: 0.06, label: "Nobody braced. They're ASLEEP."}, overlays: [
       {type: 'pop', text: "NOBODY BRACED", x: 50, y: 20, at: 0.54, dur: 1.6, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 26.52, to: 31.28, clip: {file: 'ep18/clips/05-wake.mp4', start: 0, rate: 0.987, zoom: 0.06, label: "Then they wake up underwater, totally calm. I wake up worse than that on Mondays."}},
+    {kind: 'vo', from: 26.52, to: 31.28, clip: {file: 'ep18/clips/05-wake.mp4', start: 0, rate: 0.987, zoom: 0.06, label: "Then they wake up underwater, totally calm. I wake up worse than that on Mondays."}, overlays: [
+      {type: 'meme', file: 'ep18/assets/alarm-clock.jpg', emoji: '', corner: 'inset', at: 3.81, dur: 0.91},
+    ]},
   ],
 };

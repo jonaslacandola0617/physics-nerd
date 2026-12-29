@@ -13,10 +13,14 @@ export const ep19v4: Episode = {
   beats: [
     // film moment
     {kind: 'play', dur: 2.4, clip: {file: 'ep19/clips/film1_v4.mp4', start: 0, label: "03-ship 3.4-5.8: 3 s: Gipsy walks in dragging the ship (03-ship)"}},
-    {kind: 'vo', from: 0, to: 3.05, clip: {file: 'ep19/clips/03-ship.mp4', start: 3.5, rate: 0.820, zoom: 0.06, label: "He brought a boat. To a fist fight."}},
+    {kind: 'vo', from: 0, to: 3.05, clip: {file: 'ep19/clips/03-ship.mp4', start: 3.5, rate: 0.820, zoom: 0.06, label: "He brought a boat. To a fist fight."}, overlays: [
+      {type: 'meme', file: 'ep19/assets/boxing-gloves.jpg', emoji: '', corner: 'inset', at: 1.98, dur: 1.03},
+    ]},
     {kind: 'vo', from: 3.05, to: 5.08, clip: {file: 'ep19/clips/03-ship.mp4', start: 9, label: "Coolest shot in the movie."}},
     {kind: 'vo', from: 5.08, to: 6.77, clip: {file: 'ep19/clips/03-ship.mp4', start: 6, label: "I hate that I have to do this."}},
-    {kind: 'vo', from: 6.77, to: 11.16, clip: {file: 'ep19/clips/03-ship.mp4', start: 4, zoom: 0.06, label: "A ship is a big hollow box. It's built for water to hold up the whole bottom at"}},
+    {kind: 'vo', from: 6.77, to: 11.16, clip: {file: 'ep19/clips/03-ship.mp4', start: 4, zoom: 0.06, label: "A ship is a big hollow box. It's built for water to hold up the whole bottom at"}, overlays: [
+      {type: 'meme', file: 'ep19/assets/empty-cardboard-box.jpg', emoji: '', corner: 'inset', at: 1.42, dur: 1.5},
+    ]},
     {kind: 'vo', from: 11.16, to: 13.51, clip: {file: 'ep19/clips/03-ship.mp4', start: 0, zoom: 0.06, label: "once. Not for one hand on the end."}},
     // film moment
     {kind: 'play', dur: 2.4, clip: {file: 'ep19/clips/film2_v4.mp4', start: 0, label: "01-swing 0-2.4: 2.5 s: the swing (01-swing)"}},
@@ -32,6 +36,8 @@ export const ep19v4: Episode = {
       {type: 'meme', file: 'ep17/assets/crushed-can.jpg', emoji: '', corner: 'inset', at: 1.63, dur: 0.93},
     ]},
     {kind: 'vo', from: 24.27, to: 26.07, clip: {file: 'ep19/clips/03-ship.mp4', start: 9.5, rate: 0.833, label: "And somewhere, there's a captain"}},
-    {kind: 'vo', from: 26.07, to: 27.28, clip: {file: 'ep19/clips/03-ship.mp4', start: 3, rate: 0.826, label: "filling out a form."}},
+    {kind: 'vo', from: 26.07, to: 27.28, clip: {file: 'ep19/clips/03-ship.mp4', start: 3, rate: 0.826, label: "filling out a form."}, overlays: [
+      {type: 'meme', file: 'ep19/assets/man-filling-out-form.jpg', emoji: '', corner: 'inset', at: 0.26, dur: 0.91},
+    ]},
   ],
 };

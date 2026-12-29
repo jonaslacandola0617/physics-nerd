@@ -27,6 +27,7 @@ export const ep21v4: Episode = {
     {kind: 'vo', from: 9.84, to: 16, clip: {file: 'ep21/clips/03-blast.mp4', start: 7, zoom: 0.06, label: "Fighter pilots start blacking out around nine G's. This is way past that, and his seat belt is a vegetable drawer."}, overlays: [
       {type: 'meme', file: 'ep26/assets/fighter-jet.jpg', emoji: '', corner: 'inset', at: 0.25, dur: 1.49},
       {type: 'pop', text: "~9 G: PILOTS BLACK OUT", x: 50, y: 20, at: 1.78, dur: 1.6, color: '#FFD60A'},
+      {type: 'meme', file: 'ep21/assets/vegetable-drawer.jpg', emoji: '', corner: 'inset', at: 5.05, dur: 1.07},
     ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep21/clips/film3_v4.mp4', start: 0, label: "01-launch 7-9: 2 s: the fridge slams and tumbles (04-tumble)"}},

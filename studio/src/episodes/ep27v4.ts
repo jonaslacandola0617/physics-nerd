@@ -31,15 +31,19 @@ export const ep27v4: Episode = {
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep27/clips/film3_v4.mp4', start: 0, label: "01-lift 0-2: 2 s: the underside (04-under)"}},
     {kind: 'vo', from: 13.87, to: 16.56, clip: {file: 'ep27/clips/02-float.mp4', start: 0, zoom: 0.06, label: "And the whole city stays perfectly level."}, overlays: [
-      {type: 'pop', text: "PERFECTLY LEVEL", x: 50, y: 20, at: 1.99, dur: 1.6, color: '#FFD60A'},
+      {type: 'pop', text: "PERFECTLY LEVEL", x: 50, y: 20, at: 1.99, dur: 0.75, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 16.56, to: 18.69, clip: {file: 'ep27/clips/01-lift.mp4', start: 2, label: "My table wobbles with a napkin under it."}},
+    {kind: 'vo', from: 16.56, to: 18.69, clip: {file: 'ep27/clips/01-lift.mp4', start: 2, label: "My table wobbles with a napkin under it."}, overlays: [
+      {type: 'meme', file: 'ep27/assets/wobbly-table-napkin.jpg', emoji: '', corner: 'inset', at: 0.09, dur: 1.5},
+    ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep27/clips/film4_v4.mp4', start: 0, label: "05-blast 4-6: 2 s: the core breaks up (05-blast)"}},
     {kind: 'vo', from: 18.69, to: 21.98, clip: {file: 'ep27/clips/05-blast.mp4', start: 0, zoom: 0.06, label: "Then the good guys fix it. By blowing it up. In the"}},
     {kind: 'vo', from: 21.98, to: 23.49, clip: {file: 'ep27/clips/05-blast.mp4', start: 6, label: "sky. Above the ground."}, overlays: [
       {type: 'pop', text: "ABOVE THE GROUND", x: 50, y: 20, at: 0.56, dur: 0.91, color: '#FFD60A'},
     ]},
-    {kind: 'vo', from: 23.49, to: 26.56, clip: {file: 'ep27/clips/06-ultron.mp4', start: 1, zoom: 0.06, label: "So now it's raining downtown. Take an umbrella."}},
+    {kind: 'vo', from: 23.49, to: 26.56, clip: {file: 'ep27/clips/06-ultron.mp4', start: 1, zoom: 0.06, label: "So now it's raining downtown. Take an umbrella."}, overlays: [
+      {type: 'meme', file: 'ep27/assets/umbrella-in-rain.jpg', emoji: '', corner: 'inset', at: 2.12, dur: 0.91},
+    ]},
   ],
 };

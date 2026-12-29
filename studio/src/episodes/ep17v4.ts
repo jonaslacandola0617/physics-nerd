@@ -23,8 +23,13 @@ export const ep17v4: Episode = {
     ]},
     // film moment
     {kind: 'play', dur: 2.5, clip: {file: 'ep17/clips/film2_v4.mp4', start: 0, label: "03-plates 0-2.5: 2.5 s: the suit unfolds (03-plates)"}},
-    {kind: 'vo', from: 11.72, to: 15.99, clip: {file: 'ep17/clips/03-plates.mp4', start: 3, rate: 0.937, zoom: 0.06, label: "This is a great scene. It is. I'm just asking where the motors are."}},
-    {kind: 'vo', from: 15.99, to: 18.86, clip: {file: 'ep17/clips/03-plates.mp4', start: 7, zoom: 0.06, label: "And the wires. And the battery. There's no room"}},
+    {kind: 'vo', from: 11.72, to: 15.99, clip: {file: 'ep17/clips/03-plates.mp4', start: 3, rate: 0.937, zoom: 0.06, label: "This is a great scene. It is. I'm just asking where the motors are."}, overlays: [
+      {type: 'meme', file: 'ep17/assets/electric-motor.jpg', emoji: '', corner: 'inset', at: 3.32, dur: 0.91},
+    ]},
+    {kind: 'vo', from: 15.99, to: 18.86, clip: {file: 'ep17/clips/03-plates.mp4', start: 7, zoom: 0.06, label: "And the wires. And the battery. There's no room"}, overlays: [
+      {type: 'meme', file: 'ep17/assets/tangled-wires.jpg', emoji: '', corner: 'inset', at: 0.29, dur: 1.11},
+      {type: 'meme', file: 'ep17/assets/car-battery.jpg', emoji: '', corner: 'inset', at: 1.44, dur: 1.5},
+    ]},
     {kind: 'vo', from: 18.86, to: 21.23, clip: {file: 'ep17/clips/02-case.mp4', start: 12, zoom: 0.06, label: "left in there. He'd have to leave out the pants."}},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep17/clips/film3_v4.mp4', start: 0, label: "04-done 0-2: 2 s: the mask closes (04-done)"}},
