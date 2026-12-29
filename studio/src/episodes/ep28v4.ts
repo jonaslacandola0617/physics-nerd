@@ -42,6 +42,8 @@ export const ep28v4: Episode = {
     {kind: 'vo', from: 20.05, to: 25.42, clip: {file: 'ep28/clips/05-float.mp4', start: 2, rate: 0.764, zoom: 0.06, label: "And now he's telling her how pretty the sun is. It's beautiful. I'm crying."}, overlays: [
       {type: 'meme', file: 'ep28/assets/sunrise-from-orbit.jpg', emoji: '', corner: 'inset', at: 1.88, dur: 1.40},
     ]},
-    {kind: 'vo', from: 25.42, to: 27.52, clip: {file: 'ep28/clips/05-float.mp4', start: 4, label: "It makes no sense, and I'm crying."}},
+    {kind: 'vo', from: 25.42, to: 27.52, clip: {file: 'ep28/clips/05-float.mp4', start: 4, label: "It makes no sense, and I'm crying."}, overlays: [
+      {type: 'meme', file: 'ep28/assets/cut-onion.jpg', emoji: '', corner: 'inset', at: 0.65, dur: 1.40},
+    ]},
   ],
 };

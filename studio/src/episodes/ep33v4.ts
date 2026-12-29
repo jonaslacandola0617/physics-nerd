@@ -34,11 +34,13 @@ export const ep33v4: Episode = {
     {kind: 'play', dur: 2, clip: {file: 'ep33/clips/film3_v4.mp4', start: 0, label: "04-hands 1-3: 2 s: their hands (04-hands)"}},
     {kind: 'vo', from: 20.1, to: 24.46, clip: {file: 'ep33/clips/02-room.mp4', start: 14, rate: 0.894, zoom: 0.06, label: "BUT. MythBusters tied her life jacket underneath, and it held them both up."}, overlays: [
       {type: 'meme', file: 'ep33/assets/life-jacket.jpg', emoji: '', corner: 'inset', at: 2.07, dur: 1.40},
-      {type: 'stamp', text: "IT WORKED", good: true, at: 3.52, dur: 1.60},
+      {type: 'stamp', text: "IT WORKED", good: true, at: 3.52, dur: 1.46},
     ]},
     {kind: 'vo', from: 24.46, to: 27.52, clip: {file: 'ep33/clips/03-waterline.mp4', start: 3, rate: 0.980, zoom: 0.06, label: "So he had a way. It was on her the whole time."}, overlays: [
-      {type: 'meme', file: 'memes/speed_laughing.webm', emoji: '', corner: 'br', scale: 0.75, start: 2.6, volume: -80, at: 2.26, dur: 1.40},
+      {type: 'meme', file: 'memes/scott_no_god_please_no.mp4', emoji: '', corner: 'inset', scale: 0.82, start: 0.0, volume: -80, at: 0.66, dur: 1.40},
     ]},
-    {kind: 'vo', from: 27.52, to: 31.12, clip: {file: 'ep33/clips/05-sink.mp4', start: 8, zoom: 0.06, label: "He drew her for an hour, and he never noticed the jacket."}},
+    {kind: 'vo', from: 27.52, to: 31.12, clip: {file: 'ep33/clips/05-sink.mp4', start: 8, zoom: 0.06, label: "He drew her for an hour, and he never noticed the jacket."}, overlays: [
+      {type: 'meme', file: 'ep33/assets/sketchbook.jpg', emoji: '', corner: 'inset', at: 0.28, dur: 1.40},
+    ]},
   ],
 };

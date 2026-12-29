@@ -15,8 +15,9 @@ export const ep20v4: Episode = {
     {kind: 'play', dur: 3.5, clip: {file: 'ep20/clips/film1_v4.mp4', start: 0, label: "01-waves 0-3.5: 3 s: \"Those aren't mountains.\" (01-waves)"}},
     {kind: 'vo', from: 0, to: 2.28, clip: {file: 'ep20/clips/01-waves.mp4', start: 3.5, rate: 0.789, zoom: 0.06, label: "Then why are we still standing here?"}},
     {kind: 'vo', from: 2.28, to: 5.89, clip: {file: 'ep20/clips/03-rolling.mp4', start: 13, rate: 0.942, zoom: 0.06, label: "An hour on this planet is seven years at home. So they"}, overlays: [
-      {type: 'pop', text: "1 HOUR = 7 YEARS", x: 50, y: 20, at: 0.26, dur: 1.60, color: '#FFD60A'},
-      {type: 'meme', file: 'ep20/assets/muddy-boots-walking.jpg', emoji: '', corner: 'inset', at: 3.55, dur: 1.40},
+      {type: 'pop', text: "1 HOUR = 7 YEARS", x: 50, y: 20, at: 0.26, dur: 1.16, color: '#FFD60A'},
+      {type: 'meme', file: 'ep20/assets/wall-calendar.jpg', emoji: '', corner: 'inset', at: 1.46, dur: 1.11},
+      {type: 'meme', file: 'ep20/assets/muddy-boots-walking.jpg', emoji: '', corner: 'inset', at: 3.55, dur: 0.95},
     ]},
     {kind: 'vo', from: 5.89, to: 8.08, clip: {file: 'ep20/clips/01-waves.mp4', start: 1, rate: 0.913, label: "walked. Nice and slow."}},
     {kind: 'vo', from: 8.08, to: 12.94, clip: {file: 'ep20/clips/03-rolling.mp4', start: 0, zoom: 0.06, label: "The wave is fair, though. A black hole that big really could pull an ocean into a bulge."}},

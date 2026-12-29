@@ -18,7 +18,7 @@ export const ep22v4: Episode = {
     ]},
     {kind: 'vo', from: 1.62, to: 2.79, clip: {file: 'ep22/clips/03-shot.mp4', start: 2, label: "Let me have this."}},
     {kind: 'vo', from: 2.79, to: 4.89, clip: {file: 'ep22/clips/03-shot.mp4', start: 2, label: "That bullet crosses the roof in about eighteen"}, overlays: [
-      {type: 'pop', text: "BULLET: 18 MS", x: 50, y: 20, at: 1.67, dur: 1.60, color: '#FFD60A'},
+      {type: 'meme', file: 'ep22/assets/stopwatch.jpg', emoji: '', corner: 'inset', at: 1.61, dur: 1.40},
     ]},
     {kind: 'vo', from: 4.89, to: 8.8, clip: {file: 'ep22/clips/01-dodge.mp4', start: 0, zoom: 0.06, label: "milliseconds. Your brain needs around two hundred to notice a loud noise."}, overlays: [
       {type: 'pop', text: "YOUR BRAIN: 200 MS", x: 50, y: 20, at: 2.01, dur: 1.60, color: '#FFD60A'},
@@ -27,7 +27,7 @@ export const ep22v4: Episode = {
     // film moment
     {kind: 'play', dur: 2.5, clip: {file: 'ep22/clips/film2_v4.mp4', start: 0, label: "04-bullets 0.5-3: 2.5 s: bullets rippling past (04-bullets)"}},
     {kind: 'vo', from: 12.22, to: 17.76, clip: {file: 'ep22/clips/01-dodge.mp4', start: 5, rate: 0.812, zoom: 0.06, label: "And look at his feet. Everything he owns is behind his heels. What's holding him up? Confidence?"}, overlays: [
-      {type: 'arrow', x1: 52, y1: 52, x2: 52, y2: 82, at: 0.64, dur: 1.60},
+      {type: 'meme', file: 'ep22/assets/backbend.jpg', emoji: '', corner: 'inset', at: 0.58, dur: 1.40},
       {type: 'pop', text: "BALANCE POINT", x: 50, y: 20, at: 2.82, dur: 1.60, color: '#FFD60A'},
       {type: 'meme', file: 'memes/roll_safe_think.webm', emoji: '', corner: 'br', scale: 0.75, start: 5.1, volume: -80, at: 4.77, dur: 1.26},
     ]},

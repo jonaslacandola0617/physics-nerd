@@ -23,10 +23,14 @@ export const ep25v4: Episode = {
     ]},
     // film moment
     {kind: 'play', dur: 2.5, clip: {file: 'ep25/clips/film2_v4.mp4', start: 0, label: "03-endless 9-11.5: 2.5 s: still on the runway (03-endless)"}},
-    {kind: 'vo', from: 9.65, to: 14.3, clip: {file: 'ep25/clips/03-endless.mp4', start: 12, rate: 0.925, zoom: 0.06, label: "Still going. They've passed two gas stations. Somebody needs the bathroom."}},
+    {kind: 'vo', from: 9.65, to: 14.3, clip: {file: 'ep25/clips/03-endless.mp4', start: 12, rate: 0.925, zoom: 0.06, label: "Still going. They've passed two gas stations. Somebody needs the bathroom."}, overlays: [
+      {type: 'meme', file: 'ep25/assets/gas-station.jpg', emoji: '', corner: 'inset', at: 2.11, dur: 1.40},
+    ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep25/clips/film3_v4.mp4', start: 0, label: "05-harpoon 1-3: 2 s: harpoons into the plane (05-harpoon)"}},
-    {kind: 'vo', from: 14.3, to: 18.89, clip: {file: 'ep25/clips/05-harpoon_v4.mp4', start: 4, zoom: 0.06, label: "Now they've tied a few cars to it. That's a bunch of small dogs walking a horse."}},
+    {kind: 'vo', from: 14.3, to: 18.89, clip: {file: 'ep25/clips/05-harpoon_v4.mp4', start: 4, zoom: 0.06, label: "Now they've tied a few cars to it. That's a bunch of small dogs walking a horse."}, overlays: [
+      {type: 'meme', file: 'ep25/assets/small-dogs.jpg', emoji: '', corner: 'inset', at: 3.06, dur: 1.40},
+    ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep25/clips/film4_v4.mp4', start: 0, label: "07-out 0-2: 2 s: a car bursts out of the wreck (07-out)"}},
     {kind: 'vo', from: 18.89, to: 21.6, clip: {file: 'ep25/clips/07-out.mp4', start: 2, rate: 0.738, zoom: 0.06, label: "And he drives out through the nose. Sure."}, overlays: [

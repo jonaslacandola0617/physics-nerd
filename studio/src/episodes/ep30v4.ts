@@ -30,9 +30,11 @@ export const ep30v4: Episode = {
       {type: 'pop', text: "50+ G", x: 50, y: 20, at: 2.55, dur: 1.60, color: '#FFD60A'},
     ]},
     {kind: 'vo', from: 15.66, to: 18.86, clip: {file: 'ep30/clips/02-roof.mp4', start: 1, rate: 0.938, zoom: 0.06, label: "G's. He basically hugged her through a car crash."}, overlays: [
-      {type: 'meme', file: 'ep30/assets/flattened-metal.jpg', emoji: '', corner: 'inset', at: 2.44, dur: 1.40},
+      {type: 'meme', file: 'ep30/assets/flattened-metal.jpg', emoji: '', corner: 'inset', at: 2.44, dur: 1.34},
     ]},
-    {kind: 'vo', from: 18.86, to: 21.42, clip: {file: 'ep30/clips/05-driver.mp4', start: 0, rate: 0.781, zoom: 0.06, label: "And look at the driver. He was drinking his coffee."}},
+    {kind: 'vo', from: 18.86, to: 21.42, clip: {file: 'ep30/clips/05-driver.mp4', start: 0, rate: 0.781, zoom: 0.06, label: "And look at the driver. He was drinking his coffee."}, overlays: [
+      {type: 'meme', file: 'ep30/assets/coffee-cup.jpg', emoji: '', corner: 'inset', at: 1.56, dur: 0.95},
+    ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep30/clips/film3_v4.mp4', start: 0, label: "02-roof 3-5: 2 s: Rachel and Batman on the roof (02-roof)"}},
     {kind: 'vo', from: 21.42, to: 25.2, clip: {file: 'ep30/clips/02-roof.mp4', start: 5, zoom: 0.06, label: "She's fine. Hair's fine. My back hurts from my chair."}, overlays: [

@@ -21,7 +21,7 @@ export const ep26v4: Episode = {
     ]},
     {kind: 'vo', from: 3.52, to: 5.15, clip: {file: 'ep26/clips/03-road.mp4', start: 7, label: "at it. Flat. And"}},
     {kind: 'vo', from: 5.15, to: 7.46, clip: {file: 'ep26/clips/05-gap.mp4', start: 4, zoom: 0.06, label: "the bus goes up like it heard good news."}, overlays: [
-      {type: 'arrow', x1: 78, y1: 46, x2: 78, y2: 14, at: 0.6, dur: 1.60},
+      {type: 'meme', file: 'ep26/assets/newspaper.jpg', emoji: '', corner: 'inset', at: 0.86, dur: 1.40},
     ]},
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep26/clips/film2_v4.mp4', start: 0, label: "02-air 0-2: 2 s: nose up in the air (02-air)"}},
@@ -40,10 +40,15 @@ export const ep26v4: Episode = {
     // film moment
     {kind: 'play', dur: 2, clip: {file: 'ep26/clips/film3_v4.mp4', start: 0, label: "06-land 2.3-4.3: 2 s: the bus lands (06-land)"}},
     {kind: 'vo', from: 18.33, to: 20.58, clip: {file: 'ep26/clips/06-land.mp4', start: 3.5, rate: 0.711, zoom: 0.06, label: "And they made it. Good for them."}},
-    {kind: 'vo', from: 20.58, to: 22.87, clip: {file: 'ep26/clips/05-gap.mp4', start: 0, zoom: 0.06, label: "The real stunt had a ramp. They hid"}},
-    {kind: 'vo', from: 22.87, to: 25.02, clip: {file: 'ep26/clips/05-gap.mp4', start: 7, label: "it. Then they painted the hole in later."}},
+    {kind: 'vo', from: 20.58, to: 22.87, clip: {file: 'ep26/clips/05-gap.mp4', start: 0, zoom: 0.06, label: "The real stunt had a ramp. They hid"}, overlays: [
+      {type: 'meme', file: 'ep26/assets/skateboard-ramp.jpg', emoji: '', corner: 'inset', at: 1.09, dur: 0.97},
+    ]},
+    {kind: 'vo', from: 22.87, to: 25.02, clip: {file: 'ep26/clips/05-gap.mp4', start: 7, label: "it. Then they painted the hole in later."}, overlays: [
+      {type: 'meme', file: 'ep26/assets/paintbrush.jpg', emoji: '', corner: 'inset', at: 0.75, dur: 0.95},
+    ]},
     {kind: 'vo', from: 25.02, to: 27.09, clip: {file: 'ep26/clips/01-jump.mp4', start: 3, label: "So I was right, and it only cost"}, overlays: [
-      {type: 'stamp', text: "TOLD YOU", good: true, at: 0.8, dur: 1.60},
+      {type: 'stamp', text: "TOLD YOU", good: true, at: 0.8, dur: 1.09},
+      {type: 'meme', file: 'ep26/assets/popcorn.jpg', emoji: '', corner: 'inset', at: 1.93, dur: 1.40},
     ]},
     {kind: 'vo', from: 27.09, to: 28.4, clip: {file: 'ep26/clips/02-air.mp4', start: 1, label: "me the whole movie."}},
   ],

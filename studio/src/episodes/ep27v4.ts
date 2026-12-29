@@ -20,7 +20,9 @@ export const ep27v4: Episode = {
     {kind: 'vo', from: 4.64, to: 8.61, clip: {file: 'ep27/clips/04-under.mp4', start: 9, zoom: 0.06, label: "Rock is great when you squeeze it. It's terrible when you bend it. Lift"}, overlays: [
       {type: 'arrow', x1: 78, y1: 46, x2: 92, y2: 72, at: 3.08, dur: 0.89},
     ]},
-    {kind: 'vo', from: 8.61, to: 10.93, clip: {file: 'ep27/clips/01-lift.mp4', start: 0, zoom: 0.06, label: "the center, and the edges just break off."}},
+    {kind: 'vo', from: 8.61, to: 10.93, clip: {file: 'ep27/clips/01-lift.mp4', start: 0, zoom: 0.06, label: "the center, and the edges just break off."}, overlays: [
+      {type: 'meme', file: 'ep27/assets/cracked-rock.jpg', emoji: '', corner: 'inset', at: 0.87, dur: 1.40},
+    ]},
     // film moment
     {kind: 'play', dur: 2.5, clip: {file: 'ep27/clips/film2_v4.mp4', start: 0, label: "04-under 5-7.5: 2.5 s: debris falling from the slab (03-wide)"}},
     {kind: 'vo', from: 10.93, to: 13.87, clip: {file: 'ep27/clips/03-wide.mp4', start: 0, zoom: 0.06, label: "See? There goes a street. Somebody parked there."}, overlays: [
