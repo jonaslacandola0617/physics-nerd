@@ -11,7 +11,7 @@ export const ep34v4: Episode = {
   emphasis: {yellow: ["thousands"], red: []},
   beats: [
     // film moment
-    {kind: 'play', dur: 3, clip: {file: 'ep34/clips/film1_v4.mp4', start: 0, label: "01-stroll 6-9: 3 s: Quicksilver tastes the flying food (01-stroll)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0, volume: 1}, {type: 'sfx', name: 'boom', at: 0.45, volume: 0.9}]},
+    {kind: 'play', dur: 3, clip: {file: 'ep34/clips/film1_v4.mp4', start: 0, label: "01-stroll 6-9: 3 s: Quicksilver tastes the flying food (01-stroll)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0, volume: 1}, {type: 'sfx', name: 'boom', at: 0.45, volume: 0.9}, {type: 'sfx', name: 'whoosh', at: 1.4, volume: 0.9}, {type: 'sfx', name: 'pop', at: 1.9, volume: 0.9}, {type: 'sfx', name: 'whoosh', at: 2.4, volume: 1}]},
     {kind: 'vo', from: 0, to: 2.69, clip: {file: 'ep34/clips/02-poke_v4.mp4', start: 0, zoom: 0.06, label: "People are shooting and he's trying the soup."}, overlays: [
       {type: 'arrow', x1: 42, y1: 26, x2: 18, y2: 56, at: 0.5, dur: 1.37},
       {type: 'meme', file: 'ep34/assets/soup.jpg', emoji: '', corner: 'inset', at: 1.91, dur: 1.40},

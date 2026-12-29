@@ -8,6 +8,8 @@ Start every new session with: **"Read PROJECT_STATUS.md and continue."**
 
 Physics Nerd is the user's YouTube Shorts channel. Each episode is a short (≈50–68 s) **reaction** to an iconic movie scene with a quick physics breakdown, narrated by an AI voice. It's a reaction, not an explainer. No fake engineer/expert persona, no on-screen source citations. The user is budget-conscious: keep replies short.
 
+**2026-12-29: all 20 V4 videos (EP16-35, Aaron voice, 5-7 pictures each) are rendered and checked: `renders/epNN_v4.mp4`. Not posted or scheduled. Photo credit lines for the descriptions: `episodes/V4_PHOTO_CREDITS.md`.**
+
 ## 2026-12-29: V4 scripts and edit plan for EP16-35 (planning only)
 Sent by the user's laptop session: new scripts `episodes/SCRIPTS_V4.md`, shot plan `episodes/V4_EDIT_PLAN.md` (+ `.json`). It says the user no longer wants the
 Dar voice and is choosing a new one. Waiting for: the voice, the EP29 last line fix, and the photos. V4 renders go to `renders/epNN_v4.mp4`. The posting
