@@ -1,15 +1,15 @@
 # 32
 > 06-swing 0-2
 - 04-desert 10.6-14 | zoom: slow push to the drop
-- 01-slap 0-2.4; 02-hang 0-4.1 | photo gecko-foot.jpg @pads ; new:climbing-wall-of-glass.jpg (plain tall glass facade) @glass ; num:"STANFORD, 2014" @Stanford
-- 04-desert 0-4.5 | new:dusty-window.jpg (finger mark in window dust) @desert
+- 01-slap 0-2.4; 02-hang 0-4.1 | photo gecko-foot.jpg @pads ; num:"STANFORD, 2014" @Stanford
+- 04-desert 0-4.5 | new:dusty-car.jpg @desert
 > 01-slap 5-7
-- 01-slap 7-9.7; 03-climb 20-22 | num:"1 GLOVE LEFT" @HALF
-- 03-climb 22-27 | arrow:to his bare hand @sweaty
-- 05-glove 2-6; 05-glove 10.5-12.5 | new:laundry-on-a-line.jpg @laundry
+- 01-slap 7-9.7; 03-climb 20-22 | num:"1 GLOVE LEFT" @HALF ; react:guy_hands_on_head.webm 0.4 br 0.8 @threw
+- 03-climb 22-27 | arrow:to his bare hand @sweaty ; new:lost-glove.jpg @glove
+- 05-glove 2-6; 05-glove 10.5-12.5 | new:clothesline.jpg @laundry
 > 05-glove 7-9
-- 06-swing 6-8.2; 06-swing 4.4-5.9@Of |
-- 02-hang 1-4.1; 03-climb 13-17; 06-swing 11-14 | num:"REALLY HIM (ON A CABLE)" @hung ; new:empty-chair.jpg @sit
+- 06-swing 6-8.2; 06-swing 4.4-5.9@Of
+- 02-hang 1-4.1; 03-climb 13-17; 06-swing 11-14 | num:"REALLY HIM (ON A CABLE)" @hung ; photo office-chair (ep30/office-chair.jpg) @sit
 ! The scene has the glove dying, the throw and the frame hit: all three jokes match the picture.
 ! "Really hung off that building" is true, but he was on a cable. The small label keeps it honest.
 # 30
@@ -17,9 +17,9 @@
 - 03-cape 1.5-5 | num:"2 PEOPLE FALLING" @two
 - 03-cape 6-10.7 | arrow:to the open cape @opens ; num:"~40 MPH" @forty
 > 01-catch 4.3-6.3
-- 04-impact 0-1; 02-roof 0-3 | stamp:"SAVED (BY A CAR)" @CAR
+- 04-impact 0-1; 02-roof 0-3 | stamp:"SAVED (BY A CAR)" @CAR ; react:hart_what.webm 1.5 br 0.95 @CAR
 - 03-cape 8-10.7; 02-roof 1-4 | num:"40 to 0 IN 1 FOOT" @Forty ; num:"50+ G" @fifty ; photo flattened-metal.jpg @crash
-- 05-driver 0-2 | new:spilled-coffee.jpg @coffee
+- 05-driver 0-2 | new:coffee-cup.jpg @coffee
 > 02-roof 3-5
 - 02-roof 5-10 | arrow:to her hair @Hair's ; new:office-chair.jpg @chair
 - 03-cape 0-3; 01-catch 0-2.5 | arrow:up at the window @upstairs ; new:party-guests-with-champagne.jpg @guests
@@ -31,10 +31,10 @@
 - 02-fridge 3-6 | photo fridge-1950s.jpg @fridge ; photo mushroom-cloud.jpg @bomb
 - 02-fridge 4.9-7 | arrow:to the LEAD LINED plate @lead ; stamp:"I'LL ALLOW IT" @allow
 > 01-launch 1.3-3.8
-- 01-launch 2-3.8 | arrow:to the fridge in the sky @passed
+- 01-launch 2-3.8 | arrow:to the fridge in the sky @passed ; react:owen_wow.webm 0 bl 0.75 @passed
 - 03-blast 7-15 | num:"~9 G: PILOTS BLACK OUT" @nine ; photo fighter-jet (ep26/fighter-jet.jpg) @pilots ; new:vegetable-drawer.jpg @vegetable
 > 01-launch 7-9
-- 04-tumble 0-3.7 | photo smoothie.jpg @smoothie ; new:drinking-straw.jpg @straw
+- 04-tumble 0-3.7 | photo smoothie.jpg @smoothie
 - 05-cloud 0-3 | photo fedora.jpg @hat
 - 05-cloud 0-6 | zoom: slow push to Indy and the cloud ; arrow:to the cloud @cloud
 ! The cue "Indy climbs into the fridge" isn't in the clip: he empties it. That suits the first line, so nothing is lost.
@@ -43,11 +43,11 @@
 # 22
 > 03-shot 4-7
 - 03-shot 0-2; 03-shot 2-4 | num:"SIMULATION. YES." @simulation
-- 03-shot 2-5; 01-dodge 0-4 | num:"BULLET: 18 MS" @eighteen ; num:"YOUR BRAIN: 200 MS" @two ; new:human-brain-model.jpg @brain
+- 03-shot 2-5; 01-dodge 0-4 | num:"BULLET: 18 MS" @eighteen ; num:"YOUR BRAIN: 200 MS" @two ; new:stopwatch.jpg @eighteen
 - 01-dodge 4-7 | zoom: push on Neo's face
 > 04-bullets 0.5-3
-- 01-dodge 5-9.5 | arrow:down through his heels @feet ; num:"BALANCE POINT" @heels
-- 04-bullets 0.5-5 | photo plank.jpg @home ; new:man-fallen-on-floor.jpg @floor
+- 01-dodge 5-9.5 | arrow:down through his heels @feet ; num:"BALANCE POINT" @heels ; react:roll_safe_think.webm 5.1 br 0.75 @Confidence ; new:backbend.jpg @feet
+- 04-bullets 0.5-5 | photo plank.jpg @floor
 > 05-fall 0.5-2.5
 - 05-fall 3-6.6 | arrow:down @Gravity
 - 05-fall 4.2-5.6; 05-fall 1.95-3.2 | arrow:to the bullet mark @hit ; photo limbo.jpg @limbo
@@ -56,37 +56,37 @@
 # 34
 > 01-stroll 6-9
 - 02-poke 0-3 | arrow:to the muzzle flash @shooting ; photo soup.jpg @soup
-- 03-walls 9-14; 03-walls 14-19.6 | num:"THOUSANDS OF MPH" @thousands ; new:restaurant-kitchen.jpg @kitchen
+- 03-walls 9-14; 03-walls 14-19.6 | num:"THOUSANDS OF MPH" @thousands
 - 04-guards 7-11 | num:"SONIC BOOM" @sonic ; new:stack-of-plates.jpg @plates
 > 02-poke 5-7
 - 04-guards 2-6 | new:dented-car-door.jpg @accident
-- 04-guards 12-16 | new:skeleton-model.jpg @skeleton
+- 04-guards 12-16 | new:skeleton-model.jpg @skeleton ; react:okay_guy.webm 0 br 0.5 @joke
 > 05-snap 2.5-4.5
-- 01-stroll 1-6 | arrow:to the headphones @headphones ; new:cassette-player.jpg @song
+- 01-stroll 1-6 | arrow:to the headphones @headphones
 - 01-stroll 5-9.5; 04-guards 8-11 | new:cassette-tape.jpg @tape ; stamp:"TAPE 1x · HIM 1000x" @fast
 ! Whisper hears "Time in a Bottle" in `01-stroll`. Use the picture without the clip's own sound wherever the song plays (agreed). The song runs through this whole scene in the film, so check 02-poke and 05-snap too; a film moment without sound needs a whoosh of our own.
 ! One person moving makes one long boom, not several. It's a joke, but a physics viewer may comment. Your call.
 # 18
 > 01-hang 0-2.5
 - 04-fall 0-2; 04-fall 4-6 | photo nap.jpg @wake ; photo car-crash (ep26/crash-barrier.jpg) @accident
-- 02-zerog 0-6 | num:"FREE FALL = WEIGHTLESS" @weightless ; new:parabolic-flight.jpg (NASA, public domain) @floating
+- 02-zerog 0-6 | num:"FREE FALL = WEIGHTLESS" @weightless
 > 02-zerog 4-6.5
-- 02-zerog 6.8-10 | new:grocery-bags.jpg @groceries
-- 01-hang 0-2.5; 04-fall 0-4 | num:"REAL FALL: ~2 S" @two ; new:hourglass.jpg @half
+- 02-zerog 6.8-10
+- 01-hang 0-2.5; 04-fall 0-4 | num:"REAL FALL: ~2 S" @two
 > 03-impact 0.5-2.5
 - 03-impact 2.5-5.7; 04-fall 6-7.5 | num:"40 MPH" @forty ; photo belly-flop.jpg @move
-- 02-zerog 8-11 | num:"NOBODY BRACED" @braced
+- 02-zerog 8-11 | num:"NOBODY BRACED" @braced ; react:kid_shocked.webm 0.3 br 0.7 @ASLEEP
 - 05-wake 0-4.7 | new:alarm-clock.jpg @Mondays
 ! `01-hang` doesn't show the van falling past the bridge. It is 2.5 s long and starts with the nose already at the water. Agreed: start on it anyway; if it looks wrong, start on the sleeping crew (`02-zerog` 4-7).
 ! The zero gravity clip shows sleeping faces and tied hands, not the floating hotel crew. "Tied up like groceries" works; "look at them floating" is weaker than it reads.
 ! The photo `ambulance.jpg` isn't needed any more.
 # 19
 > 03-ship 3.4-5.8
-- 03-ship 3.5-6 | new:rowing-boat.jpg @boat ; new:boxing-gloves.jpg @fist
+- 03-ship 3.5-6 | new:boxing-gloves.jpg @fist
 - 03-ship 9-11.3; 03-ship 6-8 | zoom: slow push on the ship
 - 03-ship 4-9; 03-ship 0-2.5 | new:empty-cardboard-box.jpg @box ; arrow:along the whole bottom @bottom ; arrow:to the one hand @hand
 > 01-swing 0-2.4
-- 02-held 0-2; 03-ship 6-8 | new:ss-schenectady-1943.jpg (public domain) @cracked
+- 02-held 0-2; 03-ship 6-8 | react:laughing_woman.webm 0 br 0.55 @swinging
 - 01-swing 0-2.4; 03-ship 9.5-11 | arrow:to the end he holds @front
 > 03-ship 11.3-13.3
 - 03-ship 12-14.5 | photo crushed-can (ep17/crushed-can.jpg) @soda
@@ -97,14 +97,14 @@
 # 20
 > 01-waves 0-3.5
 - 01-waves 3.5-5.3 | arrow:to the "mountains" @still
-- 03-rolling 13-16.4; 01-waves 1-3 | num:"1 HOUR = 7 YEARS" @hour ; new:calendar-pages.jpg @years ; new:muddy-boots-walking.jpg @WALKED
-- 03-rolling 0-5 | new:black-hole-image.jpg (EHT, CC BY 4.0) @black ; arrow:up the wave @bulge
+- 03-rolling 13-16.4; 01-waves 1-3 | num:"1 HOUR = 7 YEARS" @hour ; new:muddy-boots-walking.jpg @WALKED ; new:wall-calendar.jpg @seven
+- 03-rolling 0-5 | arrow:up the wave @bulge
 > 02-wall 0-2.5
 - 02-wall 2.5-8; 03-rolling 1-5 | num:"4,000 FT" @four ; num:"2,000+ PSI" @two ; new:car-tire-gauge.jpg @tire
 - 04-lift 2-5 | arrow:under the wave @under
 > 05-over 0-2
 - 04-lift 11-13
-- 05-over 2-3.6; 06-drain 0-1.3; 04-lift 14-17 | num:"7 YEARS AN HOUR" @seven ; new:people-waiting-bus-stop.jpg @bus
+- 05-over 2-3.6; 06-drain 0-1.3; 04-lift 14-17 | num:"7 YEARS AN HOUR" @seven ; new:people-waiting-bus-stop.jpg @bus ; react:loading_lag.webm 0.4 tr 0.45 @dry
 ! "They walked" isn't in any clip, so the boots photo stands in (agreed).
 ! `06-drain` has black bars top and bottom and jumps to Cooper shouting after about 1.4 s. It needs a cropped copy.
 ! `05-over` shows the ship's nose, then a dark blur. It doesn't clearly read as tumbling off the back.
@@ -113,23 +113,23 @@
 - 01-hold 3-6 | arrow:to both arms @boat
 - 02-wide 0-3; 01-hold 0-2 | num:"THOUSANDS OF TONS" @thousands ; new:broken-jacket-zipper.jpg @zipper
 > 03-webs 0-2.5
-- 03-webs 2-4; 02-wide 13-15.1 | arrow:to where the web is stuck @stuck ; new:ferry-railing.jpg @Railings ; photo velcro.jpg @Paint
+- 03-webs 2-4; 02-wide 13-15.1 | arrow:to where the web is stuck @stuck ; photo velcro.jpg @Paint
 - 03-webs 4-8 | new:lone-park-bench.jpg @bench
-- 02-wide 1-3; 02-wide 4-7 | arrow:to the water pouring in @WATER
+- 02-wide 1-3; 02-wide 4-7 | arrow:to the water pouring in @WATER ; react:mourinho_no_comment.webm 1.8 br 0.95 @thing
 > 04-ironman 2-4
 - 04-ironman 2.5-4 | zoom: push on Iron Man
-- 04-ironman 2-4; 02-wide 0-1; 05-tony 0-2.9 | new:welding-sparks.jpg @welds ; new:leaky-sink.jpg @sink
+- 04-ironman 2-4; 02-wide 0-1; 05-tony 0-2.9 | new:leaky-sink.jpg @sink
 ! No clip shows Tony pushing the ferry closed or welding it. The photo covers "welds".
 ! `05-tony` is only 2.9 s for a line of about 9 s, so it plays slowed down and shares the line with two photos.
 # 24
 > 01-field 0.6-3.4
 - 01-field 0-2 | arrow:circling the rocks @Busy
-- 03-ties 0-5 | num:"~600,000 MILES APART" @six ; new:earth-and-moon-to-scale.jpg (NASA, public domain) @Moon
+- 03-ties 0-5 | num:"~600,000 MILES APART" @six ; new:real-asteroid.jpg @big ; new:the-moon.jpg @Moon
 - 04-surface 3-9 | photo blindfold.jpg @asleep ; new:space-probe.jpg (NASA, public domain) @probes ; num:"12+ PROBES, 0 HITS" @dozen
 > 03-ties 8.3-10.8
 - 03-ties 11-15 | stamp:"FOUND ONE" @found
 > 05-odds 2.2-4.2
-- 05-odds 0-2.2; 04-surface 0-3 | num:"3,720 TO 1" @math ; new:raised-hand-classroom.jpg @listens
+- 05-odds 0-2.2; 04-surface 0-3 | num:"3,720 TO 1" @math ; new:calculator.jpg @math ; react:facepalm_walkaway.webm 0 br 0.5 @one
 - 04-surface 9.5-11.6 | zoom: slow push, then out on the last word
 ! Han's line starts at about 2.4 s in `05-odds`, so the film moment is timed to it.
 ! Everything matches the picture. The clips are dark; keep labels bright.
@@ -139,35 +139,35 @@
 - 01-runway 0-3; 03-endless 5-9 | num:"100+ MPH x 13 MIN" @thirteen
 - 03-endless 0-5 | num:"20+ MILES" @twenty ; num:"LONGEST REAL: ~3" @three ; photo marathon.jpg @more
 > 03-endless 9-11.5
-- 03-endless 12-16.3 | new:gas-station-at-night.jpg @gas ; new:restroom-sign.jpg @bathroom
+- 03-endless 12-16.3 | new:gas-station.jpg @gas ; new:toilet-sign.jpg @bathroom
 > 05-harpoon 1-3
-- 05-harpoon 4-9 | new:small-dogs-on-leashes.jpg @dogs ; new:horse.jpg @horse
+- 05-harpoon 4-9 | new:small-dogs.jpg @dogs
 > 07-out 0-2
-- 07-out 2-4 | arrow:to the car in the flames @nose
+- 07-out 2-4 | arrow:to the car in the flames @nose ; react:family_vin.mp4 1 inset 0.82 @nose
 - 07-out 3-6.2 | num:"20+ MILES" @Twenty ; new:lost-luggage-carousel.jpg @bag
 ! `05-harpoon` 2-4 is almost black. The film moment reads by sound more than picture; it may need brightening.
 ! `07-out` shows the car leaving the fire, not clearly "through the nose".
 ! 13 minutes at just over 100 mph is about 22 miles, so the sum is right.
 # 26
 > 01-jump 3.2-5.5
-- 02-air 0-1.5 | arrow:where a ramp would be @ramp
-- 03-road 2-4; 03-road 7-9; 05-gap 4-7 | num:"FLAT" @flat ; arrow:up from the edge @up
+- 02-air 0-1.5 | arrow:where a ramp would be @ramp ; react:nick_young.webm 0 bl 0.6 @ramp
+- 03-road 2-4; 03-road 7-9; 05-gap 4-7 | num:"FLAT" @flat ; arrow:up from the edge @up ; new:newspaper.jpg @news
 > 02-air 0-2
 - 04-edge 0-1; 01-jump 3-5.5; 02-air 0-2 | num:"NOTHING UNDER THE FRONT" @front ; arrow:down at the nose @DOWN
 - 03-road 4-7; 05-gap 6-12 | num:"70 MPH" @seventy ; num:"50 FT = 0.5 S" @fifty ; num:"4 FT DROP" @drop ; photo crash-barrier.jpg @concrete
 > 06-land 2.3-4.3
 - 06-land 3.5-5.1
-- 05-gap 0-4; 05-gap 7-11 | new:stunt-ramp.jpg @ramp ; arrow:to the gap @hole
-- 01-jump 3-5.5; 02-air 1-2.5 | stamp:"TOLD YOU" @right
+- 05-gap 0-4; 05-gap 7-11 | arrow:to the gap @hole ; new:skateboard-ramp.jpg @ramp ; new:paintbrush.jpg @painted
+- 01-jump 3-5.5; 02-air 1-2.5 | stamp:"TOLD YOU" @right ; new:popcorn.jpg @movie
 ! The cheering line was replaced, so nothing is missing now.
 ! `01-jump` has someone swearing in the first 2 s. The film moment starts at 2.5 s, after it.
 ! The last seconds of `06-land` are the bus smashing barriers: strong, use it.
 # 27
 > 04-under 0.6-2.1
 - 01-lift 2-5.5; 04-under 8-10 | arrow:up from the middle @middle ; photo pizza.jpg @pizza
-- 04-under 9-14; 01-lift 0-3 | arrow:squeezing from both sides @squeeze ; arrow:bending down at the edges @bend ; new:cracked-concrete-slab.jpg @edges
+- 04-under 9-14; 01-lift 0-3 | arrow:squeezing from both sides @squeeze ; arrow:bending down at the edges @bend ; new:cracked-rock.jpg @break
 > 04-under 5-7.5
-- 03-wide 0-3 | arrow:to the car on the edge @parked
+- 03-wide 0-3 | arrow:to the car on the edge @parked ; react:laughing_dog.webm 0 bl 0.5 @parked
 > 01-lift 0-2
 - 02-float 0-3.8; 01-lift 2-5 | num:"PERFECTLY LEVEL" @level ; new:wobbly-table-napkin.jpg @table
 > 05-blast 4-6
@@ -179,7 +179,7 @@
 # 28
 > 03-tangled 5-8
 - 03-tangled 8-10; 03-tangled 13-15 | num:"STOPPED" @stopped
-- 03-tangled 10-12; 01-letgo 0-2 | arrow:the way he is pulled, with a "?" @pulled
+- 03-tangled 10-12; 01-letgo 0-2 | arrow:the way he is pulled, with a "?" @pulled ; react:flight_woah.webm 0.2 br 0.7 @still
 - 03-tangled 8-10; 05-float 0-4 | photo cliff-climber.jpg @cliff ; new:windsock.jpg @wind ; num:"SPEED: 0" @stay
 > 01-letgo 0-2.5
 - 01-letgo 2.5-5 | zoom: push on his face
@@ -187,18 +187,18 @@
 - 03-tangled 15-16.7 | num:"ONE TUG" @DRAWER
 > 05-float 0-2
 - 05-float 2-6.1 | new:sunrise-from-orbit.jpg (NASA, public domain) @sun
-- 05-float 4-6.1 | new:tissue-box.jpg @crying
+- 05-float 4-6.1
 ! `03-tangled` 5-8 is her leg catching in the parachute cords. "She grabs the strap" isn't clearly shown.
 ! Whisper thinks it hears swearing somewhere in `03-tangled` (it may be noise). If a swear word is there, mute only that word (agreed).
 ! Known argument: some viewers say the cords were still stretching, so there was a pull. Expect it in the comments.
 # 17
 > 01-toss 0-2.7
-- 01-toss 0.8-2.7 | arrow:to the case @THROW
+- 01-toss 0.8-2.7 | arrow:to the case @THROW ; react:speed_shocked.webm 5.2 br 0.75 @THROW
 - 02-case 11-14.4 | num:"~200 LB" @two ; arrow:to the closed case @solid
 - 02-case 4-9 | num:"AIRLINE LIMIT: 50 LB" @fifty ; photo carry-on.jpg @airline
 > 03-plates 0-2.5
 - 03-plates 3-7 | new:electric-motor.jpg @motors
-- 03-plates 7-10; 02-case 12-14.4 | new:tangled-wires.jpg @wires ; new:car-battery.jpg @battery ; new:pair-of-jeans.jpg @pants
+- 03-plates 7-10; 02-case 12-14.4 | new:tangled-wires.jpg @wires ; new:car-battery.jpg @battery
 > 04-done 0-2
 - 04-done 2-4.2 | arrow:to Tony @Tony
 - 01-toss 0.7-2.7; 03-plates 13-16.2 | photo fridge (ep21/fridge-1950s.jpg) @refrigerator ; stamp:"GIVE HER THE SUIT" @HER
@@ -207,16 +207,16 @@
 ! `trophy.jpg` and `shoulder-xray.jpg` aren't needed any more.
 # 29
 > 01-boost 0.9-3
-- 03-space 8-10.7 | num:"PONTIAC" @Pontiac ; new:earth-from-orbit.jpg (NASA, public domain) @space
-- 03-space 0-4 | num:"17,000 MPH, SIDEWAYS" @seventeen ; arrow:sideways @Sideways ; new:old-car-dashboard.jpg @seventy
+- 03-space 8-10.7 | num:"PONTIAC" @Pontiac
+- 03-space 0-4 | num:"17,000 MPH, SIDEWAYS" @seventeen ; arrow:sideways @Sideways ; new:old-car-dashboard.jpg @seventy ; new:earth-from-orbit.jpg @there
 > 02-float 0-2.5
-- 02-float 0.5-3.3 | arrow:to the tape @tape
-- 03-space 5-8; 03-space 12-14 | num:"10+ TONS OUTWARD" @tons ; arrow:outward from the glass @pushes ; new:badly-wrapped-gift.jpg @gift
+- 02-float 0.5-3.3 | arrow:to the tape @tape ; new:duct-tape.jpg @tape
+- 03-space 5-8; 03-space 12-14 | num:"10+ TONS OUTWARD" @tons ; arrow:outward from the glass @pushes ; new:gift.jpg @gift
 > 05-helmet 0-2
 - 05-helmet 1-4; 03-space 14-15.8 | new:old-diving-suit.jpg @DIVING
 - 03-space 4-5; 05-helmet 2-4
 > 06-smash 0.5-2.5
-- 03-space 12-14; 06-smash 1.5-5 | num:"MAGNETS: NO" @magnets ; stamp:"PLAN B" @plan
+- 03-space 12-14; 06-smash 1.5-5 | num:"MAGNETS: NO" @magnets ; stamp:"PLAN B" @plan ; react:laughing_duo.webm 0.8 br 0.9 @hit
 ! Last line fixed: the magnets were the plan and crashing was the backup, which matches what they say in `03-space`.
 ! The helmet clip is a close-up through glass. I can't tell if it's Roman or Tej; the voice doesn't name him, so nothing breaks.
 # 16
@@ -227,7 +227,7 @@
 - 04-towers 0-1.8; 03-slowmo 2.5-6 | num:"40 MPH" @forty ; arrow:down between the towers, "-100 FT" @drops
 - 03-slowmo 5-7; 05-land 0-1.4 | new:office-meeting-room.jpg @meeting
 > 06-crash 0-2
-- 07-gallery 2-6 | num:"NO BRAKES" @brakes ; arrow:to the next tower @again
+- 07-gallery 2-6 | num:"NO BRAKES" @brakes ; arrow:to the next tower @again ; react:rock_eyebrow.webm 2.8 br 0.7 @again
 > 07-gallery 7-9
 - 07-gallery 10.8-12.1; 07-gallery 7-8 | new:terracotta-warriors.jpg @statues
 - 08-dom 0-1.8; 09-fall 0-2.4 | photo contract.jpg @insurance
@@ -243,7 +243,7 @@
 - 04-nuke 2-4 | num:"USED: 1" @one
 > 01-split 7-9
 - 01-split 8-11 | new:cookie-broken-in-half.jpg @cookie
-- 06-cheer 0-4; 01-split 6-8 | num:"2 OF THEM" @two ; arrow:to the second half @second
+- 06-cheer 0-4; 01-split 6-8 | num:"2 OF THEM" @two ; arrow:to the second half @second ; react:speed_cover_mouth.mp4 5 inset 0.82 @second
 ! No clip shows two halves rushing past. `01-split` shows the blast, then a glowing ring around the rock. The cookie photo carries "snaps in two" (agreed).
 ! `firecracker-bowling-ball.jpg` and `radioactive-texas.jpg` aren't needed any more.
 # 33
@@ -251,12 +251,12 @@
 - 01-panel 0-4.4 | num:"~30 YEARS" @thirty
 - 02-room 8-11 | num:"ROOM: YES" @room ; new:pencil-floor-plan.jpg @drawings
 > 02-room 8.5-11
-- 02-room 6-11 | arrow:to the waterline @edge
-- 05-sink 1-7 | num:"28°F" @twenty ; photo frozen-face.jpg @water ; new:heart-necklace.jpg @necklace
+- 02-room 6-11 | arrow:to the waterline @edge ; num:"+1 PERSON" @Add
+- 05-sink 1-7 | num:"28°F" @twenty ; photo frozen-face.jpg @water
 > 04-hands 1-3
 - 02-room 14-17.9 | new:life-jacket.jpg @jacket ; stamp:"IT WORKED" @held
-- 03-waterline 3-6 | arrow:to her life jacket @her
-- 05-sink 8-14 | new:pencil-sketch-portrait.jpg @drew
+- 03-waterline 3-6 | arrow:to her life jacket @her ; react:speed_laughing.webm 2.6 br 0.75 @whole
+- 05-sink 8-14 | new:sketchbook.jpg @drew
 ! `03-waterline` is a close-up of Rose's face. The edge of the panel and the water can't be seen, so "Look at the edge" plays on `02-room` 6-11, where the waterline shows.
 ! `04-hands` shows Jack's face more than their hands.
 ! Very dark blue footage. Labels must be bright and stay in the top third.
@@ -268,7 +268,7 @@
 > 01-trail 1.7-4.2
 - 02-race 1.4-2.2; 05-plane 0-4.3 | num:"FIRE: A FEW FT/S" @few ; photo snail.jpg @ground ; num:"PLANE: 100+ MPH" @hundred
 > 06-boom 5.5-7.5
-- 07-mcclane 0-2.5 | stamp:"IMPOSSIBLE" @Impossible
+- 07-mcclane 0-2.5 | stamp:"IMPOSSIBLE" @Impossible ; react:squidgame_cheer.mp4 0.2 inset 0.82 @Yes
 - 07-mcclane 2.5-4.6; 03-zippo 9-13 | photo plane-island.jpg @gone ; new:puddle.jpg @puddle
 - 06-boom 6.5-8.3 | new:christmas-tree.jpg @Christmas
 ! `03-zippo` has McClane's famous swear line somewhere in the first 5.5 s, under the film moment. Mute only that word in the movie sound (agreed).

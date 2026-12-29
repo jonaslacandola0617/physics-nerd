@@ -24,6 +24,9 @@ VR=-17.0
 def film(n,c,x,y,k):
     # one short copy per film moment, its own sound brought to within -4..+3 dB of the voice (gain + peak limiter only)
     src=f'{PUB}ep{n}/clips/{c}.mp4'; out=f'{PUB}ep{n}/clips/film{k}_v4.mp4'; r0=rms(src,x,y)-VR; g=0 if r0<-60 else min(max(r0,-4),3)-r0
+    tag=out[:-4]+'.tag'; key=f'{c} {x} {y}'
+    if os.path.exists(out) and os.path.exists(S+f'tag{n}_{k}') and open(S+f'tag{n}_{k}').read()==key: return round(float(r0)),round(float(rms(out)-VR)),round(float(g))
+    open(S+f'tag{n}_{k}','w').write(key)
     if r0>-60:
         for _ in range(4):
             af=f'atrim={x}:{y+.08},asetpts=PTS-STARTPTS,volume={g:.2f}dB,alimiter=limit=0.8:level=disabled,afade=t=in:d=0.02'
@@ -49,6 +52,7 @@ for n in only:
     vo=[x for x in span if x]; edge=[0.0]
     for a,b in zip(vo,vo[1:]): t,m=quiet(db,w[a[1]-1]['s']+.12,w[b[0]]['s']); edge.append(round(t,2)); (m>-42 and report.append((n,'loud split',t,round(float(m)))))
     edge.append(round(min(vl,w[-1]['e']+.45),2))
+    items=[];plan2=[];slots=[]
     beats=[];vi=0;T=0;ext=0;gaps=[];last=0
     for li,(p,l) in enumerate(zip(P,lines),1):
         a,_,v=p[2:].partition('|'); sp=re.findall(r'(\S+) ([\d.]+)-([\d.]+)(?:@(\S+))?',a); shots=[(m[0],float(m[1]),float(m[2])) for m in sp]; force=[m[3] for m in sp]
@@ -67,56 +71,91 @@ for n in only:
             for j in range(1,len(shots)):
                 if force[j]: cuts[j]=round([z['s'] for z in ws if z['t']==force[j]][0]-.03,2)
             cuts.append(t1); break
-        # overlays
-        ov=[]
+        # overlays: gathered per line, scheduled for the whole episode below
         for x in [z.strip() for z in v.split(' ; ') if z.strip()]:
             if x.startswith('zoom'): continue
             m=re.search(r' @(\S+)$',x); key=re.sub(r"[^a-z0-9']",'',m[1].lower()); hit=[z for z in ws if re.sub(r"[^a-z0-9']",'',z['t'].lower())==key] or [z for z in ws if re.sub(r"[^a-z0-9']",'',z['t'].lower()).startswith(key)]
-            at=hit[0]['s']-t0; body=x[:m.start()]
+            g=hit[-1 if key=='one' else 0]['s']; body=x[:m.start()]; it=dict(g=g,li=li,t1=t1,word=m[1])
             if body.startswith('photo') or body.startswith('new:'):
                 f=re.search(r'(?:(ep\d\d)/)?([\w-]+\.jpg)',body); f=f"{f[1] or f'ep{n}'}/assets/{f[2]}"
                 if not os.path.exists(PUB+f): report.append((n,'photo missing',f)); continue
-                ov.append(dict(k='photo',at=max(0,at-.08),d=1.5,f=f,pr=3))
-            elif body.startswith('num:'): ov.append(dict(k='num',at=at,d=1.6,t=re.search(r'"(.*)"',body)[1],pr=2))
-            elif body.startswith('stamp:'): ov.append(dict(k='stamp',at=at,d=1.5,t=re.search(r'"(.*)"',body)[1],pr=2))
+                it.update(k='photo',f=f,g=max(t0,g-.06))
+            elif body.startswith('react:'):
+                f,st,co,sc=body[6:].split(); it.update(k='react',f='memes/'+f,st=float(st),co=co,sc=float(sc))
+            elif body.startswith('num:'): it.update(k='num',t=re.search(r'"(.*)"',body)[1])
+            elif body.startswith('stamp:'): it.update(k='stamp',t=re.search(r'"(.*)"',body)[1])
             elif body.startswith('arrow:'):
-                aid=f'{n}/{li}/{m[1]}'; tt=t0+at; si=max(j for j in range(len(shots)) if cuts[j]<=tt+.02); c,x0,y0=shots[si]; al=cuts[si+1]-cuts[si]; rate=min(1,(y0-x0)/al)
-                arrows.append(dict(id=aid,what=body[6:],clip=c,n=n,time=x0+(tt-cuts[si])*rate,word=m[1],left=round(cuts[si+1]-tt,2),rate=rate))
-                co=AR.get(aid)
-                if co: ov.append(dict(k='arrow',at=at,d=min(1.7,max(.9,cuts[si+1]-tt)),c=co,pr=1))
-        ov.sort(key=lambda z:z['at']); keep=[]
-        for o in ov:
-            o['at']=min(o['at'],max(0,d-.95))
-            if keep and o['at']<keep[-1]['at']+.75:
-                if o['pr']>keep[-1]['pr']: keep.pop(); 
-                else: 
-                    if keep[-1]['at']+1.0+.8<=d: o['at']=keep[-1]['at']+1.0
-                    else: report.append((n,li,'dropped, too close',o.get('t') or o.get('f') or 'arrow')); continue
-            keep.append(o)
-        for j,o in enumerate(keep):
-            lim=(keep[j+1]['at'] if j+1<len(keep) else d)-.04; o['d']=round(min(o['d'],lim-o['at']),2)
+                aid=f'{n}/{li}/{m[1]}'; co=AR.get(aid)
+                if not co: continue
+                it.update(k='arrow',c=co,cut=min(z for z in cuts[1:] if z>g))
+            items.append(it)
+        plan2.append((li,t0,t1,shots,cuts,ws,T)); 
+        beats.append(None); slots.append(len(beats)-1); T+=d
+    # schedule: pictures first (reaction, then photos), 1 s of film between two pictures; labels only where free
+    vend=edge[-1]; blocks=[];cur=None
+    films=[k for k,l in enumerate(lines) if l[0]=='>']; ends={}
+    for (li,t0,t1,*_ ) in plan2: ends[li]=t1
+    def seg_end(li):
+        e=ends[li]
+        while li+1 in ends: li+=1; e=ends[li]
+        return e
+    pics=[z for z in items if z['k'] in('photo','react')]; acc=[]
+    for z in sorted(pics,key=lambda z:(z['k']!='react',z['g'])):
+        lim=min(seg_end(z['li']),vend)-.05
+        for du in (1.4,1.25,1.1,.95):
+            s=z['g']; 
+            if s+du>lim: s=max(z['g']-.75,lim-du)
+            if s+du>lim+.01: continue
+            def ok(o):
+                same=seg_end(o['li'])==seg_end(z['li'])
+                return not same or s>=o['s']+o['d']+.98 or s+du+.98<=o['s']
+            if all(ok(o) for o in acc): z.update(s=s,d=du); acc.append(z); break
+            bad=[o for o in acc if not ok(o)]
+            if du<=.95 and all(o['s']<s and o['s']+.95+.98<=s for o in bad):
+                for o in bad: o['d']=round(s-.98-o['s'],2)
+                z.update(s=s,d=du); acc.append(z); break
+        else: report.append((n,z['li'],'no room for',z['f'],z['word']))
+    # a photo a little too close may shorten its neighbour photo
+    lab=[]
+    for z in sorted([z for z in items if z['k'] not in('photo','react')],key=lambda z:z['g']):
+        s=z['g']; lim=min(seg_end(z['li']),vend)-.05
+        if z['k']=='arrow': lim=min(lim,z['cut'])
+        busy=[(o['s'],o['s']+o['d']) for o in acc+lab if seg_end(o['li'])==seg_end(z['li'])]
+        for a,b_ in busy:
+            if a-.05<=s<b_: s=b_+.05
+        e=min([lim,s+1.6]+[a-.04 for a,b_ in busy if a>s])
+        if e-s<.65 or s-z['g']>.9: continue
+        z.update(s=s,d=e-s); lab.append(z)
+    allo=sorted(acc+lab,key=lambda z:z['s']); npic=len(acc)
+    for (li,t0,t1,shots,cuts,ws,T0),slot in zip(plan2,slots):
+        F=lambda c: f"ep{n}/clips/{FILMS.get(f'{n}/{c}',c)}.mp4"; out=[]
         for j,(c,x,y) in enumerate(shots):
             al=cuts[j+1]-cuts[j]; have=D(n,c)-x-.05; span_=y-x; rate=1.0
             if span_<al: rate=min(1.0,max(span_,min(al,have) if have>span_ and False else span_)/al)
             if rate<.5: report.append((n,li,c,'slow',round(rate,2)))
             os_=[]
-            for o in keep:
-                g=t0+o['at']
+            for o in allo:
+                g=o['s']
                 if not(cuts[j]-1e-6<=g<cuts[j+1]-1e-6): continue
                 at=round(g-cuts[j],2)
-                if o['k']=='photo': os_.append(f"{{type: 'meme', file: '{o['f']}', emoji: '', corner: 'inset', at: {at}, dur: {o['d']}}}")
-                elif o['k']=='num': os_.append(f"{{type: 'pop', text: {q(o['t'])}, x: 50, y: 20, at: {at}, dur: {o['d']}, color: '#FFD60A'}}")
-                elif o['k']=='stamp': os_.append(f"{{type: 'stamp', text: {q(o['t'])}, good: {'true' if re.search('ALLOW|WORKED|TOLD|HER',o['t']) else 'false'}, at: {at}, dur: {o['d']}}}")
+                if o['k']=='photo': os_.append(f"{{type: 'meme', file: '{o['f']}', emoji: '', corner: 'inset', at: {at}, dur: {o['d']:.2f}}}")
+                elif o['k']=='react': os_.append(f"{{type: 'meme', file: '{o['f']}', emoji: '', corner: '{o['co']}', scale: {o['sc']}, start: {o['st']}, volume: -80, at: {at}, dur: {o['d']:.2f}}}")
+                elif o['k']=='num': os_.append(f"{{type: 'pop', text: {q(o['t'])}, x: 50, y: 20, at: {at}, dur: {o['d']:.2f}, color: '#FFD60A'}}")
+                elif o['k']=='stamp': os_.append(f"{{type: 'stamp', text: {q(o['t'])}, good: {'true' if re.search('ALLOW|WORKED|TOLD|HER',o['t']) else 'false'}, at: {at}, dur: {o['d']:.2f}}}")
                 else:
-                    c4=o['c']; os_.append(f"{{type: 'arrow', x1: {c4[0]}, y1: {c4[1]}, x2: {c4[2]}, y2: {c4[3]}, at: {at}, dur: {o['d']}"+(f", label: {q(c4[4])}" if len(c4)>4 else '')+"}")
-                ext+=1; gt=T+g-t0; gaps.append((round(gt-last,1),li)); last=gt
+                    c4=o['c']; os_.append(f"{{type: 'arrow', x1: {c4[0]}, y1: {c4[1]}, x2: {c4[2]}, y2: {c4[3]}, at: {at}, dur: {o['d']:.2f}"+(f", label: {q(c4[4])}" if len(c4)>4 else '')+"}")
+                ext+=1; gt=T0+g-t0; gaps.append((round(gt-last,1),li)); last=gt
             r=f", rate: {rate:.3f}" if rate<.995 else ''
             z=", zoom: 0.06" if al>2.2 else ''
-            if j or True: gt=T+cuts[j]-t0; gaps.append((round(gt-last,1),li)) if gt>last else None; last=max(last,gt)
+            if j or True: gt=T0+cuts[j]-t0; gaps.append((round(gt-last,1),li)) if gt>last else None; last=max(last,gt)
             line=' '.join(zz['t'] for zz in ws if cuts[j]-.05<=zz['s']<cuts[j+1]-.05)
-            beats.append(f"    {{kind: 'vo', from: {cuts[j]:g}, to: {cuts[j+1]:g}, clip: {{file: '{F(c)}', start: {x:g}{r}{z}, label: {q(line)}}}"+(f", overlays: [\n      "+",\n      ".join(os_)+",\n    ]" if os_ else '')+"},")
-        T+=d
+            out.append(f"    {{kind: 'vo', from: {cuts[j]:g}, to: {cuts[j+1]:g}, clip: {{file: '{F(c)}', start: {x:g}{r}{z}, label: {q(line)}}}"+(f", overlays: [\n      "+",\n      ".join(os_)+",\n    ]" if os_ else '')+"},")
+        beats[slot]='\n'.join(out)
     yl=sorted({re.sub(r'[^a-z0-9]','',x['t'].lower()) for x in w if re.sub(r'[^a-z]','',x['t'].lower()) in NUMW}); rd=sorted({re.sub(r'[^a-z0-9]','',x['t'].lower()) for x in w if len(re.sub(r'\W','',x['t']))>2 and re.sub(r'\W','',x['t']).isupper() and all(re.sub(r'\W','',z['t']).isupper() for z in w if re.sub(r'\W','',z['t']).lower()==re.sub(r'\W','',x['t']).lower())})
+    ev=[];tt=0
+    for bb in re.finditer(r"kind: '(play|vo)', (?:dur: ([\d.]+)|from: ([\d.]+), to: ([\d.]+))(.*?)(?=kind: '(?:play|vo)'|$)",'\n'.join(beats),re.S):
+        du=float(bb[2]) if bb[2] else float(bb[4])-float(bb[3]); ev.append(tt); ev+= [tt+float(q_) for q_ in re.findall(r"at: ([\d.]+), dur",bb[5])]; tt+=du
+    ev=sorted(ev)+[tt]; mg=max((z-y,y) for y,z in zip(ev,ev[1:]))
     json.dump(cap,open(f'{R}studio/src/episodes/ep{n}v4.words.json','w'),ensure_ascii=False)
     nl='\n'
     bed='' if n==34 else '  voBedDb: -20,\n'
@@ -136,7 +175,7 @@ export const ep{n}v4: Episode = {{
   ],
 }};
 """)
-    print(f'EP{n} {T:.1f}s beats {len(beats)} extras {ext} longest gap {max(gaps)}')
+    print(f'EP{n} {T:.1f}s beats {len(beats)} extras {ext} PICTURES {npic} longest still {mg[0]:.1f}s at {mg[1]:.1f}s')
 json.dump(arrows,open(S+'arrows_todo.json','w')); json.dump(table,open(S+f'table{"_".join(map(str,only))[:20]}.json','w'))
 for r in table: print('FILM',*r)
 print('REPORT',len(report)); [print('  ',*r) for r in report if 'photo missing' not in r]; print('photos missing',sum('photo missing' in r for r in report),'arrows',len(arrows),'placed',sum(a['id'] in AR for a in arrows))

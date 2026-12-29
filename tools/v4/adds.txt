@@ -1,0 +1,43 @@
+32|Clean glass|new:dusty-car.jpg @desert
+32|One glove died|react:guy_hands_on_head.webm 0.4 br 0.8 @threw
+32|Now it's one glove|new:lost-glove.jpg @glove
+32|straight down|new:clothesline.jpg @laundry
+32|the best part|photo office-chair (ep30/office-chair.jpg) @sit
+30|saved her from|react:hart_what.webm 1.5 br 0.95 @CAR
+30|look at the driver|new:coffee-cup.jpg @coffee
+21|passed a car|react:owen_wow.webm 0 bl 0.75 @passed
+22|crosses the roof|new:stopwatch.jpg @eighteen
+22|look at his feet|react:roll_safe_think.webm 5.1 br 0.75 @Confidence
+22|look at his feet|new:backbend.jpg @feet
+34|for a joke|react:okay_guy.webm 0 br 0.5 @joke
+18|ASLEEP|react:kid_shocked.webm 0.3 br 0.7 @ASLEEP
+19|cracked in half|react:laughing_woman.webm 0 br 0.55 @swinging
+20|seven years at home|new:wall-calendar.jpg @seven
+20|engine to dry|react:loading_lag.webm 0.4 tr 0.45 @dry
+23|didn't save the ferry|react:mourinho_no_comment.webm 1.8 br 0.95 @didn't
+24|big ones|new:real-asteroid.jpg @big
+24|big ones|new:the-moon.jpg @Moon
+24|did the math|new:calculator.jpg @math
+24|did the math|react:facepalm_walkaway.webm 0 br 0.5 @one
+25|gas stations|new:gas-station.jpg @gas
+25|gas stations|new:toilet-sign.jpg @bathroom
+25|small dogs|new:small-dogs.jpg @dogs
+25|through the nose|react:family_vin.mp4 1 inset 0.82 @nose
+26|Where's the ramp|react:nick_young.webm 0 bl 0.6 @ramp
+26|good news|new:newspaper.jpg @news
+26|had a ramp|new:skateboard-ramp.jpg @ramp
+26|had a ramp|new:paintbrush.jpg @painted
+26|whole movie|new:popcorn.jpg @movie
+27|break off|new:cracked-rock.jpg @break
+27|Somebody parked|react:laughing_dog.webm 0 bl 0.5 @parked
+28|By what|react:flight_woah.webm 0.2 br 0.7 @what
+17|THROW|react:speed_shocked.webm 5.2 br 0.75 @THROW
+29|stay up there|new:earth-from-orbit.jpg @there
+29|duct tape|new:duct-tape.jpg @tape
+29|gift wrapping|new:gift.jpg @gift
+29|backup plan|react:laughing_duo.webm 0.8 br 0.9 @hit
+16|do it again|react:rock_eyebrow.webm 2.8 br 0.7 @again
+31|used one|react:speed_cover_mouth.mp4 5 inset 0.82 @one
+33|whole time|react:speed_laughing.webm 2.6 br 0.75 @whole
+33|drew her|new:sketchbook.jpg @drew
+35|Yes!|react:squidgame_cheer.mp4 0.2 inset 0.82 @Yes
