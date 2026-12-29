@@ -1,24 +1,22 @@
 # V4 edit plan: EP16-35 (2026-12-29)
 
 Shot plan for `SCRIPTS_V4.md`, in posting order. Every clip was looked at one frame per second, and every range below was
-checked against the real clip length. `V4_EDIT_PLAN.json` is the same plan for the build step.
+checked against the real clip length. `V4_EDIT_PLAN.json` is the same plan for the build step. Updated the same day with the new lines.
 **This is a plan, not finished timelines.** `studio/src/episodes/epNN.ts` needs word timings, so those get written once the
 voice exists. Seconds for the voice are estimates (2.5 words a second). No voice was made, nothing was rendered, and the
 current timelines, renders, `schedule.json`, YouTube and Facebook were not touched.
 
-## Needs an answer before the voice is recorded
-1. **EP29, last line is wrong for the movie.** It says the plan was to crash. In our own clip they plan to use magnets; crashing
-   was the backup.
-2. **EP20, "They walked".** No clip shows them walking. Send a new cut, or accept a boots photo.
-3. **EP26, "Everyone's cheering"** and **EP27, "People are RUNNING up there".** No clip shows either.
-4. **EP18, the opening.** `01-hang` starts with the van already touching the water. A longer cut would fix it.
-5. **EP31, "splits perfectly down the middle".** The clips show a blast and a ring, never two halves.
-6. **EP33, "Look at the edge".** The named clip is a face close-up, so another shot is used. It is dark but it works.
+## Settled on 2026-12-29
+- Voice is Aaron (see `SCRIPTS_V4.md`). The laptop session makes the takes; EP32 first, and the user listens before the other 19.
+- 13 lines were replaced, which fixes EP29 (the crash was the backup plan), EP26 and EP27 (moments no clip shows).
+- EP28 and EP35: mute only the swear word. EP34: no clip sound wherever "Time in a Bottle" plays.
+- Dates: YouTube uses the new order, Facebook and `schedule.json` still the old one. The user decides later; leave both alone.
+- Still weak on film: EP18's opening and EP31's split (photo carries it).
 
 ## Rules used
 - Film moments: movie sound, nothing on top.
+- 9 to 12 photos, labels and arrows per episode.
 - Voice lines: a new shot, photo, number or arrow about every 2 seconds on average (counted per episode below).
-- 9 to 15 photos, labels and arrows per episode. The request was about 6 to 10, so drop the weakest first if a cut feels busy.
 - No reaction faces in any episode. One is allowed; none was needed.
 - Labels stay in the top third (y 18-34), captions stay at the bottom, and nothing else goes below y 60. That prevents the overlap seen
   in EP19, 29, 32 and 33. Two labels never share the screen; when two cues are close, the first one ends early.
@@ -32,49 +30,49 @@ licence rule in the repo, so the proposal is: free for commercial use (Pexels, U
 written down next to the file. EP20's black hole image needs a credit (EHT, CC BY 4.0).
 
 ## Voice budget
-All 20 scripts are 10,733 characters including the directions. One line fixed later costs only that line.
+All 20 scripts are 10,592 characters including the directions. One line fixed later costs only that line.
 
 ## Status
 | Episode | Length | On-screen extras | Ready for the voice? |
 |---|---|---|---|
-| EP32 Mission: Impossible, the Burj climb (4 January) | ~52 s | 11 | Yes |
-| EP30 The Dark Knight, catching Rachel (6 January) | ~46 s | 13 | Yes |
+| EP32 Mission: Impossible, the Burj climb (4 January) | ~53 s | 11 | Yes |
+| EP30 The Dark Knight, catching Rachel (6 January) | ~46 s | 12 | Yes |
 | EP21 Indiana Jones, the nuke fridge (8 January) | ~44 s | 12 | Yes |
 | EP22 The Matrix, the bullet dodge (11 January) | ~47 s | 11 | Yes |
-| EP34 X-Men, Quicksilver's kitchen (13 January) | ~48 s | 13 | Yes |
-| EP18 Inception, the van (15 January) | ~44 s | 11 | Yes; the opening clip should be recut |
+| EP34 X-Men, Quicksilver's kitchen (13 January) | ~48 s | 12 | Yes |
+| EP18 Inception, the van (15 January) | ~44 s | 11 | Yes |
 | EP19 Pacific Rim, the ship (18 January) | ~47 s | 10 | Yes |
-| EP20 Interstellar, the giant wave (20 January) | ~50 s | 13 | Yes, if the boots photo is fine for "walked" |
+| EP20 Interstellar, the giant wave (20 January) | ~50 s | 12 | Yes |
 | EP23 Spider-Man, the ferry (22 January) | ~48 s | 10 | Yes |
-| EP24 Star Wars, the asteroid field (25 January) | ~43 s | 9 | Yes |
+| EP24 Star Wars, the asteroid field (25 January) | ~42 s | 9 | Yes |
 | EP25 Fast & Furious 6, the runway (27 January) | ~44 s | 12 | Yes |
-| EP26 Speed, the bus jump (29 January) | ~46 s | 14 | Yes, if a crowd photo is fine for "cheering" |
-| EP27 Avengers: Age of Ultron, the flying city (1 February) | ~45 s | 10 | Yes, but nobody is shown running |
-| EP28 Gravity, letting go (3 February) | ~41 s | 10 | Yes |
+| EP26 Speed, the bus jump (29 January) | ~47 s | 12 | Yes |
+| EP27 Avengers: Age of Ultron, the flying city (1 February) | ~44 s | 10 | Yes |
+| EP28 Gravity, letting go (3 February) | ~40 s | 10 | Yes |
 | EP17 Iron Man 2, the suitcase suit (5 February) | ~47 s | 12 | Yes |
-| EP29 F9, the car in space (8 February) | ~51 s | 13 | **No: fix the last line first** |
-| EP16 Furious 7, the skyscraper jump (10 February) | ~51 s | 13 | Yes |
-| EP31 Armageddon, the nuke (12 February) | ~47 s | 12 | Yes, but the split isn't shown |
-| EP33 Titanic, the door (15 February) | ~51 s | 15 | Yes |
+| EP29 F9, the car in space (8 February) | ~50 s | 12 | Yes |
+| EP16 Furious 7, the skyscraper jump (10 February) | ~51 s | 12 | Yes |
+| EP31 Armageddon, the nuke (12 February) | ~48 s | 12 | Yes |
+| EP33 Titanic, the door (15 February) | ~51 s | 12 | Yes |
 | EP35 Die Hard 2, the lighter (17 February) | ~50 s | 12 | Yes |
 
 ## EP32 Mission: Impossible, the Burj climb (4 January)
 
-About 52 s. Something new every 1.9 s of narration. Photos: 5, of which 4 still to find.
+About 53 s. Something new every 1.9 s of narration. Photos: 5, of which 4 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
 | 1 | FILM | 3.0 | `04-desert` 8.5-11.5 | movie sound, nothing on top | 3 s: he steps out onto the ledge (04-desert) |
-| 2 | VOICE | ~2.3 | `04-desert` 11.5-15.5 | zoom: slow push to the drop | No. Nope. Go back inside. |
+| 2 | VOICE | ~2.7 | `04-desert` 11.5-15.5 | zoom: slow push to the drop | Nope. No thank you. Back inside. |
 | 3 | VOICE | ~8.7 | `01-slap` 0-2.4<br>`02-hang` 0-4.1 | photo gecko-foot.jpg on "pads"; new:climbing-wall-of-glass.jpg (plain tall glass facade) on "glass"; num:"STANFORD, 2014" on "Stanford" | The gloves are the believable part. Stanford made climbing pads like that, and a guy really went up a glass wall. |
 | 4 | VOICE | ~3.9 | `04-desert` 0-4.5 | new:dusty-window.jpg (finger mark in window dust) on "desert" | Clean glass, though. This building is in a desert. |
 | 5 | FILM | 2.0 | `01-slap` 5-7 | movie sound, nothing on top | 2 s: he throws a glove away (01-slap) |
-| 6 | VOICE | ~5.9 | `01-slap` 7-9.7<br>`03-climb` 20-22 | num:"1 GLOVE LEFT" on "HALF" | One glove died, so he threw it away. That was HALF the plan, man. |
+| 6 | VOICE | ~6.3 | `01-slap` 7-9.7<br>`03-climb` 20-22 | num:"1 GLOVE LEFT" on "HALF" | One glove died, so he threw it away. Great. That was only HALF the plan. |
 | 7 | VOICE | ~4.7 | `03-climb` 22-27 | arrow:to his bare hand on "sweaty" | Now it's one glove and one sweaty hand. On a window. |
 | 8 | VOICE | ~5.9 | `05-glove` 2-6<br>`05-glove` 10.5-12.5 | arrow:straight down along the arm on "down"; new:laundry-on-a-line.jpg on "laundry" | And those pads grip when you pull straight down. He's swinging around like laundry. |
 | 9 | FILM | 2.0 | `05-glove` 7-9 | movie sound, nothing on top | 2 s: his legs kicking (05-glove) |
 | 10 | VOICE | ~6.3 | `06-swing` 6-10 | arrow:to the window frame on "frame" | Now he's jumping for the window. And he hits the frame. Of course he does. |
-| 11 | VOICE | ~7.1 | `02-hang` 1-4.1<br>`06-swing` 1.2-4<br>`06-swing` 11-14 | num:"REALLY HIM (ON A CABLE)" on "building"; new:empty-chair.jpg on "sit" | Worst part? Tom Cruise really hung off that building. For a movie. I need to sit down. |
+| 11 | VOICE | ~7.9 | `02-hang` 1-4.1<br>`06-swing` 1.2-4<br>`06-swing` 11-14 | num:"REALLY HIM (ON A CABLE)" on "building"; new:empty-chair.jpg on "sit" | And the best part? Tom Cruise really hung off that building. For a movie. I need to sit down. |
 
 **Notes**
 - The scene has the glove dying, the throw and the frame hit: all three jokes match the picture.
@@ -84,7 +82,7 @@ About 52 s. Something new every 1.9 s of narration. Photos: 5, of which 4 still 
 
 ## EP30 The Dark Knight, catching Rachel (6 January)
 
-About 46 s. Something new every 1.6 s of narration. Photos: 5, of which 3 still to find.
+About 46 s. Something new every 1.7 s of narration. Photos: 4, of which 3 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
@@ -92,7 +90,7 @@ About 46 s. Something new every 1.6 s of narration. Photos: 5, of which 3 still 
 | 2 | VOICE | ~3.9 | `03-cape` 1.5-5 | num:"2 PEOPLE FALLING" on "two" | He jumped too. Great. Now there's two of them. |
 | 3 | VOICE | ~7.5 | `03-cape` 6-10.7 | arrow:to the open cape on "opens"; num:"~40 MPH" on "forty" | Okay, the cape opens. That helps. Let's be nice and say they're down to forty miles an hour. |
 | 4 | FILM | 2.0 | `01-catch` 4.3-6.3 | movie sound, nothing on top | 2 s: they hit the taxi (04-impact) |
-| 5 | VOICE | ~5.1 | `04-impact` 0-1<br>`02-roof` 0-3 | photo taxi.jpg on "taxi"; stamp:"SAVED (BY A CAR)" on "CAR" | Into a taxi. He saved her from the street with a CAR. |
+| 5 | VOICE | ~5.1 | `04-impact` 0-1<br>`02-roof` 0-3 | stamp:"SAVED (BY A CAR)" on "CAR" | Into a taxi. He saved her from the street with a CAR. |
 | 6 | VOICE | ~8.7 | `03-cape` 8-10.7<br>`02-roof` 1-4 | num:"40 to 0 IN 1 FOOT" on "Forty"; num:"50+ G" on "fifty"; photo flattened-metal.jpg on "crash" | Forty to zero in about a foot of roof is over fifty G's. He basically hugged her through a car crash. |
 | 7 | VOICE | ~4.3 | `05-driver` 0-2<br>`04-impact` 0-1 | new:spilled-coffee.jpg on "coffee" | And look at the driver. He was drinking his coffee. |
 | 8 | FILM | 2.0 | `02-roof` 3-5 | movie sound, nothing on top | 2 s: Rachel and Batman on the roof (02-roof) |
@@ -155,7 +153,7 @@ About 47 s. Something new every 1.9 s of narration. Photos: 4, of which 2 still 
 
 ## EP34 X-Men, Quicksilver's kitchen (13 January)
 
-About 48 s. Something new every 1.9 s of narration. Photos: 7, of which 6 still to find.
+About 48 s. Something new every 2.0 s of narration. Photos: 7, of which 6 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
@@ -164,14 +162,14 @@ About 48 s. Something new every 1.9 s of narration. Photos: 7, of which 6 still 
 | 3 | VOICE | ~8.3 | `03-walls` 9-14<br>`03-walls` 14-19.6 | num:"THOUSANDS OF MPH" on "thousands"; new:restaurant-kitchen.jpg on "kitchen" | For bullets to hang there like that, he has to move at thousands of miles an hour. In a kitchen. |
 | 4 | VOICE | ~4.3 | `04-guards` 7-11 | num:"SONIC BOOM" on "sonic"; new:stack-of-plates.jpg on "plates" | That's several sonic booms. Indoors. Next to the good plates. |
 | 5 | FILM | 2.0 | `02-poke` 5-7 | movie sound, nothing on top | 2 s: he moves a guard's arm (02-poke) |
-| 6 | VOICE | ~5.9 | `04-guards` 2-6 | arrow:to his hand on the guard on "touch"; new:dented-car-door.jpg on "accident" | No, don't touch the guard. At that speed, a poke is a car accident. |
+| 6 | VOICE | ~5.9 | `04-guards` 2-6 | new:dented-car-door.jpg on "accident" | No, don't touch the guard. At that speed, a poke is a car accident. |
 | 7 | VOICE | ~4.3 | `04-guards` 12-16 | new:skeleton-model.jpg on "skeleton" | He just rearranged a man's whole skeleton for a joke. |
 | 8 | FILM | 2.0 | `05-snap` 2.5-4.5 | movie sound, nothing on top | 2 s: the guards go flying (05-snap) |
 | 9 | VOICE | ~7.9 | `01-stroll` 1-6 | arrow:to the headphones on "headphones"; new:cassette-player.jpg on "song" | And wait. He's got headphones on. The whole room is frozen, but the song is playing at normal speed? |
 | 10 | VOICE | ~7.1 | `01-stroll` 5-9.5<br>`04-guards` 8-11 | new:cassette-tape.jpg on "tape"; stamp:"TAPE: 1x  HIM: 1000x" on "fast" | The tape isn't fast. HE'S fast. I believed everything else, and the tape is what broke me. |
 
 **Notes**
-- Whisper hears "Time in a Bottle" in `01-stroll`. The film moment and the last joke use that shot, so a music claim is possible. The original video used the same clip.
+- Whisper hears "Time in a Bottle" in `01-stroll`. Use the picture without the clip's own sound wherever the song plays (agreed). The song runs through this whole scene in the film, so check 02-poke and 05-snap too; a film moment without sound needs a whoosh of our own.
 - One person moving makes one long boom, not several. It's a joke, but a physics viewer may comment. Your call.
 
 **Photos to find:** restaurant-kitchen.jpg, stack-of-plates.jpg, dented-car-door.jpg, skeleton-model.jpg, cassette-player.jpg, cassette-tape.jpg
@@ -194,7 +192,7 @@ About 44 s. Something new every 1.8 s of narration. Photos: 7, of which 4 still 
 | 10 | VOICE | ~6.3 | `05-wake` 0-4.7 | new:alarm-clock.jpg on "Mondays" | Then they wake up underwater, totally calm. I wake up worse than that on Mondays. |
 
 **Notes**
-- `01-hang` doesn't show the van falling past the bridge. It is 2.5 s long and starts with the nose already at the water. A longer cut from the trimmed scene file would fix the opening.
+- `01-hang` doesn't show the van falling past the bridge. It is 2.5 s long and starts with the nose already at the water. Agreed: start on it anyway; if it looks wrong, start on the sleeping crew (`02-zerog` 4-7).
 - The zero gravity clip shows sleeping faces and tied hands, not the floating hotel crew. "Tied up like groceries" works; "look at them floating" is weaker than it reads.
 - The photo `ambulance.jpg` isn't needed any more.
 
@@ -226,23 +224,23 @@ About 47 s. Something new every 1.8 s of narration. Photos: 7, of which 5 still 
 
 ## EP20 Interstellar, the giant wave (20 January)
 
-About 50 s. Something new every 1.7 s of narration. Photos: 5, of which 5 still to find.
+About 50 s. Something new every 1.8 s of narration. Photos: 5, of which 5 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
 | 1 | FILM | 3.5 | `01-waves` 0-3.5 | movie sound, nothing on top | 3 s: "Those aren't mountains." (01-waves) |
 | 2 | VOICE | ~3.1 | `01-waves` 3.5-5.3 | arrow:to the "mountains" on "still" | Then why are we still standing here? |
-| 3 | VOICE | ~6.3 | `03-rolling` 13-16.4<br>`01-waves` 1-3 | num:"1 HOUR = 7 YEARS" on "hour"; new:calendar-pages.jpg on "years"; new:muddy-boots-walking.jpg on "WALKED" | An hour on this planet is seven years at home. They walked. They WALKED, man. |
+| 3 | VOICE | ~6.7 | `03-rolling` 13-16.4<br>`01-waves` 1-3 | num:"1 HOUR = 7 YEARS" on "hour"; new:calendar-pages.jpg on "years"; new:muddy-boots-walking.jpg on "WALKED" | An hour on this planet is seven years at home. So they walked. Nice and slow. |
 | 4 | VOICE | ~7.5 | `03-rolling` 0-5 | new:black-hole-image.jpg (EHT, CC BY 4.0) on "black"; arrow:up the wave on "bulge" | The wave is fair, though. A black hole that big really could pull an ocean into a bulge. |
 | 5 | FILM | 2.5 | `02-wall` 0-2.5 | movie sound, nothing on top | 2.5 s: the wave rises (02-wall) |
 | 6 | VOICE | ~10.7 | `02-wall` 2.5-8<br>`03-rolling` 1-5 | num:"4,000 FT" on "four"; num:"2,000+ PSI" on "two"; new:car-tire-gauge.jpg on "tire" | That's about four thousand feet of water. Under it, the pressure is over two thousand pounds on every square inch. Your car tire has thirty five. |
 | 7 | VOICE | ~3.9 | `04-lift` 2-5 | arrow:under the wave on "under" | So the only plan is, don't be under it. |
 | 8 | FILM | 2.0 | `05-over` 0-2 | movie sound, nothing on top | 2 s: the ship tumbles off the back (05-over) |
-| 9 | VOICE | ~1.5 | `04-lift` 11-13 | num:"ALIVE" on "alive" | Okay. They're alive. |
+| 9 | VOICE | ~1.5 | `04-lift` 11-13 |  | Okay. They're alive. |
 | 10 | VOICE | ~8.7 | `05-over` 2-3.6<br>`06-drain` 0-1.3<br>`04-lift` 14-17 | num:"7 YEARS AN HOUR" on "seven"; new:people-waiting-bus-stop.jpg on "bus" | And now they have to wait for the engine to dry. At seven years an hour. I've had shorter bus rides. |
 
 **Notes**
-- "They walked" isn't in any clip. It needs a new cut of them wading, or the boots photo stands in.
+- "They walked" isn't in any clip, so the boots photo stands in (agreed).
 - `06-drain` has black bars top and bottom and jumps to Cooper shouting after about 1.4 s. It needs a cropped copy.
 - `05-over` shows the ship's nose, then a dark blur. It doesn't clearly read as tumbling off the back.
 
@@ -273,12 +271,12 @@ About 48 s. Something new every 1.9 s of narration. Photos: 6, of which 5 still 
 
 ## EP24 Star Wars, the asteroid field (25 January)
 
-About 43 s. Something new every 2.2 s of narration. Photos: 4, of which 3 still to find.
+About 42 s. Something new every 2.2 s of narration. Photos: 4, of which 3 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
 | 1 | FILM | 3.0 | `01-field` 0-3 | movie sound, nothing on top | 3 s: the ship dives between rocks (01-field) |
-| 2 | VOICE | ~3.1 | `01-field` 2-4.2 | arrow:circling the rocks on "crowded" | Why is it so crowded in here? |
+| 2 | VOICE | ~1.9 | `01-field` 2-4.2 | arrow:circling the rocks on "Busy" | Wow. Busy in here. |
 | 3 | VOICE | ~9.1 | `03-ties` 0-5 | num:"~600,000 MILES APART" on "six"; new:earth-and-moon-to-scale.jpg (NASA, public domain) on "Moon" | In our asteroid belt, the big ones are around six hundred thousand miles apart. That's more than two trips to the Moon. |
 | 4 | VOICE | ~7.5 | `04-surface` 3-9 | photo blindfold.jpg on "asleep"; new:space-probe.jpg (NASA, public domain) on "probes"; num:"12+ PROBES, 0 HITS" on "dozen" | You could fly through it asleep. NASA has sent over a dozen probes through, and nobody yelled once. |
 | 5 | FILM | 2.5 | `03-ties` 8.3-10.8 | movie sound, nothing on top | 2.5 s: a fighter hits a rock (03-ties) |
@@ -320,31 +318,31 @@ About 44 s. Something new every 1.7 s of narration. Photos: 6, of which 5 still 
 
 ## EP26 Speed, the bus jump (29 January)
 
-About 46 s. Something new every 1.4 s of narration. Photos: 3, of which 2 still to find.
+About 47 s. Something new every 1.5 s of narration. Photos: 2, of which 1 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
 | 1 | FILM | 3.0 | `01-jump` 2.5-5.5 | movie sound, nothing on top | 3 s: the bus leaves the ledge (01-jump) |
 | 2 | VOICE | ~2.3 | `02-air` 0-1.5 | arrow:where a ramp would be on "ramp" | Hold on. Where's the ramp? |
-| 3 | VOICE | ~7.5 | `03-road` 2-4<br>`03-road` 7-9<br>`05-gap` 4-7 | num:"FLAT" on "flat"; arrow:along the road on "Look"; arrow:up from the edge on "up" | The road is flat. Look at it. Flat. And the bus goes up like it heard good news. |
+| 3 | VOICE | ~7.5 | `03-road` 2-4<br>`03-road` 7-9<br>`05-gap` 4-7 | num:"FLAT" on "flat"; arrow:up from the edge on "up" | The road is flat. Look at it. Flat. And the bus goes up like it heard good news. |
 | 4 | FILM | 2.0 | `02-air` 0-2 | movie sound, nothing on top | 2 s: nose up in the air (02-air) |
 | 5 | VOICE | ~7.9 | `04-edge` 0-1<br>`01-jump` 3-5.5<br>`02-air` 0-2 | num:"FRONT WHEELS: NOTHING UNDER THEM" on "front"; arrow:down at the nose on "DOWN" | The front wheels leave first. The back ones are still on the road. So the nose should go DOWN. |
 | 6 | VOICE | ~7.1 | `03-road` 4-7<br>`05-gap` 6-12 | num:"70 MPH" on "seventy"; num:"50 FT = 0.5 S" on "fifty"; num:"4 FT DROP" on "drop"; photo crash-barrier.jpg on "concrete" | At seventy, that fifty foot gap takes half a second. That's a four foot drop. Into concrete. |
 | 7 | FILM | 2.0 | `06-land` 2.3-4.3 | movie sound, nothing on top | 2 s: the bus lands (06-land) |
-| 8 | VOICE | ~2.3 | `06-land` 3.5-5.1 | new:cheering-crowd.jpg on "cheering" | Everyone's cheering. Good for them. |
+| 8 | VOICE | ~3.1 | `06-land` 3.5-5.1 |  | And they made it. Good for them. |
 | 9 | VOICE | ~6.7 | `05-gap` 0-4<br>`05-gap` 7-11 | new:stunt-ramp.jpg on "ramp"; arrow:to the gap on "hole" | The real stunt had a ramp. They hid it. Then they painted the hole in later. |
 | 10 | VOICE | ~5.1 | `01-jump` 3-5.5<br>`02-air` 1-2.5 | stamp:"TOLD YOU" on "right" | So I was right, and it only cost me the whole movie. |
 
 **Notes**
-- No clip shows the passengers cheering. The photo stands in, or the line plays on the landing.
+- The cheering line was replaced, so nothing is missing now.
 - `01-jump` has someone swearing in the first 2 s. The film moment starts at 2.5 s, after it.
 - The last seconds of `06-land` are the bus smashing barriers: strong, use it.
 
-**Photos to find:** cheering-crowd.jpg, stunt-ramp.jpg
+**Photos to find:** stunt-ramp.jpg
 
 ## EP27 Avengers: Age of Ultron, the flying city (1 February)
 
-About 45 s. Something new every 1.8 s of narration. Photos: 4, of which 3 still to find.
+About 44 s. Something new every 1.8 s of narration. Photos: 4, of which 3 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
@@ -354,7 +352,7 @@ About 45 s. Something new every 1.8 s of narration. Photos: 4, of which 3 still 
 | 4 | FILM | 2.5 | `04-under` 5-7.5 | movie sound, nothing on top | 2.5 s: debris falling from the slab (03-wide) |
 | 5 | VOICE | ~3.5 | `03-wide` 0-3 | arrow:to the car on the edge on "parked" | See? There goes a street. Somebody parked there. |
 | 6 | FILM | 2.0 | `04-under` 0.8-2.8 | movie sound, nothing on top | 2 s: the underside (04-under) |
-| 7 | VOICE | ~7.1 | `02-float` 0-3.8<br>`01-lift` 2-5 | num:"PERFECTLY LEVEL" on "level"; new:wobbly-table-napkin.jpg on "table" | And everything's still level. People are RUNNING up there. My table wobbles with a napkin under it. |
+| 7 | VOICE | ~6.3 | `02-float` 0-3.8<br>`01-lift` 2-5 | num:"PERFECTLY LEVEL" on "level"; new:wobbly-table-napkin.jpg on "table" | And the whole city stays perfectly level. My table wobbles with a napkin under it. |
 | 8 | FILM | 2.0 | `05-blast` 4-6 | movie sound, nothing on top | 2 s: the core breaks up (05-blast) |
 | 9 | VOICE | ~6.7 | `05-blast` 0-4<br>`05-blast` 6-8 | num:"ABOVE THE GROUND" on "Above" | Then the good guys fix it. By blowing it up. In the sky. Above the ground. |
 | 10 | VOICE | ~3.5 | `06-ultron` 1-5 | new:umbrella-in-rain.jpg on "umbrella" | So now it's raining downtown. Take an umbrella. |
@@ -362,13 +360,13 @@ About 45 s. Something new every 1.8 s of narration. Photos: 4, of which 3 still 
 **Notes**
 - No clip shows the city tearing out of the ground: `01-lift` starts with it already in the sky.
 - `03-wide` has no falling debris. It does show a car parked at the broken edge, so it now sits under "Somebody parked there". The falling dirt is in `04-under` 5-8, used for the film moment.
-- No clip shows people running, though the script leans on it.
+- The running line was replaced, so nothing is missing now.
 
 **Photos to find:** cracked-concrete-slab.jpg, wobbly-table-napkin.jpg, umbrella-in-rain.jpg
 
 ## EP28 Gravity, letting go (3 February)
 
-About 41 s. Something new every 1.5 s of narration. Photos: 5, of which 4 still to find.
+About 40 s. Something new every 1.5 s of narration. Photos: 5, of which 4 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
@@ -377,16 +375,16 @@ About 41 s. Something new every 1.5 s of narration. Photos: 5, of which 4 still 
 | 3 | VOICE | ~3.9 | `03-tangled` 10-12<br>`01-letgo` 0-2 | arrow:the way he is pulled, with a "?" on "pulled" | So why is he still being pulled? By what? |
 | 4 | VOICE | ~5.9 | `03-tangled` 8-10<br>`05-float` 0-4 | photo cliff-climber.jpg on "cliff"; new:windsock.jpg on "wind"; num:"SPEED: 0" on "stay" | There's no cliff. There's no wind. Once you stop up there, you just... stay. |
 | 5 | FILM | 2.5 | `01-letgo` 0-2.5 | movie sound, nothing on top | 2.5 s: he lets go and drifts away (01-letgo) |
-| 6 | VOICE | ~2.7 | `01-letgo` 2.5-5 | zoom: push on his face | No! Why would you do that? |
+| 6 | VOICE | ~1.9 | `01-letgo` 2.5-5 | zoom: push on his face | Oh, good. He's leaving. |
 | 7 | VOICE | ~7.1 | `03-tangled` 13-16.7<br>`01-letgo` 3-6 | arrow:back toward her on "tug"; new:hand-opening-drawer.jpg on "drawer" | One little tug on that strap, like opening a drawer, and he floats right back to her. |
 | 8 | VOICE | ~1.5 | `03-tangled` 15-16.7 | num:"ONE TUG" on "DRAWER" | A DRAWER, George. |
 | 9 | FILM | 2.0 | `05-float` 0-2 | movie sound, nothing on top | 2 s: he floats off alone (05-float) |
 | 10 | VOICE | ~5.9 | `05-float` 2-6.1 | new:sunrise-from-orbit.jpg (NASA, public domain) on "sun" | And now he's telling her how pretty the sun is. It's beautiful. I'm crying. |
-| 11 | VOICE | ~2.7 | `05-float` 4-6.1 | new:tissue-box.jpg on "crying" | I'm so mad, and I'm crying. |
+| 11 | VOICE | ~3.1 | `05-float` 4-6.1 | new:tissue-box.jpg on "crying" | It makes no sense, and I'm crying. |
 
 **Notes**
 - `03-tangled` 5-8 is her leg catching in the parachute cords. "She grabs the strap" isn't clearly shown.
-- Whisper thinks it hears swearing somewhere in `03-tangled` (it may be noise). Listen to 5-8 s before rendering.
+- Whisper thinks it hears swearing somewhere in `03-tangled` (it may be noise). If a swear word is there, mute only that word (agreed).
 - Known argument: some viewers say the cords were still stretching, so there was a pull. Expect it in the comments.
 
 **Photos to find:** windsock.jpg, hand-opening-drawer.jpg, sunrise-from-orbit.jpg (NASA, public domain), tissue-box.jpg
@@ -417,32 +415,31 @@ About 47 s. Something new every 1.7 s of narration. Photos: 6, of which 4 still 
 
 ## EP29 F9, the car in space (8 February)
 
-About 51 s. Something new every 1.7 s of narration. Photos: 4, of which 4 still to find.
+About 50 s. Something new every 1.8 s of narration. Photos: 4, of which 4 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
 | 1 | FILM | 3.0 | `01-boost` 0-3 | movie sound, nothing on top | 3 s: the car fires its rocket over Earth (01-boost) |
-| 2 | VOICE | ~7.5 | `03-space` 8-12 | num:"PONTIAC" on "Pontiac"; new:earth-from-orbit.jpg (NASA, public domain) on "space" | I'm not mad. I'm just going to read you what I'm looking at. It's a Pontiac. In space. |
+| 2 | VOICE | ~5.9 | `03-space` 8-12 | num:"PONTIAC" on "Pontiac"; new:earth-from-orbit.jpg (NASA, public domain) on "space" | Okay. I'm just going to say what I see. It's a Pontiac. In space. |
 | 3 | VOICE | ~7.9 | `03-space` 0-4 | num:"17,000 MPH, SIDEWAYS" on "seventeen"; arrow:sideways on "Sideways"; new:old-car-dashboard.jpg on "seventy" | To stay up there you need to go seventeen thousand miles an hour. Sideways. My car shakes at seventy. |
 | 4 | FILM | 2.5 | `02-float` 0-2.5 | movie sound, nothing on top | 2.5 s: the taped car floating (02-float) |
 | 5 | VOICE | ~1.9 | `02-float` 0.5-3.3 | arrow:to the tape on "tape" | Is that duct tape? |
 | 6 | VOICE | ~7.5 | `03-space` 5-8<br>`03-space` 12-14 | num:"10+ TONS OUTWARD" on "tons"; arrow:outward from the glass on "pushes"; new:badly-wrapped-gift.jpg on "gift" | The air inside pushes out on that windshield with over ten tons. Tape can't hold my gift wrapping. |
 | 7 | FILM | 2.0 | `05-helmet` 0-2 | movie sound, nothing on top | 2 s: Roman in his helmet (05-helmet) |
-| 8 | VOICE | ~7.5 | `05-helmet` 1-4<br>`03-space` 14-15.8 | new:old-diving-suit.jpg on "DIVING"; arrow:inward, then outward on "pressure" | And those are DIVING suits. Those keep the pressure out. Up here you need it to stay in. |
-| 9 | VOICE | ~3.5 | `03-space` 4-5<br>`05-helmet` 2-4 | stamp:"INSIDE OUT" on "inside" | So they've got the right idea, inside out. |
+| 8 | VOICE | ~7.5 | `05-helmet` 1-4<br>`03-space` 14-15.8 | new:old-diving-suit.jpg on "DIVING" | And those are DIVING suits. Those keep the pressure out. Up here you need it to stay in. |
+| 9 | VOICE | ~3.5 | `03-space` 4-5<br>`05-helmet` 2-4 |  | So they've got the right idea, inside out. |
 | 10 | FILM | 2.0 | `06-smash` 0.5-2.5 | movie sound, nothing on top | 2 s: they hit the satellite (06-smash) |
-| 11 | VOICE | ~5.9 | `06-smash` 2-5<br>`01-boost` 1-3 | stamp:"THE PLAN" on "plan" | And the plan was to crash. All that, and the plan was to crash. |
+| 11 | VOICE | ~6.3 | `03-space` 12-14<br>`06-smash` 1.5-5 | num:"MAGNETS: NO" on "magnets"; stamp:"PLAN B" on "plan" | Then the magnets don't work. So the backup plan is... hit it with the car. |
 
 **Notes**
-- FACT PROBLEM: the last line says the plan was to crash. In our own clip `03-space` they say "let's power up these magnets and fry them". Crashing was the backup after that failed. Please change the line before the voice is made.
+- Last line fixed: the magnets were the plan and crashing was the backup, which matches what they say in `03-space`.
 - The helmet clip is a close-up through glass. I can't tell if it's Roman or Tej; the voice doesn't name him, so nothing breaks.
-- `cloud.jpg` isn't needed any more.
 
 **Photos to find:** earth-from-orbit.jpg (NASA, public domain), old-car-dashboard.jpg, badly-wrapped-gift.jpg, old-diving-suit.jpg
 
 ## EP16 Furious 7, the skyscraper jump (10 February)
 
-About 51 s. Something new every 1.7 s of narration. Photos: 5, of which 5 still to find.
+About 51 s. Something new every 1.8 s of narration. Photos: 5, of which 5 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
@@ -455,7 +452,7 @@ About 51 s. Something new every 1.7 s of narration. Photos: 5, of which 5 still 
 | 7 | FILM | 2.0 | `06-crash` 0-2 | movie sound, nothing on top | 2 s: he smashes into tower two (06-crash) |
 | 8 | VOICE | ~5.5 | `07-gallery` 2-6 | num:"NO BRAKES" on "brakes"; arrow:to the next tower on "again" | And there are no brakes, so now he has to do it again. |
 | 9 | FILM | 2.0 | `07-gallery` 7-9 | movie sound, nothing on top | 2 s: through the statues (07-gallery) |
-| 10 | VOICE | ~5.1 | `07-gallery` 10-12.1<br>`07-gallery` 7-9 | new:terracotta-warriors.jpg on "statues"; num:"2,000 YEARS" on "two" | Not the statues! Those waited two thousand years for a quiet room. |
+| 10 | VOICE | ~5.1 | `07-gallery` 10-12.1<br>`07-gallery` 7-9 | new:terracotta-warriors.jpg on "statues" | Not the statues! Those waited two thousand years for a quiet room. |
 | 11 | VOICE | ~7.5 | `08-dom` 0-1.8<br>`09-fall` 0-2.4 | new:insurance-paperwork.jpg on "insurance" | He jumps out, and the car falls out of the building. Try explaining that to the insurance guy. |
 
 **Notes**
@@ -466,7 +463,7 @@ About 51 s. Something new every 1.7 s of narration. Photos: 5, of which 5 still 
 
 ## EP31 Armageddon, the nuke (12 February)
 
-About 47 s. Something new every 1.7 s of narration. Photos: 4, of which 4 still to find.
+About 48 s. Something new every 1.7 s of narration. Photos: 4, of which 4 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
@@ -478,38 +475,38 @@ About 47 s. Something new every 1.7 s of narration. Photos: 4, of which 4 still 
 | 6 | VOICE | ~8.7 | `04-nuke` 7.5-11<br>`01-split` 4-6 | num:"x 1,000,000,000" on "billion"; new:tsar-bomba-replica.jpg on "bomb" | Students in England did the math. To split that thing, you need about a billion times the biggest bomb ever built. |
 | 7 | VOICE | ~1.5 | `04-nuke` 2-4 | num:"USED: 1" on "one" | They used one. |
 | 8 | FILM | 2.0 | `01-split` 7-9 | movie sound, nothing on top | 2 s: the halves rush past (01-split) |
-| 9 | VOICE | ~4.3 | `01-split` 8-11 | new:cookie-broken-in-half.jpg on "cookie" | And it splits perfectly down the middle. Like a cookie. |
+| 9 | VOICE | ~5.1 | `01-split` 8-11 | new:cookie-broken-in-half.jpg on "cookie" | And it works! The whole thing snaps in two. Like a cookie. |
 | 10 | VOICE | ~7.9 | `06-cheer` 0-4<br>`01-split` 6-8 | num:"2 OF THEM" on "two"; arrow:to the second half on "second" | Now there are two of them, each half of Texas, and everybody's hugging. Can somebody check the second one? |
 
 **Notes**
-- No clip shows two halves rushing past. `01-split` shows the blast, then a glowing ring around the rock. "Splits perfectly down the middle" has no picture except the ring opening.
+- No clip shows two halves rushing past. `01-split` shows the blast, then a glowing ring around the rock. The cookie photo carries "snaps in two" (agreed).
 - `firecracker-bowling-ball.jpg` and `radioactive-texas.jpg` aren't needed any more.
 
 **Photos to find:** map-of-texas.jpg, scratched-wood-floor.jpg, tsar-bomba-replica.jpg, cookie-broken-in-half.jpg
 
 ## EP33 Titanic, the door (15 February)
 
-About 51 s. Something new every 1.9 s of narration. Photos: 8, of which 5 still to find.
+About 51 s. Something new every 2.2 s of narration. Photos: 6, of which 4 still to find.
 
 | # | Type | Sec | Film (clip, from-to in seconds) | On screen | Line |
 |---|---|---|---|---|---|
 | 1 | FILM | 3.0 | `01-panel` 0-3 | movie sound, nothing on top | 3 s: Rose on the panel, Jack in the water (01-panel) |
-| 2 | VOICE | ~5.1 | `02-room` 4-8 | num:"~30 YEARS" on "thirty"; new:chair-pulled-out.jpg on "Sit" | I've been arguing about this door for almost thirty years. Sit down. |
+| 2 | VOICE | ~5.1 | `02-room` 4-8 | num:"~30 YEARS" on "thirty" | I've been arguing about this door for almost thirty years. I'm ready. |
 | 3 | VOICE | ~5.1 | `02-room` 8-11<br>`01-panel` 1-4 | num:"ROOM: YES" on "room"; new:pencil-floor-plan.jpg on "drawings" | Yes, there's room. I've seen the drawings. Room was never the problem. |
 | 4 | FILM | 2.5 | `03-waterline` 0-2.5 | movie sound, nothing on top | 2.5 s: Rose on the panel, Jack holding on (03-waterline) |
-| 5 | VOICE | ~8.7 | `02-room` 6-11 | arrow:to the waterline on "edge"; num:"+1 PERSON" on "Add"; photo pool-float.jpg on "sinks" | Look at the edge. With one person, it's barely above the water. Add Jack, and it sinks under both of them. |
+| 5 | VOICE | ~8.7 | `02-room` 6-11 | arrow:to the waterline on "edge"; photo pool-float.jpg on "sinks" | Look at the edge. With one person, it's barely above the water. Add Jack, and it sinks under both of them. |
 | 6 | VOICE | ~8.7 | `05-sink` 1-7 | num:"28°F" on "twenty"; photo frozen-face.jpg on "water"; new:heart-necklace.jpg on "necklace" | And that water is twenty eight degrees. So then nobody gets to be old and throw a necklace in the sea. |
 | 7 | FILM | 2.0 | `04-hands` 1-3 | movie sound, nothing on top | 2 s: their hands (04-hands) |
 | 8 | VOICE | ~5.5 | `02-room` 14-17.9 | new:life-jacket.jpg on "jacket"; stamp:"IT WORKED" on "held" | BUT. MythBusters tied her life jacket underneath, and it held them both up. |
 | 9 | VOICE | ~5.1 | `03-waterline` 3-6 | arrow:to her life jacket on "her" | So he had a way. It was on her the whole time. |
-| 10 | VOICE | ~5.1 | `05-sink` 8-14 | new:pencil-sketch-portrait.jpg on "drew"; photo life-jacket (reuse) on "jacket" | He drew her for an hour, and he never noticed the jacket. |
+| 10 | VOICE | ~5.1 | `05-sink` 8-14 | new:pencil-sketch-portrait.jpg on "drew" | He drew her for an hour, and he never noticed the jacket. |
 
 **Notes**
 - `03-waterline` is a close-up of Rose's face. The edge of the panel and the water can't be seen, so "Look at the edge" plays on `02-room` 6-11, where the waterline shows.
 - `04-hands` shows Jack's face more than their hands.
 - Very dark blue footage. Labels must be bright and stay in the top third.
 
-**Photos to find:** chair-pulled-out.jpg, pencil-floor-plan.jpg, heart-necklace.jpg, life-jacket.jpg, pencil-sketch-portrait.jpg
+**Photos to find:** pencil-floor-plan.jpg, heart-necklace.jpg, life-jacket.jpg, pencil-sketch-portrait.jpg
 
 ## EP35 Die Hard 2, the lighter (17 February)
 
@@ -529,7 +526,7 @@ About 50 s. Something new every 1.9 s of narration. Photos: 7, of which 4 still 
 | 10 | VOICE | ~2.7 | `06-boom` 6.5-8.3 | new:christmas-tree.jpg on "Christmas" | Still watching it every Christmas, though. |
 
 **Notes**
-- `03-zippo` has McClane's famous swear line somewhere in the first 5.5 s, under the film moment. Mute the word or pick the silent part.
+- `03-zippo` has McClane's famous swear line somewhere in the first 5.5 s, under the film moment. Mute only that word in the movie sound (agreed).
 - `02-race` is 2.2 s, so the 2.5 s film moment uses `01-trail` 1.7-4.2 (same flame).
 - In `07-mcclane` he's laughing, not yelling at a puddle. The puddle photo carries the joke.
 

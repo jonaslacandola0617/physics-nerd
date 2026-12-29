@@ -1,20 +1,23 @@
 # Physics Nerd: V4 scripts for the scheduled videos (EP16-35)
-Received 2026-12-29 from the user's laptop session. Text below is word for word; notes and problems are in `V4_EDIT_PLAN.md`.
+Received 2026-12-29 from the user's laptop session, with 13 lines replaced the same day. Notes and problems are in `V4_EDIT_PLAN.md`.
 `>` = the movie plays with its own sound; the clip name is in brackets (files in `studio/public/epNN/clips/`).
-`[words in brackets]` at the start or inside a line are ElevenLabs eleven_v4 directions and never appear in captions.
+
+**Voice:** Aaron, `voice_id e9bMNQ0XordobzJORZ1w`, model `eleven_v4`, for all 20. The laptop session makes the takes.
+**Mood:** a sarcastic professor who loves these movies and is having fun. Never angry, never scolding.
+**The `[directions]` below are out of date:** the laptop session has new ones. They never appear in captions.
 
 ## EP32 Mission: Impossible, the Burj climb (4 January)
 > 3 s: he steps out onto the ledge (04-desert)
-- [tired] No. Nope. Go back inside.
+- Nope. No thank you. Back inside.
 - [casual] The gloves are the believable part. Stanford made climbing pads like that, and a guy really went up a glass wall.
 - [dry] Clean glass, though. This building is in a desert.
 > 2 s: he throws a glove away (01-slap)
-- [annoyed] One glove died, so he threw it away. That was HALF the plan, man.
+- One glove died, so he threw it away. Great. That was only HALF the plan.
 - Now it's one glove and one sweaty hand. On a window.
 - And those pads grip when you pull straight down. He's swinging around like laundry.
 > 2 s: his legs kicking (05-glove)
 - [exasperated] Now he's jumping for the window. And he hits the frame. Of course he does. (picture: 06-swing)
-- [quietly] Worst part? Tom Cruise really hung off that building. For a movie. [sighs] I need to sit down.
+- And the best part? Tom Cruise really hung off that building. For a movie. I need to sit down.
 
 ## EP30 The Dark Knight, catching Rachel (6 January)
 > 3 s: Rachel goes out the window, Batman dives (01-catch)
@@ -91,7 +94,7 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 ## EP20 Interstellar, the giant wave (20 January)
 > 3 s: "Those aren't mountains." (01-waves)
 - [nervous] Then why are we still standing here?
-- An hour on this planet is seven years at home. They walked. They WALKED, man.
+- An hour on this planet is seven years at home. So they walked. Nice and slow.
 - [grudging] The wave is fair, though. A black hole that big really could pull an ocean into a bulge.
 > 2.5 s: the wave rises (02-wall)
 - [uneasy] That's about four thousand feet of water. Under it, the pressure is over two thousand pounds on every square inch. Your car tire has thirty five.
@@ -114,7 +117,7 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 
 ## EP24 Star Wars, the asteroid field (25 January)
 > 3 s: the ship dives between rocks (01-field)
-- [arguing] Why is it so crowded in here?
+- Wow. Busy in here.
 - In our asteroid belt, the big ones are around six hundred thousand miles apart. That's more than two trips to the Moon.
 - [dry] You could fly through it asleep. NASA has sent over a dozen probes through, and nobody yelled once.
 > 2.5 s: a fighter hits a rock (03-ties)
@@ -144,7 +147,7 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 - [explaining, annoyed] The front wheels leave first. The back ones are still on the road. So the nose should go DOWN.
 - At seventy, that fifty foot gap takes half a second. That's a four foot drop. Into concrete.
 > 2 s: the bus lands (06-land)
-- [flat] Everyone's cheering. Good for them.
+- And they made it. Good for them.
 - [confiding] The real stunt had a ramp. They hid it. Then they painted the hole in later.
 - [satisfied] So I was right, and it only cost me the whole movie.
 
@@ -155,7 +158,7 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 > 2.5 s: debris falling from the slab (03-wide)
 - [pointing] See? There goes a street. Somebody parked there.
 > 2 s: the underside (04-under)
-- [annoyed] And everything's still level. People are RUNNING up there. My table wobbles with a napkin under it.
+- And the whole city stays perfectly level. My table wobbles with a napkin under it.
 > 2 s: the core breaks up (05-blast)
 - [concerned] Then the good guys fix it. By blowing it up. In the sky. Above the ground.
 - [flat] So now it's raining downtown. Take an umbrella.
@@ -166,12 +169,12 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 - [confused] So why is he still being pulled? By what?
 - There's no cliff. There's no wind. Once you stop up there, you just... stay.
 > 2.5 s: he lets go and drifts away (01-letgo)
-- [upset] No! Why would you do that?
+- Oh, good. He's leaving.
 - One little tug on that strap, like opening a drawer, and he floats right back to her.
 - [pleading] A DRAWER, George.
 > 2 s: he floats off alone (05-float)
 - [quietly] And now he's telling her how pretty the sun is. It's beautiful. I'm crying.
-- [annoyed] I'm so mad, and I'm crying.
+- It makes no sense, and I'm crying.
 
 ## EP17 Iron Man 2, the suitcase suit (5 February)
 > 3 s: Pepper throws the case (01-toss)
@@ -187,7 +190,7 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 
 ## EP29 F9, the car in space (8 February)
 > 3 s: the car fires its rocket over Earth (01-boost)
-- [very tired] I'm not mad. I'm just going to read you what I'm looking at. It's a Pontiac. In space.
+- Okay. I'm just going to say what I see. It's a Pontiac. In space.
 - To stay up there you need to go seventeen thousand miles an hour. Sideways. My car shakes at seventy.
 > 2.5 s: the taped car floating (02-float)
 - [leaning in] Is that duct tape?
@@ -196,7 +199,7 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 - [pained] And those are DIVING suits. Those keep the pressure out. Up here you need it to stay in.
 - So they've got the right idea, inside out.
 > 2 s: they hit the satellite (06-smash)
-- [giving up] And the plan was to crash. All that, and the plan was to crash.
+- Then the magnets don't work. So the backup plan is... hit it with the car.
 
 ## EP16 Furious 7, the skyscraper jump (10 February)
 > 3 s: the car leaves tower one (01-exit)
@@ -220,12 +223,12 @@ Received 2026-12-29 from the user's laptop session. Text below is word for word;
 - Students in England did the math. To split that thing, you need about a billion times the biggest bomb ever built.
 - [dry] They used one.
 > 2 s: the halves rush past (01-split)
-- [impressed] And it splits perfectly down the middle. Like a cookie.
+- And it works! The whole thing snaps in two. Like a cookie.
 - [uneasy] Now there are two of them, each half of Texas, and everybody's hugging. Can somebody check the second one? (picture: 06-cheer)
 
 ## EP33 Titanic, the door (15 February)
 > 3 s: Rose on the panel, Jack in the water (01-panel)
-- [worn out] I've been arguing about this door for almost thirty years. Sit down.
+- I've been arguing about this door for almost thirty years. I'm ready.
 - Yes, there's room. I've seen the drawings. Room was never the problem.
 > 2.5 s: Rose on the panel, Jack holding on (03-waterline)
 - [explaining] Look at the edge. With one person, it's barely above the water. Add Jack, and it sinks under both of them.
