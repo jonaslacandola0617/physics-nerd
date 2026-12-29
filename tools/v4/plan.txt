@@ -1,19 +1,19 @@
 # 32
-> 04-desert 8.5-11.5
-- 04-desert 11.5-15.5 | zoom: slow push to the drop
+> 06-swing 0-2
+- 04-desert 10.6-14 | zoom: slow push to the drop
 - 01-slap 0-2.4; 02-hang 0-4.1 | photo gecko-foot.jpg @pads ; new:climbing-wall-of-glass.jpg (plain tall glass facade) @glass ; num:"STANFORD, 2014" @Stanford
 - 04-desert 0-4.5 | new:dusty-window.jpg (finger mark in window dust) @desert
 > 01-slap 5-7
 - 01-slap 7-9.7; 03-climb 20-22 | num:"1 GLOVE LEFT" @HALF
 - 03-climb 22-27 | arrow:to his bare hand @sweaty
-- 05-glove 2-6; 05-glove 10.5-12.5 | arrow:straight down along the arm @down ; new:laundry-on-a-line.jpg @laundry
+- 05-glove 2-6; 05-glove 10.5-12.5 | new:laundry-on-a-line.jpg @laundry
 > 05-glove 7-9
-- 06-swing 6-8.4 | arrow:to the window frame @frame
-- 02-hang 1-4.1; 06-swing 1.2-4; 06-swing 11-14 | num:"REALLY HIM (ON A CABLE)" @hung ; new:empty-chair.jpg @sit
+- 06-swing 6-8.2; 06-swing 4.4-5.9@Of |
+- 02-hang 1-4.1; 03-climb 13-17; 06-swing 11-14 | num:"REALLY HIM (ON A CABLE)" @hung ; new:empty-chair.jpg @sit
 ! The scene has the glove dying, the throw and the frame hit: all three jokes match the picture.
 ! "Really hung off that building" is true, but he was on a cable. The small label keeps it honest.
 # 30
-> 01-catch 0-3
+> 01-catch 2-4.2
 - 03-cape 1.5-5 | num:"2 PEOPLE FALLING" @two
 - 03-cape 6-10.7 | arrow:to the open cape @opens ; num:"~40 MPH" @forty
 > 01-catch 4.3-6.3
@@ -81,7 +81,7 @@
 ! The zero gravity clip shows sleeping faces and tied hands, not the floating hotel crew. "Tied up like groceries" works; "look at them floating" is weaker than it reads.
 ! The photo `ambulance.jpg` isn't needed any more.
 # 19
-> 03-ship 1.5-4.5
+> 03-ship 3.4-5.8
 - 03-ship 3.5-6 | new:rowing-boat.jpg @boat ; new:boxing-gloves.jpg @fist
 - 03-ship 9-11.3; 03-ship 6-8 | zoom: slow push on the ship
 - 03-ship 4-9; 03-ship 0-2.5 | new:empty-cardboard-box.jpg @box ; arrow:along the whole bottom @bottom ; arrow:to the one hand @hand
@@ -122,7 +122,7 @@
 ! No clip shows Tony pushing the ferry closed or welding it. The photo covers "welds".
 ! `05-tony` is only 2.9 s for a line of about 9 s, so it plays slowed down and shares the line with two photos.
 # 24
-> 01-field 0-3
+> 01-field 0.6-3.4
 - 01-field 0-2 | arrow:circling the rocks @Busy
 - 03-ties 0-5 | num:"~600,000 MILES APART" @six ; new:earth-and-moon-to-scale.jpg (NASA, public domain) @Moon
 - 04-surface 3-9 | photo blindfold.jpg @asleep ; new:space-probe.jpg (NASA, public domain) @probes ; num:"12+ PROBES, 0 HITS" @dozen
@@ -134,7 +134,7 @@
 ! Han's line starts at about 2.4 s in `05-odds`, so the film moment is timed to it.
 ! Everything matches the picture. The clips are dark; keep labels bright.
 # 25
-> 01-runway 1-4
+> 01-runway 2.2-4.6
 - 04-lights 0-1.6 | arrow:down the runway @runway
 - 01-runway 0-3; 03-endless 5-9 | num:"100+ MPH x 13 MIN" @thirteen
 - 03-endless 0-5 | num:"20+ MILES" @twenty ; num:"LONGEST REAL: ~3" @three ; photo marathon.jpg @more
@@ -149,7 +149,7 @@
 ! `07-out` shows the car leaving the fire, not clearly "through the nose".
 ! 13 minutes at just over 100 mph is about 22 miles, so the sum is right.
 # 26
-> 01-jump 2.5-5.5
+> 01-jump 3.2-5.5
 - 02-air 0-1.5 | arrow:where a ramp would be @ramp
 - 03-road 2-4; 03-road 7-9; 05-gap 4-7 | num:"FLAT" @flat ; arrow:up from the edge @up
 > 02-air 0-2
@@ -163,12 +163,12 @@
 ! `01-jump` has someone swearing in the first 2 s. The film moment starts at 2.5 s, after it.
 ! The last seconds of `06-land` are the bus smashing barriers: strong, use it.
 # 27
-> 01-lift 0-3
+> 04-under 0.6-2.1
 - 01-lift 2-5.5; 04-under 8-10 | arrow:up from the middle @middle ; photo pizza.jpg @pizza
 - 04-under 9-14; 01-lift 0-3 | arrow:squeezing from both sides @squeeze ; arrow:bending down at the edges @bend ; new:cracked-concrete-slab.jpg @edges
 > 04-under 5-7.5
 - 03-wide 0-3 | arrow:to the car on the edge @parked
-> 04-under 0.8-2.8
+> 01-lift 0-2
 - 02-float 0-3.8; 01-lift 2-5 | num:"PERFECTLY LEVEL" @level ; new:wobbly-table-napkin.jpg @table
 > 05-blast 4-6
 - 05-blast 0-4; 05-blast 6-8 | num:"ABOVE THE GROUND" @Above
@@ -206,7 +206,7 @@
 ! The 200 lb is an estimate, and the script says "around". Fine.
 ! `trophy.jpg` and `shoulder-xray.jpg` aren't needed any more.
 # 29
-> 01-boost 0-3
+> 01-boost 0.9-3
 - 03-space 8-10.7 | num:"PONTIAC" @Pontiac ; new:earth-from-orbit.jpg (NASA, public domain) @space
 - 03-space 0-4 | num:"17,000 MPH, SIDEWAYS" @seventeen ; arrow:sideways @Sideways ; new:old-car-dashboard.jpg @seventy
 > 02-float 0-2.5
@@ -220,7 +220,7 @@
 ! Last line fixed: the magnets were the plan and crashing was the backup, which matches what they say in `03-space`.
 ! The helmet clip is a close-up through glass. I can't tell if it's Roman or Tej; the voice doesn't name him, so nothing breaks.
 # 16
-> 01-exit 0-2.7
+> 01-exit 0.6-2.7
 - 02-rev 0-2 | new:apartment-door.jpg @door
 - 02-rev 2-9 | num:"$3,400,000" @three ; num:"60 FT" @sixty ; num:"~40 MPH" @forty ; new:living-room.jpg @living
 > 03-slowmo 0-2.5
@@ -247,10 +247,10 @@
 ! No clip shows two halves rushing past. `01-split` shows the blast, then a glowing ring around the rock. The cookie photo carries "snaps in two" (agreed).
 ! `firecracker-bowling-ball.jpg` and `radioactive-texas.jpg` aren't needed any more.
 # 33
-> 01-panel 0-3
-- 02-room 4-8 | num:"~30 YEARS" @thirty
-- 02-room 8-11; 01-panel 1-4 | num:"ROOM: YES" @room ; new:pencil-floor-plan.jpg @drawings
-> 03-waterline 0-2.5
+> 02-room 4.45-7.2
+- 01-panel 0-4.4 | num:"~30 YEARS" @thirty
+- 02-room 8-11 | num:"ROOM: YES" @room ; new:pencil-floor-plan.jpg @drawings
+> 02-room 8.5-11
 - 02-room 6-11 | arrow:to the waterline @edge
 - 05-sink 1-7 | num:"28°F" @twenty ; photo frozen-face.jpg @water ; new:heart-necklace.jpg @necklace
 > 04-hands 1-3
