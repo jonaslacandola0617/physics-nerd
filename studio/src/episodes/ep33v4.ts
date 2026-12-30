@@ -40,7 +40,7 @@ export const ep33v4: Episode = {
       {type: 'meme', file: 'memes/scott_no_god_please_no.mp4', emoji: '', corner: 'inset', scale: 0.82, start: 0.0, volume: -80, at: 0.66, dur: 1.40},
     ]},
     {kind: 'vo', from: 27.52, to: 31.12, clip: {file: 'ep33/clips/05-sink.mp4', start: 8, zoom: 0.06, label: "He drew her for an hour, and he never noticed the jacket."}, overlays: [
-      {type: 'meme', file: 'ep33/assets/sketchbook.jpg', emoji: '', corner: 'inset', at: 0.28, dur: 1.40},
+      {type: 'meme', file: 'ep33/assets/hand-sketching.jpg', emoji: '', corner: 'inset', at: 0.28, dur: 1.40},
     ]},
   ],
 };

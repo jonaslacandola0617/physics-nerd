@@ -68,7 +68,7 @@ All from Wikimedia Commons, downloaded 2026-12-29. Photos marked CC BY need the 
 | EP30 | coffee-cup.jpg | [Coffee cup and coffee bean.jpg](https://commons.wikimedia.org/wiki/File:Coffee_cup_and_coffee_bean.jpg) | mcfoodie | CC0 |
 | EP20 | wall-calendar.jpg | [Photo-with-Xiaomi17Ultra 0150.jpg](https://commons.wikimedia.org/wiki/File:Photo-with-Xiaomi17Ultra_0150.jpg) | RuinDig/Yuki Uchida | CC BY 4.0 |
 | EP27 | cracked-rock.jpg | [Split Rock (12489811283).jpg](https://commons.wikimedia.org/wiki/File:Split_Rock_(12489811283).jpg) | Joshua Tree National Park | Public domain |
-| EP33 | sketchbook.jpg | [Santa Fe, New Mexico, April 2, 1885 (ccd34bec-272a-4407-b1d0-58867265676b).jpg](https://commons.wikimedia.org/wiki/File:Santa_Fe,_New_Mexico,_April_2,_1885_(ccd34bec-272a-4407-b1d0-58867265676b).jpg) | Unknown authorUnknown author | Public domain |
+| EP33 | hand-sketching.jpg | [Štefan Štefančík 2017 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:%C5%A0tefan_%C5%A0tefan%C4%8D%C3%ADk_2017_(Unsplash).jpg) | Štefan Štefančík cikstefan | CC0 |
 | EP28 | cut-onion.jpg | [2533Photos taken during the 2020 coronavirus pandemic in Meycauayan 29.jpg](https://commons.wikimedia.org/wiki/File:2533Photos_taken_during_the_2020_coronavirus_pandemic_in_Meycauayan_29.jpg) | Judgefloro | CC0 |
 
 ## Credit lines for the descriptions

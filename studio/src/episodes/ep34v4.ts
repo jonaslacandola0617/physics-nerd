@@ -25,7 +25,7 @@ export const ep34v4: Episode = {
       {type: 'meme', file: 'ep34/assets/stack-of-plates.jpg', emoji: '', corner: 'inset', at: 3.13, dur: 1.25},
     ]},
     // film moment
-    {kind: 'play', dur: 2, clip: {file: 'ep34/clips/film2_v4.mp4', start: 0, label: "02-poke 5-7: 2 s: he moves a guard's arm (02-poke)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0.1, volume: 0.9}, {type: 'sfx', name: 'pop', at: 0.9, volume: 0.9}]},
+    {kind: 'play', dur: 2, clip: {file: 'ep34/clips/film2_v4.mp4', start: 0, label: "02-poke 5-7: 2 s: he moves a guard's arm (02-poke)"}, overlays: [{type: 'sfx', name: 'whoosh', at: 0.1, volume: 0.9}, {type: 'sfx', name: 'pop', at: 0.9, volume: 0.9}, {type: 'sfx', name: 'whoosh', at: 1.15, volume: 0.5}, {type: 'sfx', name: 'whoosh', at: 1.6, volume: 0.5}]},
     {kind: 'vo', from: 12.38, to: 16.87, clip: {file: 'ep34/clips/04-guards.mp4', start: 2, rate: 0.891, zoom: 0.06, label: "No, don't touch the guard. At that speed, a poke is a car accident."}, overlays: [
       {type: 'meme', file: 'ep34/assets/dented-car-door.jpg', emoji: '', corner: 'inset', at: 3.72, dur: 1.40},
     ]},

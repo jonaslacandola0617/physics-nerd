@@ -256,7 +256,7 @@
 > 04-hands 1-3
 - 02-room 14-17.9 | new:life-jacket.jpg @jacket ; stamp:"IT WORKED" @held
 - 03-waterline 3-6 | arrow:to her life jacket @her ; react:scott_no_god_please_no.mp4 0 inset 0.82 @had
-- 05-sink 8-14 | new:sketchbook.jpg @drew
+- 05-sink 8-14 | new:hand-sketching.jpg @drew
 ! `03-waterline` is a close-up of Rose's face. The edge of the panel and the water can't be seen, so "Look at the edge" plays on `02-room` 6-11, where the waterline shows.
 ! `04-hands` shows Jack's face more than their hands.
 ! Very dark blue footage. Labels must be bright and stay in the top third.
